@@ -73,7 +73,7 @@ jobs:
 
       - name: Upload quality report and distributions
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: host-python-${{ matrix.python-version }}
           path: |
