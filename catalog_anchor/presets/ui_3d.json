@@ -1,0 +1,30 @@
+{
+  "$schema": "../schemas/catalog-anchor-config-v1.schema.json",
+  "schema_version": 1,
+  "id": "ui_3d",
+  "label": "UI 3D",
+  "description": "Ícones e elementos 3D de interface; sem colisão nem LOD.",
+  "notes": [
+    "Ícones e widgets 3D ocupam pouca área de tela e aparecem em quantidade: 3 mil triângulos e 2 materiais por elemento.",
+    "Texturas de até 1024 px; densidade de texel em px/m não se aplica a elementos dimensionados em espaço de tela (removida com unset_budget).",
+    "UVs com até 5% de sobreposição para permitir bake de iluminação/AO estilizado.",
+    "Colisão e LOD desativados: a interface usa hit-test próprio e é exibida a distância fixa."
+  ],
+  "budget": {
+    "max_triangles": 3000,
+    "max_materials": 2,
+    "max_texture_size_px": 1024,
+    "max_file_size_mb": 5.0,
+    "max_uv_overlap_ratio": 0.05
+  },
+  "unset_budget": [
+    "min_texel_density_px_per_m",
+    "max_texel_density_px_per_m"
+  ],
+  "rules": {
+    "disabled_groups": [
+      "collision",
+      "lod"
+    ]
+  }
+}

@@ -1,0 +1,574 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:catalog-anchor:schema:manifest:v2",
+  "title": "Catalog Anchor Export Manifest v2",
+  "description": "Manifesto sidecar de exportação do Catalog Anchor. O identificador de schema é versionado no campo schema.",
+  "type": "object",
+  "required": [
+    "schema",
+    "schema_version",
+    "asset",
+    "export",
+    "coordinate_system",
+    "meshes",
+    "collisions",
+    "sockets",
+    "materials",
+    "textures",
+    "collections",
+    "capabilities",
+    "notes"
+  ],
+  "properties": {
+    "schema": {
+      "const": "catalog_anchor.export_manifest/v2"
+    },
+    "schema_version": {
+      "const": 2
+    },
+    "asset": {
+      "type": "object",
+      "required": [
+        "id",
+        "name",
+        "source_blend",
+        "source_scene"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "source_blend": {
+          "type": "string"
+        },
+        "source_scene": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "export": {
+      "type": "object",
+      "required": [
+        "status",
+        "target",
+        "profile",
+        "format",
+        "addon_version",
+        "blender_version",
+        "output_files",
+        "options"
+      ],
+      "properties": {
+        "status": {
+          "enum": [
+            "prepared",
+            "verified",
+            "failed"
+          ]
+        },
+        "target": {
+          "enum": [
+            "unreal",
+            "unity",
+            "godot",
+            "web"
+          ]
+        },
+        "profile": {
+          "type": "string"
+        },
+        "format": {
+          "enum": [
+            "FBX",
+            "GLB",
+            "GLTF"
+          ]
+        },
+        "addon_version": {
+          "type": "string"
+        },
+        "blender_version": {
+          "type": "string"
+        },
+        "output_files": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/file"
+          }
+        },
+        "options": {
+          "type": "object"
+        }
+      },
+      "additionalProperties": false
+    },
+    "coordinate_system": {
+      "type": "object",
+      "required": [
+        "unit_system",
+        "unit_scale",
+        "unit_name",
+        "scene_forward_axis",
+        "scene_up_axis",
+        "target_forward_axis",
+        "target_up_axis"
+      ],
+      "properties": {
+        "unit_system": {
+          "type": "string"
+        },
+        "unit_scale": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "unit_name": {
+          "type": "string"
+        },
+        "scene_forward_axis": {
+          "type": "string"
+        },
+        "scene_up_axis": {
+          "type": "string"
+        },
+        "target_forward_axis": {
+          "type": "string"
+        },
+        "target_up_axis": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "meshes": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/mesh"
+      }
+    },
+    "collisions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "name",
+          "target_mesh",
+          "kind",
+          "dimensions",
+          "location_local",
+          "rotation_local_euler_deg"
+        ],
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "target_mesh": {
+            "type": ["string", "null"]
+          },
+          "kind": {
+            "type": "string"
+          },
+          "dimensions": {
+            "oneOf": [
+              {
+                "$ref": "#/$defs/vector3"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "location_local": {
+            "oneOf": [{"$ref": "#/$defs/vector3"}, {"type": "null"}]
+          },
+          "rotation_local_euler_deg": {
+            "oneOf": [{"$ref": "#/$defs/vector3"}, {"type": "null"}]
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "sockets": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "name",
+          "parent",
+          "location_local",
+          "rotation_local_euler_deg",
+          "location_world",
+          "rotation_world_euler_deg"
+        ],
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "parent": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "location_local": {
+            "oneOf": [{"$ref": "#/$defs/vector3"}, {"type": "null"}]
+          },
+          "rotation_local_euler_deg": {
+            "oneOf": [{"$ref": "#/$defs/vector3"}, {"type": "null"}]
+          },
+          "location_world": {
+            "oneOf": [
+              {
+                "$ref": "#/$defs/vector3"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "rotation_world_euler_deg": {
+            "oneOf": [
+              {
+                "$ref": "#/$defs/vector3"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "materials": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "name",
+          "used_by",
+          "diffuse_color",
+          "use_nodes",
+          "principled_pbr"
+        ],
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "used_by": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "diffuse_color": {
+            "oneOf": [
+              {
+                "$ref": "#/$defs/color4"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "use_nodes": {
+            "type": ["boolean", "null"]
+          },
+          "principled_pbr": {
+            "type": "object"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "textures": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "name",
+          "image_name",
+          "path_hint",
+          "packed",
+          "file_exists",
+          "users_materials",
+          "color_space"
+        ],
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "image_name": {
+            "type": "string"
+          },
+          "path_hint": {
+            "type": "string"
+          },
+          "packed": {
+            "type": "boolean"
+          },
+          "file_exists": {
+            "type": [
+              "boolean",
+              "null"
+            ]
+          },
+          "users_materials": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "color_space": {
+            "type": "string"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "collections": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "name",
+          "parent",
+          "objects",
+          "children"
+        ],
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "parent": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "objects": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "children": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "capabilities": {
+      "type": "object",
+      "required": [
+        "supports_sockets",
+        "supports_collisions",
+        "supports_lods"
+      ],
+      "properties": {
+        "supports_sockets": {
+          "type": "boolean"
+        },
+        "supports_collisions": {
+          "type": "boolean"
+        },
+        "supports_lods": {
+          "type": "boolean"
+        }
+      },
+      "additionalProperties": false
+    },
+    "notes": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  },
+  "$defs": {
+    "vector3": {
+      "type": "array",
+      "prefixItems": [
+        {
+          "type": "number"
+        },
+        {
+          "type": "number"
+        },
+        {
+          "type": "number"
+        }
+      ],
+      "minItems": 3,
+      "maxItems": 3
+    },
+    "color4": {
+      "type": "array",
+      "prefixItems": [
+        {
+          "type": "number"
+        },
+        {
+          "type": "number"
+        },
+        {
+          "type": "number"
+        },
+        {
+          "type": "number"
+        }
+      ],
+      "minItems": 4,
+      "maxItems": 4
+    },
+    "file": {
+      "type": "object",
+      "required": [
+        "path",
+        "format",
+        "size_bytes",
+        "sha256"
+      ],
+      "properties": {
+        "path": {
+          "type": "string"
+        },
+        "format": {
+          "type": "string"
+        },
+        "size_bytes": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        }
+      },
+      "additionalProperties": false
+    },
+    "mesh": {
+      "type": "object",
+      "required": [
+        "name",
+        "kind",
+        "lod_index",
+        "materials",
+        "collections",
+        "parent",
+        "location_local",
+        "rotation_local_euler_deg",
+        "scale_local",
+        "dimensions",
+        "asset_id",
+        "location_world",
+        "rotation_world_euler_deg",
+        "scale_world",
+        "data_name"
+      ],
+      "properties": {
+        "name": {
+          "type": "string"
+        },
+        "kind": {
+          "type": "string"
+        },
+        "lod_index": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "materials": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "collections": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "parent": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "location_local": {
+          "oneOf": [{"$ref": "#/$defs/vector3"}, {"type": "null"}]
+        },
+        "rotation_local_euler_deg": {
+          "oneOf": [{"$ref": "#/$defs/vector3"}, {"type": "null"}]
+        },
+        "scale_local": {
+          "oneOf": [{"$ref": "#/$defs/vector3"}, {"type": "null"}]
+        },
+        "dimensions": {
+          "oneOf": [
+            {
+              "$ref": "#/$defs/vector3"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "asset_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "location_world": {
+          "oneOf": [
+            {
+              "$ref": "#/$defs/vector3"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "rotation_world_euler_deg": {
+          "oneOf": [
+            {
+              "$ref": "#/$defs/vector3"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "scale_world": {
+          "oneOf": [
+            {
+              "$ref": "#/$defs/vector3"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "data_name": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "additionalProperties": false
+}

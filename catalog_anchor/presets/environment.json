@@ -1,0 +1,24 @@
+{
+  "$schema": "../schemas/catalog-anchor-config-v1.schema.json",
+  "schema_version": 1,
+  "id": "environment",
+  "label": "Cenário",
+  "description": "Props e módulos de cenário com trim sheets e texturas tileáveis.",
+  "notes": [
+    "30 mil triângulos como teto para props-herói e módulos de cenário; peças modulares comuns ficam bem abaixo disso.",
+    "Até 4 materiais (base tileável, trim sheet, decal e vidro/emissivo).",
+    "Sobreposição de UV não é limitada (1,0): trim sheets e texturas tileáveis sobrepõem UVs por design; o canal de lightmap deve ser conferido à parte.",
+    "Densidade de texel de 256–1024 px/m em torno do padrão de mercado de 512 px/m (5,12 px/cm) para câmera em primeira/terceira pessoa.",
+    "Cada LOD com no máximo metade dos triângulos do anterior; 50 MB por asset evitam arquivos que carregam cenas inteiras."
+  ],
+  "budget": {
+    "max_triangles": 30000,
+    "max_materials": 4,
+    "max_texture_size_px": 4096,
+    "max_file_size_mb": 50.0,
+    "max_uv_overlap_ratio": 1.0,
+    "min_texel_density_px_per_m": 256.0,
+    "max_texel_density_px_per_m": 1024.0,
+    "max_lod_ratio": 0.5
+  }
+}

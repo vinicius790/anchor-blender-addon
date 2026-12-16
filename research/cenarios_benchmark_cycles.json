@@ -1,0 +1,78 @@
+{
+  "schema": "catalog-anchor.benchmark-scenarios/v1",
+  "source": {
+    "id": "cycles-mic-2015",
+    "local_file": "research/papers/acceleration-of-blender-cycles-path-tracing-2015.pdf",
+    "title": "Acceleration of Blender Cycles Path-Tracing Engine Using Intel Many Integrated Core Architecture",
+    "text_read": "primeira página, seção 3 (benchmark) e a tabela de tempos; texto extraído dos streams do PDF, sem renderização visual",
+    "historical_context": "Blender 2.73-era, Intel Xeon Phi 5110P, NVIDIA Tesla K20m e dois Intel Xeon E5-2470 (nó do Anselm)"
+  },
+  "paper_setup": {
+    "scene_textured": {
+      "name": "Tatra T87",
+      "triangles": 1200000,
+      "lighting": "HDRI",
+      "textures": true,
+      "resolution": [2048, 2048],
+      "varied": ["tile size (Tabela 1)", "resolução (Tabela 2)", "contagem de amostras (Tabela 3)"]
+    },
+    "scene_untextured": {
+      "name": "Bones (gerado de imagens CT)",
+      "triangles": 7700000,
+      "lighting": "não informado no texto extraído",
+      "textures": false,
+      "reason": "usado para o OpenCL, que não suporta texturas no Xeon Phi",
+      "varied": ["tile size (Tabela 4, em minutos)", "OpenCL (Tabela 5)"]
+    },
+    "tile_sizes_px": [32, 64, 128, 256, 512, 1024],
+    "configurations": ["CPU16", "OMP16", "OMP8CPU2", "GPU", "MIC", "OMP15MIC", "OMP8CPU2MIC"],
+    "repetitions_reported": "uma execução por célula da tabela; sem desvio padrão"
+  },
+  "scenarios": [
+    {
+      "id": "C1-varredura-de-granularidade",
+      "paper_basis": "tamanho de tile (Tabelas 1 e 4)",
+      "catalog_anchor_adaptation": "varredura do tamanho de lote de objetos processados por passo (granularidade) em operações de preflight sobre a mesma cena",
+      "parameter": "objetos por lote: 1, 8, 64, 512",
+      "metric": "mediana do tempo por repetição",
+      "status": "documentado; não implementado como benchmark de produto"
+    },
+    {
+      "id": "C2-com-e-sem-textura",
+      "paper_basis": "Benchmark 1 (com textura) versus Benchmark 2 (sem textura)",
+      "catalog_anchor_adaptation": "mesma malha com e sem materiais/texturas de imagem para medir o custo das regras de material e UV",
+      "parameter": "materiais com imagem: 0 e N",
+      "metric": "mediana do tempo de validação e de coleta",
+      "status": "documentado; a coleta de materiais já é coberta pelas suítes de regra"
+    },
+    {
+      "id": "C3-escala-de-malha",
+      "paper_basis": "1,2 milhão contra 7,7 milhões de triângulos",
+      "catalog_anchor_adaptation": "cenas sintéticas de primitivas subdivididas com contagens de triângulos escalonadas, sem assets externos",
+      "parameter": "triângulos: 10^5, 10^6 e 10^7 (limite por memória do host)",
+      "metric": "tempo de foreach_get de vértices e de triangulação BMesh",
+      "status": "parcial: o bench_bpy.py atual cobre foreach_get e BMesh em tamanho fixo (200)"
+    },
+    {
+      "id": "C4-configuracao-paralela",
+      "paper_basis": "CPU, GPU, MIC e híbridos (Tabelas 1 e 4)",
+      "catalog_anchor_adaptation": "excluído: o add-on roda o bpy em um único processo e não distribui trabalho entre CPU, GPU ou coprocessadores",
+      "parameter": null,
+      "metric": null,
+      "status": "fora do escopo"
+    },
+    {
+      "id": "C5-repetibilidade",
+      "paper_basis": "limite do artigo: uma execução por célula",
+      "catalog_anchor_adaptation": "toda medição reporta mediana, mínimo e repetições (já em bpy-5.3.1.json, com 5 repetições e 1 aquecimento)",
+      "parameter": "repetições: 5; aquecimento: 1",
+      "metric": "mediana e mínimo",
+      "status": "implementado em tests/blender/bench_bpy.py"
+    }
+  ],
+  "limits": [
+    "Os tempos do artigo são de hardware e versão do Blender de 2015 e não servem como meta para o Catalog Anchor.",
+    "O artigo mede o kernel de renderização de Cycles; o add-on não renderiza, então nenhum número do artigo é reaproveitado.",
+    "As tabelas trazem uma execução por célula, sem variância; por isso as medições novas usam mediana de repetições."
+  ]
+}

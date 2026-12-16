@@ -1,0 +1,36 @@
+{
+  "schema": "catalog_anchor.export_manifest/v1",
+  "target": "godot",
+  "format": "gltf",
+  "source_blend": "examples/demo_virtual.blend",
+  "asset_basename": "crate",
+  "units": {
+    "system": "METRIC",
+    "scale": 1.0,
+    "forward": "-Y",
+    "up": "Z"
+  },
+  "meshes": [
+    {
+      "name": "SM_Crate",
+      "kind": "static_mesh",
+      "lod_index": null,
+      "materials": ["M_Wood"],
+      "collections": ["Props"]
+    }
+  ],
+  "sockets": [
+    {
+      "name": "SOCKET_Grip",
+      "parent": "SM_Crate",
+      "location": [0.1, 0.0, 0.5],
+      "rotation_euler_deg": [0.0, 0.0, 0.0]
+    }
+  ],
+  "materials": [
+    {
+      "name": "M_Wood",
+      "used_by": ["SM_Crate"]
+    }
+  ]
+}

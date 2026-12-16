@@ -1,0 +1,2 @@
+ef0a4933ecd802c9e51302297cd27f66672e92722426e4855ebe887b8c705cec  catalog_anchor-1.2.0-extension.zip
+5d213531a753bce545d6a9582bfaf58dcbf692a9564d92f1b2fe58588e5b8f54  catalog_anchor_blender-1.2.0-py3-none-any.whl

@@ -1,0 +1,28 @@
+# Responsáveis por revisão (P0-4). Os contribuidores são revisados por quem está listado aqui.
+#
+# ANTES DO PRIMEIRO PUSH: troque `@mantenedor` pelo login GitHub real do mantenedor (ou de um time da organização).
+# Enquanto o placeholder estiver aqui, o GitHub não atribui revisores automaticamente.
+
+# Padrão para todo o repositório
+*                                   @mantenedor
+
+# Núcleo puro e exportadores: regras de release e formatos
+/catalog_anchor/core/               @mantenedor
+/catalog_anchor/exporters/          @mantenedor
+/catalog_anchor/schemas/            @mantenedor
+
+# Verificação: gate, suítes Blender, CLI oficial e CI
+/tools/quality_gate.py              @mantenedor
+/tools/blender_extension.py         @mantenedor
+/tools/check_release.py             @mantenedor
+/tests/blender/                     @mantenedor
+/fixtures/                          @mantenedor
+/.github/                           @mantenedor
+/.gitea/                            @mantenedor
+
+# Segurança, licença e pacote
+/SECURITY.md                        @mantenedor
+/LICENSE                            @mantenedor
+/catalog_anchor/LICENSE             @mantenedor
+/catalog_anchor/blender_manifest.toml @mantenedor
+/pyproject.toml                     @mantenedor

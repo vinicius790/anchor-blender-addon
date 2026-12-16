@@ -1,0 +1,26 @@
+{
+  "blender_version": "5.3.1",
+  "platform": "windows",
+  "python": "3.13.13",
+  "scenarios": {
+    "bmesh_grid_triangulate": {
+      "median_s": 0.33347,
+      "min_s": 0.330237,
+      "repeats": 5,
+      "size": 200
+    },
+    "collect_objects": {
+      "median_s": 0.00904,
+      "min_s": 0.006443,
+      "repeats": 5,
+      "size": 2000
+    },
+    "foreach_get_vertices": {
+      "median_s": 0.007892,
+      "min_s": 0.006013,
+      "repeats": 5,
+      "size": 200
+    }
+  },
+  "schema": "catalog_anchor.bpy_benchmark/v1"
+}

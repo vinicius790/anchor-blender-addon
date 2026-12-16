@@ -1,0 +1,14 @@
+{
+  "description": "Matriz de naming do MVP Catalog Anchor (§11)",
+  "prefixes": [
+    {"prefix": "SM_", "kind": "static_mesh", "example": "SM_Crate"},
+    {"prefix": "SK_", "kind": "skeletal_mesh", "example": "SK_Hero"},
+    {"prefix": "SKEL_", "kind": "skeleton", "example": "SKEL_Hero"},
+    {"prefix": "M_", "kind": "material", "example": "M_Wood"},
+    {"prefix": "UCX_", "kind": "collision_convex", "example": "UCX_SM_Crate"},
+    {"prefix": "UBX_", "kind": "collision_box", "example": "UBX_SM_Crate"},
+    {"prefix": "SOCKET_", "kind": "socket", "example": "SOCKET_Weapon"}
+  ],
+  "lod_suffix": "_LOD0 … _LODN",
+  "forbidden": ["espaços", "nome sem prefixo em mesh de export", "scale ≠ (1,1,1)"]
+}

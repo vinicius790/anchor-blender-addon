@@ -1,0 +1,34 @@
+schema_version = "1.0.0"
+
+id = "catalog_anchor"
+version = "1.2.0"
+name = "Catalog Anchor"
+tagline = "Validate 3D assets and export FBX/glTF with verifiable manifests"
+maintainer = "Geraliza Castlevania"
+type = "add-on"
+tags = ["Import-Export", "Pipeline"]
+
+# 4.2 permanece como limite técnico declarado por compatibilidade histórica.
+# Versões suportadas só devem ser anunciadas após execução dos testes Blender.
+blender_version_min = "4.2.0"
+license = ["SPDX:MIT"]
+copyright = ["2026 Geraliza Castlevania"]
+
+[permissions]
+files = "Read project config; write exported assets and reports"
+network = "Optional Kitsu and webhook notifications (off by default)"
+
+[build]
+paths_exclude_pattern = [
+  "/.git/",
+  "__pycache__/",
+  "*.pyc",
+  "/*.zip",
+  "/host-tests/",
+  "/tests/",
+  "/docs/",
+  "/examples/",
+  "/tools/",
+  "/.venv/",
+  "/.pytest_cache/",
+]

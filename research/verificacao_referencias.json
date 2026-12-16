@@ -1,0 +1,374 @@
+{
+  "schema": "catalog-anchor.reference-verification/v1",
+  "unique_references": 40,
+  "verified_primary_record": 2,
+  "unverified": 38,
+  "percent_verified": 5.0,
+  "inspected_local_sources": [
+    "cycles-mic-2015",
+    "green-software-lab-2021"
+  ],
+  "note": "Fontes inspecionadas no conteúdo (PDF em research/papers/ ou identidade confirmada na primeira página) não estão no catálogo de 40 pares título/URL; são listadas à parte.",
+  "references": [
+    {
+      "id": "ref-a807f075c141",
+      "host": "www.teses.usp.br",
+      "state": "verified_primary_record",
+      "state_label": "verificada em registro primário (metadados conferidos; anterior à sessão, sem nova consulta)",
+      "doi": "10.11606/D.3.2006.tde-07122006-142908",
+      "verifiable_offline": false,
+      "offline_reason": "sem arquivo local do texto integral; a verificação exige acesso ao registro primário"
+    },
+    {
+      "id": "ref-04c7f7f57a93",
+      "host": "www.teses.usp.br",
+      "state": "unverified",
+      "state_label": "não verificada (título e URL transcritos do acervo; sem registro primário nem texto lido)",
+      "doi": null,
+      "verifiable_offline": false,
+      "offline_reason": "sem arquivo local do texto integral; a verificação exige acesso ao registro primário"
+    },
+    {
+      "id": "ref-177f1677a29f",
+      "host": "www.teses.usp.br",
+      "state": "unverified",
+      "state_label": "não verificada (título e URL transcritos do acervo; sem registro primário nem texto lido)",
+      "doi": null,
+      "verifiable_offline": false,
+      "offline_reason": "sem arquivo local do texto integral; a verificação exige acesso ao registro primário"
+    },
+    {
+      "id": "ref-251811df6f41",
+      "host": "www.teses.usp.br",
+      "state": "unverified",
+      "state_label": "não verificada (título e URL transcritos do acervo; sem registro primário nem texto lido)",
+      "doi": null,
+      "verifiable_offline": false,
+      "offline_reason": "sem arquivo local do texto integral; a verificação exige acesso ao registro primário"
+    },
+    {
+      "id": "ref-c7fb1023c2cc",
+      "host": "www.teses.usp.br",
+      "state": "unverified",
+      "state_label": "não verificada (título e URL transcritos do acervo; sem registro primário nem texto lido)",
+      "doi": null,
+      "verifiable_offline": false,
+      "offline_reason": "sem arquivo local do texto integral; a verificação exige acesso ao registro primário"
+    },
+    {
+      "id": "ref-56531153bb1a",
+      "host": "www.teses.usp.br",
+      "state": "unverified",
+      "state_label": "não verificada (título e URL transcritos do acervo; sem registro primário nem texto lido)",
+      "doi": null,
+      "verifiable_offline": false,
+      "offline_reason": "sem arquivo local do texto integral; a verificação exige acesso ao registro primário"
+    },
+    {
+      "id": "ref-6c71168e7b99",
+      "host": "www.teses.usp.br",
+      "state": "unverified",
+      "state_label": "não verificada (título e URL transcritos do acervo; sem registro primário nem texto lido)",
+      "doi": null,
+      "verifiable_offline": false,
+      "offline_reason": "sem arquivo local do texto integral; a verificação exige acesso ao registro primário"
+    },
+    {
+      "id": "ref-4202b835ebfa",
+      "host": "www.teses.usp.br",
+      "state": "unverified",
+      "state_label": "não verificada (título e URL transcritos do acervo; sem registro primário nem texto lido)",
+      "doi": null,
+      "verifiable_offline": false,
+      "offline_reason": "sem arquivo local do texto integral; a verificação exige acesso ao registro primário"
+    },
+    {
+      "id": "ref-c027db5cd233",
+      "host": "www.teses.usp.br",
+      "state": "unverified",
+      "state_label": "não verificada (título e URL transcritos do acervo; sem registro primário nem texto lido)",
+      "doi": null,
+      "verifiable_offline": false,
+      "offline_reason": "sem arquivo local do texto integral; a verificação exige acesso ao registro primário"
+    },
+    {
+      "id": "ref-0beac9cb439b",
+      "host": "www.teses.usp.br",
+      "state": "unverified",
+      "state_label": "não verificada (título e URL transcritos do acervo; sem registro primário nem texto lido)",
+      "doi": null,
+      "verifiable_offline": false,
+      "offline_reason": "sem arquivo local do texto integral; a verificação exige acesso ao registro primário"
+    },
+    {
+      "id": "ref-3e0b8aecfa53",
+      "host": "www.teses.usp.br",
+      "state": "unverified",
+      "state_label": "não verificada (título e URL transcritos do acervo; sem registro primário nem texto lido)",
+      "doi": null,
+      "verifiable_offline": false,
+      "offline_reason": "sem arquivo local do texto integral; a verificação exige acesso ao registro primário"
+    },
+    {
+      "id": "ref-68a21fd1bd5a",
+      "host": "www.teses.usp.br",
+      "state": "verified_primary_record",
+      "state_label": "verificada em registro primário (metadados conferidos; anterior à sessão, sem nova consulta)",
+      "doi": null,
+      "verifiable_offline": false,
+      "offline_reason": "sem arquivo local do texto integral; a verificação exige acesso ao registro primário"
+    },
+    {
+      "id": "ref-1ddc4f7bf26a",
+      "host": "www.teses.usp.br",
+      "state": "unverified",
+      "state_label": "não verificada (título e URL transcritos do acervo; sem registro primário nem texto lido)",
+      "doi": null,
+      "verifiable_offline": false,
+      "offline_reason": "sem arquivo local do texto integral; a verificação exige acesso ao registro primário"
+    },
+    {
+      "id": "ref-ce933e7c9e56",
+      "host": "www.teses.usp.br",
+      "state": "unverified",
+      "state_label": "não verificada (título e URL transcritos do acervo; sem registro primário nem texto lido)",
+      "doi": null,
+      "verifiable_offline": false,
+      "offline_reason": "sem arquivo local do texto integral; a verificação exige acesso ao registro primário"
+    },
+    {
+      "id": "ref-8bca64adcc9b",
+      "host": "sol.sbc.org.br",
+      "state": "unverified",
+      "state_label": "não verificada (título e URL transcritos do acervo; sem registro primário nem texto lido)",
+      "doi": null,
+      "verifiable_offline": false,
+      "offline_reason": "sem arquivo local do texto integral; a verificação exige acesso ao registro primário"
+    },
+    {
+      "id": "ref-d509ad849fb6",
+      "host": "sol.sbc.org.br",
+      "state": "unverified",
+      "state_label": "não verificada (título e URL transcritos do acervo; sem registro primário nem texto lido)",
+      "doi": null,
+      "verifiable_offline": false,
+      "offline_reason": "sem arquivo local do texto integral; a verificação exige acesso ao registro primário"
+    },
+    {
+      "id": "ref-e60c63f2d2ba",
+      "host": "sol.sbc.org.br",
+      "state": "unverified",
+      "state_label": "não verificada (título e URL transcritos do acervo; sem registro primário nem texto lido)",
+      "doi": null,
+      "verifiable_offline": false,
+      "offline_reason": "sem arquivo local do texto integral; a verificação exige acesso ao registro primário"
+    },
+    {
+      "id": "ref-e1a251682de2",
+      "host": "sol.sbc.org.br",
+      "state": "unverified",
+      "state_label": "não verificada (título e URL transcritos do acervo; sem registro primário nem texto lido)",
+      "doi": null,
+      "verifiable_offline": false,
+      "offline_reason": "sem arquivo local do texto integral; a verificação exige acesso ao registro primário"
+    },
+    {
+      "id": "ref-3b143dbcba30",
+      "host": "sol.sbc.org.br",
+      "state": "unverified",
+      "state_label": "não verificada (título e URL transcritos do acervo; sem registro primário nem texto lido)",
+      "doi": null,
+      "verifiable_offline": false,
+      "offline_reason": "sem arquivo local do texto integral; a verificação exige acesso ao registro primário"
+    },
+    {
+      "id": "ref-4bd6083d976f",
+      "host": "sol.sbc.org.br",
+      "state": "unverified",
+      "state_label": "não verificada (título e URL transcritos do acervo; sem registro primário nem texto lido)",
+      "doi": null,
+      "verifiable_offline": false,
+      "offline_reason": "sem arquivo local do texto integral; a verificação exige acesso ao registro primário"
+    },
+    {
+      "id": "ref-2f29b285f09b",
+      "host": "sol.sbc.org.br",
+      "state": "unverified",
+      "state_label": "não verificada (título e URL transcritos do acervo; sem registro primário nem texto lido)",
+      "doi": null,
+      "verifiable_offline": false,
+      "offline_reason": "sem arquivo local do texto integral; a verificação exige acesso ao registro primário"
+    },
+    {
+      "id": "ref-6288203238c3",
+      "host": "sol.sbc.org.br",
+      "state": "unverified",
+      "state_label": "não verificada (título e URL transcritos do acervo; sem registro primário nem texto lido)",
+      "doi": null,
+      "verifiable_offline": false,
+      "offline_reason": "sem arquivo local do texto integral; a verificação exige acesso ao registro primário"
+    },
+    {
+      "id": "ref-e0d7bb40f34b",
+      "host": "sol.sbc.org.br",
+      "state": "unverified",
+      "state_label": "não verificada (título e URL transcritos do acervo; sem registro primário nem texto lido)",
+      "doi": null,
+      "verifiable_offline": false,
+      "offline_reason": "sem arquivo local do texto integral; a verificação exige acesso ao registro primário"
+    },
+    {
+      "id": "ref-87dccf13f59f",
+      "host": "sol.sbc.org.br",
+      "state": "unverified",
+      "state_label": "não verificada (título e URL transcritos do acervo; sem registro primário nem texto lido)",
+      "doi": null,
+      "verifiable_offline": false,
+      "offline_reason": "sem arquivo local do texto integral; a verificação exige acesso ao registro primário"
+    },
+    {
+      "id": "ref-17581d6d5c4e",
+      "host": "sol.sbc.org.br",
+      "state": "unverified",
+      "state_label": "não verificada (título e URL transcritos do acervo; sem registro primário nem texto lido)",
+      "doi": null,
+      "verifiable_offline": false,
+      "offline_reason": "sem arquivo local do texto integral; a verificação exige acesso ao registro primário"
+    },
+    {
+      "id": "ref-b8f4d9f368ff",
+      "host": "sol.sbc.org.br",
+      "state": "unverified",
+      "state_label": "não verificada (título e URL transcritos do acervo; sem registro primário nem texto lido)",
+      "doi": null,
+      "verifiable_offline": false,
+      "offline_reason": "sem arquivo local do texto integral; a verificação exige acesso ao registro primário"
+    },
+    {
+      "id": "ref-a18e6b1dc624",
+      "host": "sol.sbc.org.br",
+      "state": "unverified",
+      "state_label": "não verificada (título e URL transcritos do acervo; sem registro primário nem texto lido)",
+      "doi": null,
+      "verifiable_offline": false,
+      "offline_reason": "sem arquivo local do texto integral; a verificação exige acesso ao registro primário"
+    },
+    {
+      "id": "ref-1ccc1917051e",
+      "host": "sol.sbc.org.br",
+      "state": "unverified",
+      "state_label": "não verificada (título e URL transcritos do acervo; sem registro primário nem texto lido)",
+      "doi": null,
+      "verifiable_offline": false,
+      "offline_reason": "sem arquivo local do texto integral; a verificação exige acesso ao registro primário"
+    },
+    {
+      "id": "ref-78b0d8a18331",
+      "host": "sol.sbc.org.br",
+      "state": "unverified",
+      "state_label": "não verificada (título e URL transcritos do acervo; sem registro primário nem texto lido)",
+      "doi": null,
+      "verifiable_offline": false,
+      "offline_reason": "sem arquivo local do texto integral; a verificação exige acesso ao registro primário"
+    },
+    {
+      "id": "ref-7b5c0c40f0b0",
+      "host": "sol.sbc.org.br",
+      "state": "unverified",
+      "state_label": "não verificada (título e URL transcritos do acervo; sem registro primário nem texto lido)",
+      "doi": null,
+      "verifiable_offline": false,
+      "offline_reason": "sem arquivo local do texto integral; a verificação exige acesso ao registro primário"
+    },
+    {
+      "id": "ref-7394210dff5f",
+      "host": "seer.ufrgs.br",
+      "state": "unverified",
+      "state_label": "não verificada (título e URL transcritos do acervo; sem registro primário nem texto lido)",
+      "doi": null,
+      "verifiable_offline": false,
+      "offline_reason": "sem arquivo local do texto integral; a verificação exige acesso ao registro primário"
+    },
+    {
+      "id": "ref-81d77d65036e",
+      "host": "www.revistas.ufg.br",
+      "state": "unverified",
+      "state_label": "não verificada (título e URL transcritos do acervo; sem registro primário nem texto lido)",
+      "doi": null,
+      "verifiable_offline": false,
+      "offline_reason": "sem arquivo local do texto integral; a verificação exige acesso ao registro primário"
+    },
+    {
+      "id": "ref-112bb0d0acda",
+      "host": "periodicos.uninove.br",
+      "state": "unverified",
+      "state_label": "não verificada (título e URL transcritos do acervo; sem registro primário nem texto lido)",
+      "doi": null,
+      "verifiable_offline": false,
+      "offline_reason": "sem arquivo local do texto integral; a verificação exige acesso ao registro primário"
+    },
+    {
+      "id": "ref-40ab43afe59e",
+      "host": "periodicos.uerr.edu.br",
+      "state": "unverified",
+      "state_label": "não verificada (título e URL transcritos do acervo; sem registro primário nem texto lido)",
+      "doi": null,
+      "verifiable_offline": false,
+      "offline_reason": "sem arquivo local do texto integral; a verificação exige acesso ao registro primário"
+    },
+    {
+      "id": "ref-e102d9c16881",
+      "host": "revistas.unibh.br",
+      "state": "unverified",
+      "state_label": "não verificada (título e URL transcritos do acervo; sem registro primário nem texto lido)",
+      "doi": null,
+      "verifiable_offline": false,
+      "offline_reason": "sem arquivo local do texto integral; a verificação exige acesso ao registro primário"
+    },
+    {
+      "id": "ref-21f307518d2e",
+      "host": "seer.upf.br",
+      "state": "unverified",
+      "state_label": "não verificada (título e URL transcritos do acervo; sem registro primário nem texto lido)",
+      "doi": null,
+      "verifiable_offline": false,
+      "offline_reason": "sem arquivo local do texto integral; a verificação exige acesso ao registro primário"
+    },
+    {
+      "id": "ref-35dbbbcf4689",
+      "host": "siaiap32.univali.br",
+      "state": "unverified",
+      "state_label": "não verificada (título e URL transcritos do acervo; sem registro primário nem texto lido)",
+      "doi": null,
+      "verifiable_offline": false,
+      "offline_reason": "sem arquivo local do texto integral; a verificação exige acesso ao registro primário"
+    },
+    {
+      "id": "ref-926ba1b3f76c",
+      "host": "www.direitoeti.com.br",
+      "state": "unverified",
+      "state_label": "não verificada (título e URL transcritos do acervo; sem registro primário nem texto lido)",
+      "doi": null,
+      "verifiable_offline": false,
+      "offline_reason": "sem arquivo local do texto integral; a verificação exige acesso ao registro primário"
+    },
+    {
+      "id": "ref-a770e4695111",
+      "host": "revista.fatectq.edu.br",
+      "state": "unverified",
+      "state_label": "não verificada (título e URL transcritos do acervo; sem registro primário nem texto lido)",
+      "doi": null,
+      "verifiable_offline": false,
+      "offline_reason": "sem arquivo local do texto integral; a verificação exige acesso ao registro primário"
+    },
+    {
+      "id": "ref-a9f97f383bb6",
+      "host": "revistapodes.emnuvens.com.br",
+      "state": "unverified",
+      "state_label": "não verificada (título e URL transcritos do acervo; sem registro primário nem texto lido)",
+      "doi": null,
+      "verifiable_offline": false,
+      "offline_reason": "sem arquivo local do texto integral; a verificação exige acesso ao registro primário"
+    }
+  ]
+}

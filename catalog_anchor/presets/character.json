@@ -1,0 +1,24 @@
+{
+  "$schema": "../schemas/catalog-anchor-config-v1.schema.json",
+  "schema_version": 1,
+  "id": "character",
+  "label": "Personagem",
+  "description": "Personagem jogável/NPC com skin, shape keys e LODs; orçamento de referência para PC/console.",
+  "notes": [
+    "50 mil triângulos no LOD0 cobrem personagens principais em PC/console atuais; NPCs costumam ficar entre 10 e 30 mil.",
+    "Até 4 materiais (corpo, cabeça, cabelo, olhos/roupa): cada material adiciona ao menos uma draw call por personagem visível.",
+    "Texturas de até 4096 px para close-ups; densidade de 512–2048 px/m (5–20 px/cm) preserva o detalhe perto da câmera.",
+    "Sobreposição de UV até 5%: personagens usam mapas únicos para bake de normais; UVs espelhadas exigem valor maior (≈0,5).",
+    "Cada LOD com no máximo metade dos triângulos do anterior; 50 MB acomodam malha com skin, shape keys e animações em FBX."
+  ],
+  "budget": {
+    "max_triangles": 50000,
+    "max_materials": 4,
+    "max_texture_size_px": 4096,
+    "max_file_size_mb": 50.0,
+    "max_uv_overlap_ratio": 0.05,
+    "min_texel_density_px_per_m": 512.0,
+    "max_texel_density_px_per_m": 2048.0,
+    "max_lod_ratio": 0.5
+  }
+}

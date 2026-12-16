@@ -1,0 +1,109 @@
+{
+  "project": "Catalog Anchor",
+  "version": "1.2.0",
+  "generated_at_utc": "2026-12-15T13:26:42.520894+00:00",
+  "environment": {
+    "python": "3.15.3",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "executable": "C:\\Users\\Dell\\AppData\\Local\\Programs\\Python\\Python315\\python.exe"
+  },
+  "overall": "passed_with_external_checks_pending",
+  "failure_count": 0,
+  "checks": [
+    {
+      "name": "python_compileall",
+      "status": "passed",
+      "detail": "137 arquivo(s) Python compilados em memória."
+    },
+    {
+      "name": "manifest_schema_and_migration",
+      "status": "passed",
+      "detail": "Migração v1→v3 e v3→v3.1 validada; exemplos/fixtures v3 e v3.1 e 7 preset(s) conferidos contra os schemas; validador: validador stdlib do projeto (jsonschema não instalado)."
+    },
+    {
+      "name": "research_catalog_integrity",
+      "status": "passed",
+      "detail": "74 ocorrências preservadas; 40 pares únicos; metadados não verificados permanecem desconhecidos; RAR original presente."
+    },
+    {
+      "name": "host_benchmark_smoke",
+      "status": "passed",
+      "detail": "Benchmark sintético de 10 objetos executado; não mede Blender, engines ou energia."
+    },
+    {
+      "name": "version_metadata_consistency",
+      "status": "passed",
+      "detail": "manifest=1.2.0; pyproject=1.2.0; bl_info=1.2.0; CHANGELOG, versões gravadas no código e nomes dos artefatos de release coerentes"
+    },
+    {
+      "name": "manifest_descriptions",
+      "status": "passed",
+      "detail": "Manifesto válido: id=catalog_anchor; tagline=64 caracteres."
+    },
+    {
+      "name": "license_consistency",
+      "status": "passed",
+      "detail": "Licença MIT coerente entre LICENSE, pyproject.toml e blender_manifest.toml."
+    },
+    {
+      "name": "duplicate_declarations",
+      "status": "passed",
+      "detail": "77 arquivo(s) sem imports ou definições duplicados."
+    },
+    {
+      "name": "release_freshness",
+      "status": "passed",
+      "detail": "2 artefato(s) idênticos ao conteúdo atual de catalog_anchor/ (74 arquivos)."
+    },
+    {
+      "name": "release_audit",
+      "status": "passed",
+      "detail": "2 artefato(s) auditados; 0 aviso(s)."
+    },
+    {
+      "name": "sbom_cyclonedx",
+      "status": "passed",
+      "detail": "CycloneDX 1.5 válido: 2 componente(s); urn:uuid:f261cf9b-3f8a-5d74-8b45-e3763aff5cfa"
+    },
+    {
+      "name": "extension_repository_index",
+      "status": "passed",
+      "detail": "index.json v1 com 1 extensão(ões) gerado e verificado."
+    },
+    {
+      "name": "host_tests",
+      "status": "passed",
+      "detail": "Testes de host (comando personalizado: C:/Users/Dell/AppData/Local/Programs/Python/Python315/python.exe -I -B C:/Users/Dell/AppData/Local/Temp/claude/df7bfb6942dc7b4f/059114e4-b10c-4ae6-8b4b-bd64c232ecc1/scratchpad/run_host_suite.py): 1697 passed, 0 failed, 1 skipped\nou: batch_remove falhou\nLimpeza da exportação temporária: remover cópia falhou: cleanup\nMalha de 'Prop' não restaurada (backup invalidado): removed\nUSDA_NO_MESHES m.usda: Camada não declara prims Mesh.\nFalha ao traduzir 'Fixes applied: {count}.': Faltam campos count para formatar 'Fixes applied: {count}.'.\nSBOM gravado em sbom.cdx.json (2 componente(s)).\n- specVersion deve ser '1.5'\n- serialNumber deve ser 'urn:uuid:<uuid>' em minúsculas\n- version deve ser inteiro >= 1\n- metadata ausente\nWARNING: SOURCE_DATE_EPOCH inválido ('abc'); usando o relógio do sistema.\nWARNING: SOURCE_DATE_EPOCH inválido ('abc'); usando o relógio do sistema.\nC:\\Users\\Dell\\AppData\\Local\\Programs\\Python\\Python315\\Lib\\zipfile\\__init__.py:1756: UserWarning: Duplicate name: 'dup.py'\n  return self._open_to_write(zinfo, force_zip64=force_zip64)\nWARNING: Não foi possível ler a versão de pyproject.toml: Expected ']' at the end of a table declaration (at line 1, column 9)\nWARNING: Arquivo temporário C:\\Users\\Dell\\AppData\\Local\\Temp\\claude\\df7bfb6942dc7b4f\\059114e4-b10c-4ae6-8b4b-bd64c232ecc1\\scratchpad\\tmp_gate\\tmpeii4uyx3\\.x.html.p009q2zg.tmp não pôde ser removido: [Errno 13] preso\nWARNING: Tabela table-textures truncada: 3 de 4 linhas exibidas.\nWARNING: Tabela table-meshes truncada: 3 de 10 linhas exibidas.\nWARNING: Arquivo temporário 'C:\\Users\\Dell\\AppData\\Local\\Temp\\claude\\df7bfb6942dc7b4f\\059114e4-b10c-4ae6-8b4b-bd64c232ecc1\\scratchpad\\tmp_gate\\tmpxw92fzsg\\audit\\.r.json.7u6hd5mj.tmp' não pôde ser removido."
+    },
+    {
+      "name": "blender_extension_cli",
+      "status": "not_available",
+      "detail": "Blender não encontrado (blender); validate/build oficiais não executados."
+    },
+    {
+      "name": "blender_integration_suite",
+      "status": "not_available",
+      "detail": "Blender não encontrado (blender); suíte tests/blender/run_suite.py não executada."
+    },
+    {
+      "name": "blender_features_suite",
+      "status": "not_available",
+      "detail": "Blender não encontrado (blender); suíte tests/blender/run_suite_features.py não executada."
+    },
+    {
+      "name": "khronos_gltf_validator",
+      "status": "not_available",
+      "detail": "Ferramenta externa não instalada."
+    },
+    {
+      "name": "mypy_optional",
+      "status": "not_available",
+      "detail": "mypy não instalado; verificação opcional não executada."
+    },
+    {
+      "name": "spelling_optional",
+      "status": "not_available",
+      "detail": "codespell não instalado; verificação opcional não executada."
+    }
+  ]
+}

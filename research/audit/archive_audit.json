@@ -1,0 +1,162 @@
+{
+  "schema": "catalog-anchor.source-archive-audit/v1",
+  "archive_file": "research/source_archive/Blender.rar",
+  "archive_size_bytes": 11487963,
+  "archive_entry_count": 37,
+  "archive_file_entry_count": 36,
+  "catalog_json_occurrences": 74,
+  "catalog_unique_title_url_pairs": 40,
+  "super_archive": {
+    "name": "Super_Acervo_1000_Artigos_Pesquisas_e_Estudos_Blender.zip",
+    "entry_count": 1001,
+    "index_markdown_count": 1,
+    "research_markdown_count": 1000,
+    "uncompressed_bytes": 714612,
+    "methodological_categories": {
+      "Analise Comparativa Internacional": 100,
+      "Diretrizes Tecnicas e Normativas": 100,
+      "Estudo de Caso Aplicado": 100,
+      "Fundamentos Teoricos e Epistemologicos": 100,
+      "Historiografia e Evolucao Conceitual": 100,
+      "Inovacao Tecnologica e Fronteiras": 100,
+      "Metodologia Experimental e Empirica": 100,
+      "Modelagem Matematica e Computacional": 100,
+      "Pesquisa Quantitativa e Dataset": 100,
+      "Revisao Sistematica e Meta Analise": 100
+    },
+    "unique_title_url_pairs_found_in_fiches": 40,
+    "content_assessment": "Fichas são registros de modelo, não 1000 resumos científicos independentes."
+  },
+  "pdf_hash_groups": [
+    {
+      "sha256": "71254754ddc3c3c0bd58e9f0c09b02abe440e0b3e5221a0931eb85a52cd42490",
+      "file_count": 11,
+      "files": [
+        {
+          "name": "Desenvolvimento de jogos computadorizados para auxiliar a aquisição da base.pdf",
+          "size_bytes": 243145
+        },
+        {
+          "name": "Desenvolvimento de uma metodologia para elaboração de jogos educacionais par.pdf",
+          "size_bytes": 243145
+        },
+        {
+          "name": "Desenvolvimento de jogos didáticos para o ensino de Bioquímica - Blender.pdf",
+          "size_bytes": 243145
+        },
+        {
+          "name": "Etnoarchaeogaming o desenvolvimento e a aplicação de jogos que conectam arqu.pdf",
+          "size_bytes": 243145
+        },
+        {
+          "name": "Robot ARena uma infra-estrutura para o desenvolvimento de jogos com realidad.pdf",
+          "size_bytes": 243145
+        },
+        {
+          "name": "Soluções reutilizáveis no domínio de jogos computacionais a aplicação de padrõ.pdf",
+          "size_bytes": 243145
+        },
+        {
+          "name": "Soluções reutilizáveis no domínio de jogos computacionais a aplicação de pad.pdf",
+          "size_bytes": 243145
+        },
+        {
+          "name": "Uso de jogos digitais no desenvolvimento de competências curriculares da mat.pdf",
+          "size_bytes": 243145
+        },
+        {
+          "name": "Avaliação de experiência de jogador aplicada ao desenvolvimento de jogos.pdf",
+          "size_bytes": 243145
+        },
+        {
+          "name": "Desenvolvimento de jogos para apoio no ensino de termologia e termodinâmica.pdf",
+          "size_bytes": 243145
+        },
+        {
+          "name": "Desenvolvimento de jogos didáticos para o ensino de Bioquímica (Blender).pdf",
+          "size_bytes": 243145
+        }
+      ],
+      "actual_content_note": "Green Software Lab: Towards an Engineering Discipline for Green Software (project final report, July 2021)"
+    },
+    {
+      "sha256": "9c0ec88674d888e77aa774fe22e12904b7f3ec77bd0aa55cc3676d3d02a4502e",
+      "file_count": 2,
+      "files": [
+        {
+          "name": "Tomo_II_Compendio_Avancado_de_Metodologia_e_Pesquisa_Aplicada_Blender.pdf",
+          "size_bytes": 4018868
+        },
+        {
+          "name": "Tomo_I_Tratado_Enciclopedico_de_Fundamentos_e_Teoria_Blender.pdf",
+          "size_bytes": 4018868
+        }
+      ],
+      "actual_content_note": "Modeling Advection on Directed Graphs using Matérn Gaussian Processes for Traffic Flow; unrelated to Blender asset production"
+    },
+    {
+      "sha256": "cf051a2995275fab2e644b1413dff4f9b12b4cc958dae7dec881f397e26a5fdb",
+      "file_count": 1,
+      "files": [
+        {
+          "name": "Acceleration of Blender Cycles Path-Tracing Engine Using Intel Many Integrated Core Archit.pdf",
+          "size_bytes": 778232
+        }
+      ],
+      "actual_content_note": "Acceleration of Blender Cycles Path-Tracing Engine Using Intel Many Integrated Core Architecture (2015)"
+    }
+  ],
+  "nested_research_zip_entries": [
+    {
+      "name": "DOSSIE_Blender.md",
+      "size_bytes": 87
+    },
+    {
+      "name": "REFERENCIAS_Blender.json",
+      "size_bytes": 17283
+    },
+    {
+      "name": "Artigo_Referencia_Blender.pdf",
+      "size_bytes": 11543
+    }
+  ],
+  "metadata_warnings": [
+    "Original BibTeX/RIS/XML contain generic or unsupported author, date, venue and publication-type fields.",
+    "The original score values have no supplied calculation method and are not used as quality or relevance ratings.",
+    "Ten Estudo_*.md files are generic methodology templates with character-encoding damage.",
+    "The repository index contains general search pages, not individually verified source-code repositories or datasets.",
+    "The small nested archive contains a PDF titled Mídia, opinião pública e política (Paulo Kramer, 1999), not a Blender paper."
+  ],
+  "source_archive_sha256": "0c8a78e98cba1090df74b7ab4fd38189644c9db0021d6393dc8443fd98163201",
+  "other_assets": {
+    "tex_source": {
+      "file": "Artigo_Cientifico_LaTeX_Blender.tex",
+      "observed_issues": [
+        "mojibake/acentos substituídos por interrogações",
+        "resumo genérico sem síntese reproduzível",
+        "referências repetidas e pontuações sem método"
+      ]
+    },
+    "knowledge_graph": {
+      "file": "Grafo_Conhecimento_Epistemologico_Blender.json",
+      "declared_type": "DataCatalog",
+      "scholarly_work_occurrences": 74,
+      "methodological_dimensions": 10,
+      "observed_issue": "replica os registros genéricos do catálogo e a associação Blender não está validada por trabalho"
+    },
+    "study_templates": {
+      "count": 10,
+      "observed_issue": "conteúdo de modelo, dados bibliográficos repetidos, mojibake; não são dez estudos independentes"
+    },
+    "bibliography_exports": {
+      "bibtex_entries": 74,
+      "ris_entries": 74,
+      "xml_record_nodes": 74,
+      "observed_issue": "metadados genéricos não confirmados; autores/periódicos/ano/tipo de publicação não promovidos para catálogo normalizado"
+    },
+    "repository_index": {
+      "file": "Indice_Repositorios_Datasets_e_Codigo_Aberto_Blender.md",
+      "observed_issue": "links são páginas de busca (GitHub, Zenodo, Figshare, OSF, DOAB, DOAJ, BDTD, SciELO, CORE), não repositórios/datasets individuais verificados"
+    }
+  }
+}

@@ -1,0 +1,117 @@
+name: Catalog Anchor Blender matrix
+
+# Executa o add-on dentro do Blender real em cada versão declarada no projeto (P1-1 e P1-2).
+# A matriz precisa conter blender_version_min (catalog_anchor/blender_manifest.toml) e as linhas LTS 4.2 e 4.5 e a série 5.x;
+# tools/quality_gate.py reprova a divergência (check blender_version_matrix).
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: blender-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  blender:
+    name: Blender ${{ matrix.blender }} (${{ matrix.channel }})
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - blender: "4.2.0"
+            channel: LTS
+          - blender: "4.5.0"
+            channel: LTS
+          - blender: "5.3.1"
+            channel: série 5.x
+    env:
+      BLENDER_VERSION: ${{ matrix.blender }}
+      BLENDER_HOME: ${{ github.workspace }}/.blender
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+
+      - name: Install Blender system libraries
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends libxi6 libxxf86vm1 libxfixes3 libxrender1 libxkbcommon0 libsm6 libgl1
+
+      - name: Download and unpack Blender ${{ matrix.blender }}
+        run: |
+          set -euo pipefail
+          major_minor="${BLENDER_VERSION%.*}"
+          archive="blender-${BLENDER_VERSION}-linux-x64.tar.xz"
+          mkdir -p "$BLENDER_HOME"
+          curl --fail --silent --show-error --location \
+            --output "$RUNNER_TEMP/$archive" \
+            "https://download.blender.org/release/Blender${major_minor}/${archive}"
+          tar -xJf "$RUNNER_TEMP/$archive" -C "$BLENDER_HOME" --strip-components=1
+          echo "BLENDER_EXE=$BLENDER_HOME/blender" >> "$GITHUB_ENV"
+
+      - name: Confirm the Blender version
+        run: |
+          set -euo pipefail
+          reported="$("$BLENDER_EXE" --background --factory-startup --version | head -n 1)"
+          echo "$reported" | tee blender-version.txt
+          case "$reported" in
+            *"Blender ${BLENDER_VERSION}"*) ;;
+            *) echo "Versão do Blender divergente da matriz: '$reported'" >&2; exit 1 ;;
+          esac
+
+      - name: Build the extension with the official CLI
+        run: |
+          set -euo pipefail
+          mkdir -p dist logs
+          python tools/blender_extension.py all --blender "$BLENDER_EXE" \
+            --output "dist/catalog_anchor-blender-${BLENDER_VERSION}-official.zip" | tee logs/blender_extension.log
+
+      - name: Run the quality gate with Blender (suites and CLI)
+        env:
+          CATALOG_ANCHOR_OPTIONS_DUMP: ${{ github.workspace }}/logs/blender-options-${{ matrix.blender }}.json
+        run: |
+          set -euo pipefail
+          python tools/quality_gate.py --with-blender --skip-tests --blender "$BLENDER_EXE" \
+            --output "logs/quality-report-blender-${BLENDER_VERSION}.json" | tee logs/quality_gate.log
+
+      - name: Benchmark bpy and compare with the baseline (P9-4)
+        run: |
+          set -euo pipefail
+          mkdir -p logs
+          "$BLENDER_EXE" --background --factory-startup --python tests/blender/bench_bpy.py -- "logs/bpy-bench-${BLENDER_VERSION}.json" | tee logs/bpy_bench.log
+          baseline="tests/blender/baselines/bpy-${BLENDER_VERSION}.json"
+          if [ -f "$baseline" ]; then
+            python -I -B -c 'import json, sys; sys.path.insert(0, "tests/blender"); import bpy_benchmark_schema as s; cur = json.load(open(sys.argv[1], encoding="utf-8")); base = json.load(open(sys.argv[2], encoding="utf-8")); problems = s.compare(cur, base); print("\n".join(problems) or "baseline OK"); sys.exit(1 if problems else 0)' "logs/bpy-bench-${BLENDER_VERSION}.json" "$baseline" | tee -a logs/bpy_bench.log
+          else
+            echo "::warning::Sem baseline bpy para ${BLENDER_VERSION} em tests/blender/baselines/ (gerar com bench_bpy.py e commitar)."
+          fi
+      - name: Record SHA-256 of the build artifacts
+        run: |
+          set -euo pipefail
+          cd dist
+          sha256sum ./*.zip | tee SHA256SUMS.txt
+
+      - name: Upload logs, versions and checksums
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: blender-${{ matrix.blender }}
+          path: |
+            blender-version.txt
+            logs/
+            dist/
+          if-no-files-found: warn
+          retention-days: 30

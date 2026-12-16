@@ -1,0 +1,986 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:catalog-anchor:schema:manifest:v3.1",
+  "title": "Catalog Anchor Export Manifest v3.1",
+  "description": "Sidecar versionado do Catalog Anchor, revisão 3.1 (compatível com o v3 por adição de campos). 'local_structural' identifica verificações locais; somente 'khronos_validated' e 'engine_import_verified' registram validação externa, e null significa 'não executado'.",
+  "type": "object",
+  "required": [
+    "schema",
+    "schema_version",
+    "asset",
+    "export",
+    "coordinate_system",
+    "meshes",
+    "collisions",
+    "sockets",
+    "helpers",
+    "materials",
+    "textures",
+    "collections",
+    "capabilities",
+    "profile_info",
+    "scene",
+    "notes",
+    "custom_props"
+  ],
+  "properties": {
+    "schema": {
+      "const": "catalog_anchor.export_manifest/v3.1"
+    },
+    "schema_version": {
+      "const": 3
+    },
+    "asset": {
+      "type": "object",
+      "required": [
+        "id",
+        "name",
+        "source_blend",
+        "source_scene",
+        "source_blend_sha256",
+        "source_blend_version"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "source_blend": {
+          "type": "string"
+        },
+        "source_scene": {
+          "type": "string"
+        },
+        "source_blend_sha256": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^[a-f0-9]{64}$",
+          "description": "SHA-256 do .blend de origem; null quando o arquivo não foi salvo/lido."
+        },
+        "source_blend_version": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^[0-9]+\\.[0-9]+$",
+          "description": "Versão do Blender que gravou o .blend (cabeçalho do arquivo), por exemplo '4.5'."
+        }
+      },
+      "additionalProperties": false
+    },
+    "export": {
+      "type": "object",
+      "required": [
+        "status",
+        "target",
+        "profile",
+        "format",
+        "options",
+        "addon_version",
+        "blender_version",
+        "output_files",
+        "verification"
+      ],
+      "properties": {
+        "status": {
+          "enum": [
+            "prepared",
+            "verified",
+            "failed"
+          ]
+        },
+        "target": {
+          "enum": [
+            "unreal",
+            "unity",
+            "godot",
+            "web"
+          ]
+        },
+        "profile": {
+          "type": "string",
+          "minLength": 1
+        },
+        "format": {
+          "enum": [
+            "FBX",
+            "GLB",
+            "GLTF",
+            "OBJ",
+            "USD",
+            "USDA",
+            "USDC",
+            "USDZ"
+          ]
+        },
+        "options": {
+          "type": "object"
+        },
+        "addon_version": {
+          "type": "string"
+        },
+        "blender_version": {
+          "type": "string"
+        },
+        "output_files": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "path",
+              "format",
+              "size_bytes",
+              "sha256"
+            ],
+            "properties": {
+              "path": {
+                "type": "string",
+                "minLength": 1
+              },
+              "format": {
+                "type": "string"
+              },
+              "size_bytes": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "sha256": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "pattern": "^[a-f0-9]{64}$"
+              }
+            },
+            "additionalProperties": false
+          }
+        },
+        "verification": {
+          "type": "object",
+          "required": [
+            "level",
+            "external_validator",
+            "khronos_validated",
+            "engine_import_verified",
+            "external"
+          ],
+          "properties": {
+            "level": {
+              "enum": [
+                "not_exported",
+                "local_structural",
+                "external_specification"
+              ]
+            },
+            "external_validator": {
+              "type": "string"
+            },
+            "khronos_validated": {
+              "type": [
+                "boolean",
+                "null"
+              ],
+              "description": "true/false: resultado do Khronos glTF Validator; null: não executado."
+            },
+            "engine_import_verified": {
+              "type": [
+                "boolean",
+                "null"
+              ],
+              "description": "true/false: resultado da importação na engine; null: não executado."
+            },
+            "external": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/externalVerification"
+              }
+            }
+          },
+          "additionalProperties": false
+        }
+      },
+      "additionalProperties": false
+    },
+    "coordinate_system": {
+      "type": "object",
+      "required": [
+        "unit_system",
+        "unit_scale",
+        "unit_name",
+        "scene_forward_axis",
+        "scene_up_axis",
+        "target_forward_axis",
+        "target_up_axis",
+        "file_forward_axis",
+        "file_up_axis",
+        "file_handedness",
+        "file_units"
+      ],
+      "properties": {
+        "unit_system": {
+          "type": "string"
+        },
+        "unit_scale": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "unit_name": {
+          "type": "string"
+        },
+        "scene_forward_axis": {
+          "type": "string"
+        },
+        "scene_up_axis": {
+          "type": "string"
+        },
+        "target_forward_axis": {
+          "type": "string"
+        },
+        "target_up_axis": {
+          "type": "string"
+        },
+        "file_forward_axis": {
+          "type": "string"
+        },
+        "file_up_axis": {
+          "type": "string"
+        },
+        "file_handedness": {
+          "enum": [
+            "right",
+            "left",
+            "unknown"
+          ]
+        },
+        "file_units": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "meshes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "name",
+          "kind",
+          "lod_index",
+          "materials",
+          "collections",
+          "parent",
+          "location_local",
+          "rotation_local_euler_deg",
+          "scale_local",
+          "dimensions",
+          "location_world",
+          "rotation_world_euler_deg",
+          "scale_world",
+          "data_name",
+          "asset_id",
+          "vertex_count",
+          "edge_count",
+          "polygon_count",
+          "triangle_count",
+          "non_manifold_edge_count",
+          "degenerate_face_count",
+          "material_slot_count",
+          "empty_material_slots",
+          "modifier_names",
+          "shape_key_count"
+        ],
+        "properties": {
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "kind": {
+            "type": "string"
+          },
+          "lod_index": {
+            "type": [
+              "integer",
+              "null"
+            ],
+            "minimum": 0
+          },
+          "materials": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "collections": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "parent": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "location_local": {
+            "anyOf": [
+              {
+                "$ref": "#/$defs/vec3"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "rotation_local_euler_deg": {
+            "anyOf": [
+              {
+                "$ref": "#/$defs/vec3"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "scale_local": {
+            "anyOf": [
+              {
+                "$ref": "#/$defs/vec3"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "dimensions": {
+            "$ref": "#/$defs/nullableVec3"
+          },
+          "location_world": {
+            "$ref": "#/$defs/nullableVec3"
+          },
+          "rotation_world_euler_deg": {
+            "$ref": "#/$defs/nullableVec3"
+          },
+          "scale_world": {
+            "$ref": "#/$defs/nullableVec3"
+          },
+          "data_name": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "asset_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "vertex_count": {
+            "$ref": "#/$defs/nullableCount"
+          },
+          "edge_count": {
+            "$ref": "#/$defs/nullableCount"
+          },
+          "polygon_count": {
+            "$ref": "#/$defs/nullableCount"
+          },
+          "triangle_count": {
+            "$ref": "#/$defs/nullableCount"
+          },
+          "non_manifold_edge_count": {
+            "$ref": "#/$defs/nullableCount"
+          },
+          "degenerate_face_count": {
+            "$ref": "#/$defs/nullableCount"
+          },
+          "material_slot_count": {
+            "$ref": "#/$defs/nullableCount"
+          },
+          "empty_material_slots": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "modifier_names": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "shape_key_count": {
+            "type": "integer",
+            "minimum": 0
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "collisions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "name",
+          "target_mesh",
+          "kind",
+          "dimensions",
+          "location_local",
+          "rotation_local_euler_deg",
+          "vertex_count",
+          "triangle_count"
+        ],
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "target_mesh": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "kind": {
+            "type": "string"
+          },
+          "dimensions": {
+            "$ref": "#/$defs/nullableVec3"
+          },
+          "location_local": {
+            "anyOf": [
+              {
+                "$ref": "#/$defs/vec3"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "rotation_local_euler_deg": {
+            "anyOf": [
+              {
+                "$ref": "#/$defs/vec3"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "vertex_count": {
+            "$ref": "#/$defs/nullableCount"
+          },
+          "triangle_count": {
+            "$ref": "#/$defs/nullableCount"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "sockets": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "name",
+          "parent",
+          "location_local",
+          "rotation_local_euler_deg",
+          "location_world",
+          "rotation_world_euler_deg"
+        ],
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "parent": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "location_local": {
+            "anyOf": [
+              {
+                "$ref": "#/$defs/vec3"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "rotation_local_euler_deg": {
+            "anyOf": [
+              {
+                "$ref": "#/$defs/vec3"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "location_world": {
+            "$ref": "#/$defs/nullableVec3"
+          },
+          "rotation_world_euler_deg": {
+            "$ref": "#/$defs/nullableVec3"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "helpers": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "name",
+          "parent",
+          "parent_type",
+          "location_local",
+          "rotation_local_euler_deg",
+          "scale_local",
+          "collections"
+        ],
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "parent": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "parent_type": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "location_local": {
+            "anyOf": [
+              {
+                "$ref": "#/$defs/vec3"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "rotation_local_euler_deg": {
+            "anyOf": [
+              {
+                "$ref": "#/$defs/vec3"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "scale_local": {
+            "anyOf": [
+              {
+                "$ref": "#/$defs/vec3"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "collections": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "materials": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "name",
+          "used_by",
+          "diffuse_color",
+          "use_nodes",
+          "principled_pbr",
+          "image_names",
+          "node_types",
+          "values",
+          "evaluation",
+          "warnings"
+        ],
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "used_by": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "diffuse_color": {
+            "$ref": "#/$defs/nullableVec4"
+          },
+          "use_nodes": {
+            "type": [
+              "boolean",
+              "null"
+            ]
+          },
+          "principled_pbr": {
+            "type": "object"
+          },
+          "image_names": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "node_types": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "values": {
+            "type": "object",
+            "description": "Canais PBR constantes (cores RGBA lineares); canais não avaliados são null."
+          },
+          "evaluation": {
+            "enum": [
+              "constant",
+              "not_evaluated"
+            ]
+          },
+          "warnings": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "textures": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "name",
+          "image_name",
+          "path_hint",
+          "packed",
+          "file_exists",
+          "users_materials",
+          "color_space",
+          "generated",
+          "tiled"
+        ],
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "image_name": {
+            "type": "string"
+          },
+          "path_hint": {
+            "type": "string"
+          },
+          "packed": {
+            "type": "boolean"
+          },
+          "file_exists": {
+            "type": [
+              "boolean",
+              "null"
+            ]
+          },
+          "users_materials": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "color_space": {
+            "type": "string"
+          },
+          "generated": {
+            "type": "boolean"
+          },
+          "tiled": {
+            "type": "boolean"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "collections": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "name",
+          "parent",
+          "objects",
+          "children"
+        ],
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "parent": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "objects": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "children": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "capabilities": {
+      "type": "object",
+      "required": [
+        "supports_sockets",
+        "supports_collisions",
+        "supports_lods",
+        "supports_animations"
+      ],
+      "properties": {
+        "supports_sockets": {
+          "type": "boolean"
+        },
+        "supports_collisions": {
+          "type": "boolean"
+        },
+        "supports_lods": {
+          "type": "boolean"
+        },
+        "supports_animations": {
+          "type": "boolean"
+        }
+      },
+      "additionalProperties": false
+    },
+    "profile_info": {
+      "type": "object",
+      "required": [
+        "label",
+        "engine_dependencies",
+        "notes"
+      ],
+      "properties": {
+        "label": {
+          "type": "string"
+        },
+        "engine_dependencies": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "notes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "scene": {
+      "type": "object",
+      "required": [
+        "frame_start",
+        "frame_end",
+        "fps"
+      ],
+      "properties": {
+        "frame_start": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "frame_end": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "fps": {
+          "type": [
+            "number",
+            "null"
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    "notes": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "custom_props": {
+      "type": "object",
+      "description": "Propriedades customizadas (somente JSON) por objeto exportado.",
+      "additionalProperties": {
+        "type": "object"
+      }
+    },
+    "artifacts": {
+      "type": "object",
+      "description": "Artefatos opcionais anexados após a exportação: snapshot pré-export (P4-5), prévias ortográficas (P4-9), turntable (P4-11/P7-7) e relatório PDF (P4-8).",
+      "properties": {
+        "pre_export_snapshot": {
+          "type": "object",
+          "required": ["path", "sha256", "size_bytes", "reused", "layout"],
+          "properties": {
+            "path": {"type": "string", "minLength": 1},
+            "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+            "size_bytes": {"type": "integer", "minimum": 0},
+            "reused": {"type": "boolean"},
+            "layout": {"enum": ["files", "store"]},
+            "version": {"type": "integer", "minimum": 1},
+            "index": {"type": ["string", "null"]}
+          },
+          "additionalProperties": false
+        },
+        "previews": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["view", "path", "sha256", "width", "height", "kind"],
+            "properties": {
+              "view": {"type": "string", "minLength": 1},
+              "path": {"type": "string", "minLength": 1},
+              "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+              "width": {"type": "integer", "minimum": 1},
+              "height": {"type": "integer", "minimum": 1},
+              "kind": {"const": "technical_ortho"},
+              "triangles": {"type": "integer", "minimum": 0}
+            },
+            "additionalProperties": false
+          }
+        },
+        "turntable": {
+          "type": "object",
+          "required": ["frames", "files"],
+          "properties": {
+            "frames": {"type": "integer", "minimum": 1},
+            "files": {"type": "array", "items": {"type": "string", "minLength": 1}},
+            "closeups": {"type": "array", "items": {"type": "string", "minLength": 1}}
+          },
+          "additionalProperties": false
+        },
+        "report_pdf": {
+          "type": "object",
+          "required": ["path", "sha256", "size_bytes", "locale"],
+          "properties": {
+            "path": {"type": "string", "minLength": 1},
+            "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+            "size_bytes": {"type": "integer", "minimum": 0},
+            "locale": {"enum": ["pt_BR", "en_US"]}
+          },
+          "additionalProperties": false
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "$defs": {
+    "vec3": {
+      "type": "array",
+      "items": {
+        "type": "number"
+      },
+      "minItems": 3,
+      "maxItems": 3
+    },
+    "nullableVec3": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/vec3"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "nullableVec4": {
+      "anyOf": [
+        {
+          "type": "array",
+          "items": {
+            "type": "number"
+          },
+          "minItems": 4,
+          "maxItems": 4
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "nullableCount": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 0
+    },
+    "externalVerification": {
+      "type": "object",
+      "required": [
+        "kind",
+        "tool",
+        "version",
+        "passed",
+        "details"
+      ],
+      "properties": {
+        "kind": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9_]*$"
+        },
+        "tool": {
+          "type": "string",
+          "minLength": 1
+        },
+        "version": {
+          "type": "string",
+          "minLength": 1
+        },
+        "passed": {
+          "type": "boolean"
+        },
+        "details": {}
+      },
+      "additionalProperties": false
+    }
+  },
+  "additionalProperties": false
+}

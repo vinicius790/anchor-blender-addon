@@ -1,0 +1,166 @@
+{
+  "format": "catalog-anchor-animation-fixture",
+  "fps": 24,
+  "frame_end": 96,
+  "frame_start": 1,
+  "objects": {
+    "Cart_Body": {
+      "fcurves": [
+        {
+          "data_path": "location",
+          "frames": [
+            1.0,
+            96.0
+          ],
+          "index": 0,
+          "keyframes": 2
+        },
+        {
+          "data_path": "location",
+          "frames": [
+            1.0,
+            96.0
+          ],
+          "index": 1,
+          "keyframes": 2
+        },
+        {
+          "data_path": "location",
+          "frames": [
+            1.0,
+            96.0
+          ],
+          "index": 2,
+          "keyframes": 2
+        }
+      ],
+      "parent": null,
+      "type": "MESH"
+    },
+    "Caster_FL_Swivel": {
+      "fcurves": [
+        {
+          "data_path": "rotation_euler",
+          "frames": [
+            1.0,
+            48.0,
+            96.0
+          ],
+          "index": 2,
+          "keyframes": 3
+        }
+      ],
+      "parent": "Cart_Body",
+      "type": "EMPTY"
+    },
+    "Caster_FL_Wheel": {
+      "fcurves": [
+        {
+          "data_path": "rotation_euler",
+          "frames": [
+            1.0,
+            96.0
+          ],
+          "index": 0,
+          "keyframes": 2
+        }
+      ],
+      "parent": "Caster_FL_Swivel",
+      "type": "MESH"
+    },
+    "Caster_FR_Swivel": {
+      "fcurves": [
+        {
+          "data_path": "rotation_euler",
+          "frames": [
+            1.0,
+            48.0,
+            96.0
+          ],
+          "index": 2,
+          "keyframes": 3
+        }
+      ],
+      "parent": "Cart_Body",
+      "type": "EMPTY"
+    },
+    "Caster_FR_Wheel": {
+      "fcurves": [
+        {
+          "data_path": "rotation_euler",
+          "frames": [
+            1.0,
+            96.0
+          ],
+          "index": 0,
+          "keyframes": 2
+        }
+      ],
+      "parent": "Caster_FR_Swivel",
+      "type": "MESH"
+    },
+    "Caster_RL_Swivel": {
+      "fcurves": [
+        {
+          "data_path": "rotation_euler",
+          "frames": [
+            1.0,
+            48.0,
+            96.0
+          ],
+          "index": 2,
+          "keyframes": 3
+        }
+      ],
+      "parent": "Cart_Body",
+      "type": "EMPTY"
+    },
+    "Caster_RL_Wheel": {
+      "fcurves": [
+        {
+          "data_path": "rotation_euler",
+          "frames": [
+            1.0,
+            96.0
+          ],
+          "index": 0,
+          "keyframes": 2
+        }
+      ],
+      "parent": "Caster_RL_Swivel",
+      "type": "MESH"
+    },
+    "Caster_RR_Swivel": {
+      "fcurves": [
+        {
+          "data_path": "rotation_euler",
+          "frames": [
+            1.0,
+            48.0,
+            96.0
+          ],
+          "index": 2,
+          "keyframes": 3
+        }
+      ],
+      "parent": "Cart_Body",
+      "type": "EMPTY"
+    },
+    "Caster_RR_Wheel": {
+      "fcurves": [
+        {
+          "data_path": "rotation_euler",
+          "frames": [
+            1.0,
+            96.0
+          ],
+          "index": 0,
+          "keyframes": 2
+        }
+      ],
+      "parent": "Caster_RR_Swivel",
+      "type": "MESH"
+    }
+  },
+  "version": 1
+}

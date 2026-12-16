@@ -1,0 +1,1302 @@
+{
+  "duplicate_groups": [
+    {
+      "id": "dup-a3a4209bf6",
+      "kind": "pdf",
+      "member_count": 11,
+      "members": [
+        "Blender/Avaliação de experiência de jogador aplicada ao desenvolvimento de jogos.pdf",
+        "Blender/Desenvolvimento de jogos computadorizados para auxiliar a aquisição da base.pdf",
+        "Blender/Desenvolvimento de jogos didáticos para o ensino de Bioquímica (Blender).pdf",
+        "Blender/Desenvolvimento de jogos didáticos para o ensino de Bioquímica - Blender.pdf",
+        "Blender/Desenvolvimento de jogos para apoio no ensino de termologia e termodinâmica.pdf",
+        "Blender/Desenvolvimento de uma metodologia para elaboração de jogos educacionais par.pdf",
+        "Blender/Etnoarchaeogaming o desenvolvimento e a aplicação de jogos que conectam arqu.pdf",
+        "Blender/Robot ARena uma infra-estrutura para o desenvolvimento de jogos com realidad.pdf",
+        "Blender/Soluções reutilizáveis no domínio de jogos computacionais a aplicação de pad.pdf",
+        "Blender/Soluções reutilizáveis no domínio de jogos computacionais a aplicação de padrõ.pdf",
+        "Blender/Uso de jogos digitais no desenvolvimento de competências curriculares da mat.pdf"
+      ],
+      "sha1": "a3a4209bf6aaf99232f43828519644992aa1745b",
+      "sha256": "71254754ddc3c3c0bd58e9f0c09b02abe440e0b3e5221a0931eb85a52cd42490",
+      "size_bytes": 243145
+    },
+    {
+      "id": "dup-a70c77bcda",
+      "kind": "pdf",
+      "member_count": 2,
+      "members": [
+        "Blender/Tomo_II_Compendio_Avancado_de_Metodologia_e_Pesquisa_Aplicada_Blender.pdf",
+        "Blender/Tomo_I_Tratado_Enciclopedico_de_Fundamentos_e_Teoria_Blender.pdf"
+      ],
+      "sha1": "a70c77bcda6a40d0926b54edcd6726dcb662bc1d",
+      "sha256": "9c0ec88674d888e77aa774fe22e12904b7f3ec77bd0aa55cc3676d3d02a4502e",
+      "size_bytes": 4018868
+    }
+  ],
+  "files": [
+    {
+      "container": null,
+      "duplicate_group": null,
+      "kind": "pdf",
+      "path": "Blender/Acceleration of Blender Cycles Path-Tracing Engine Using Intel Many Integrated Core Archit.pdf",
+      "sha1": "f68e9f483127bd07e19fcebaf43481f87b0d18f1",
+      "sha256": "cf051a2995275fab2e644b1413dff4f9b12b4cc958dae7dec881f397e26a5fdb",
+      "size_bytes": 778232
+    },
+    {
+      "container": null,
+      "duplicate_group": null,
+      "kind": "tex",
+      "path": "Blender/Artigo_Cientifico_LaTeX_Blender.tex",
+      "sha1": "b56781e186c0ecb885b30ac5bdfe87a871bb5075",
+      "sha256": "3b41778c39f678a7210864769b8871d1ce5739cffaff498a7d54a604e883e023",
+      "size_bytes": 4750
+    },
+    {
+      "container": null,
+      "duplicate_group": "dup-a3a4209bf6",
+      "kind": "pdf",
+      "path": "Blender/Avaliação de experiência de jogador aplicada ao desenvolvimento de jogos.pdf",
+      "sha1": "a3a4209bf6aaf99232f43828519644992aa1745b",
+      "sha256": "71254754ddc3c3c0bd58e9f0c09b02abe440e0b3e5221a0931eb85a52cd42490",
+      "size_bytes": 243145
+    },
+    {
+      "container": null,
+      "duplicate_group": null,
+      "kind": "bibtex",
+      "path": "Blender/Base_Bibliografia_BibTeX_Blender.bib",
+      "sha1": "8becc589e0cf532497b39f97909fba584f12a3e2",
+      "sha256": "17636cd260fa4cb07eebc1b8b04736dc905e91945dbc0d8f0943a38b3ed5aaaf",
+      "size_bytes": 38212
+    },
+    {
+      "container": null,
+      "duplicate_group": null,
+      "kind": "json",
+      "path": "Blender/Base_Indexada_Artigos_e_Pesquisas_Blender.json",
+      "sha1": "225bb0c1fa6d8582fdf5e7c64afe7f8ada8823eb",
+      "sha256": "bde711804f744c1a2bd27431b3189deff823e044b4144d0e8e5ec586318ee543",
+      "size_bytes": 18189
+    },
+    {
+      "container": null,
+      "duplicate_group": null,
+      "kind": "markdown",
+      "path": "Blender/Catalogo_Sistematico_de_Referencias_Blender.md",
+      "sha1": "c156beb4e1ec24b08ccb2ba988068d4f0857f5a1",
+      "sha256": "42f9b66018507d8f27ecbeabf6da3b840c5cd5c054ad9796260d440f7b58d01f",
+      "size_bytes": 15778
+    },
+    {
+      "container": null,
+      "duplicate_group": "dup-a3a4209bf6",
+      "kind": "pdf",
+      "path": "Blender/Desenvolvimento de jogos computadorizados para auxiliar a aquisição da base.pdf",
+      "sha1": "a3a4209bf6aaf99232f43828519644992aa1745b",
+      "sha256": "71254754ddc3c3c0bd58e9f0c09b02abe440e0b3e5221a0931eb85a52cd42490",
+      "size_bytes": 243145
+    },
+    {
+      "container": null,
+      "duplicate_group": "dup-a3a4209bf6",
+      "kind": "pdf",
+      "path": "Blender/Desenvolvimento de jogos didáticos para o ensino de Bioquímica (Blender).pdf",
+      "sha1": "a3a4209bf6aaf99232f43828519644992aa1745b",
+      "sha256": "71254754ddc3c3c0bd58e9f0c09b02abe440e0b3e5221a0931eb85a52cd42490",
+      "size_bytes": 243145
+    },
+    {
+      "container": null,
+      "duplicate_group": "dup-a3a4209bf6",
+      "kind": "pdf",
+      "path": "Blender/Desenvolvimento de jogos didáticos para o ensino de Bioquímica - Blender.pdf",
+      "sha1": "a3a4209bf6aaf99232f43828519644992aa1745b",
+      "sha256": "71254754ddc3c3c0bd58e9f0c09b02abe440e0b3e5221a0931eb85a52cd42490",
+      "size_bytes": 243145
+    },
+    {
+      "container": null,
+      "duplicate_group": "dup-a3a4209bf6",
+      "kind": "pdf",
+      "path": "Blender/Desenvolvimento de jogos para apoio no ensino de termologia e termodinâmica.pdf",
+      "sha1": "a3a4209bf6aaf99232f43828519644992aa1745b",
+      "sha256": "71254754ddc3c3c0bd58e9f0c09b02abe440e0b3e5221a0931eb85a52cd42490",
+      "size_bytes": 243145
+    },
+    {
+      "container": null,
+      "duplicate_group": "dup-a3a4209bf6",
+      "kind": "pdf",
+      "path": "Blender/Desenvolvimento de uma metodologia para elaboração de jogos educacionais par.pdf",
+      "sha1": "a3a4209bf6aaf99232f43828519644992aa1745b",
+      "sha256": "71254754ddc3c3c0bd58e9f0c09b02abe440e0b3e5221a0931eb85a52cd42490",
+      "size_bytes": 243145
+    },
+    {
+      "container": null,
+      "duplicate_group": null,
+      "kind": "markdown",
+      "path": "Blender/Dossie_de_Pesquisa_e_Artigos_Blender.md",
+      "sha1": "50c47f81291a205b236a38c15a39319cf98a4339",
+      "sha256": "e7cc14d83b88e1b56b9a1d8fd7dca1915a2a838c665ccf71c607c4700374f970",
+      "size_bytes": 22698
+    },
+    {
+      "container": null,
+      "duplicate_group": null,
+      "kind": "markdown",
+      "path": "Blender/Estudo_01_Epistemologia_e_Fundamentos_Teoricos_Blender.md",
+      "sha1": "22880b97f0c6988858fbf2117d2766bd9dc2aad9",
+      "sha256": "26a269bdb93ac78fa91a75762b3759641a8c7afe7a1709108696c69980eb1e11",
+      "size_bytes": 2342
+    },
+    {
+      "container": null,
+      "duplicate_group": null,
+      "kind": "markdown",
+      "path": "Blender/Estudo_02_Metodologia_Cientifica_e_Experimental_Blender.md",
+      "sha1": "ea3bdff219c03a89c289f24a25358a237dbd35b4",
+      "sha256": "e94af12074164a94607630b564805fe7ec1c735cb79b085d86946aa28113057e",
+      "size_bytes": 2340
+    },
+    {
+      "container": null,
+      "duplicate_group": null,
+      "kind": "markdown",
+      "path": "Blender/Estudo_03_Modelagem_Analitica_e_Computacional_Blender.md",
+      "sha1": "5f6edf4e8e82e8853cc7a8eeed49268596a02217",
+      "sha256": "95a333bf33e7022a7c631826328271a7b2d68fc18e143d4654b6dd1ba982b390",
+      "size_bytes": 2309
+    },
+    {
+      "container": null,
+      "duplicate_group": null,
+      "kind": "markdown",
+      "path": "Blender/Estudo_04_Estado_da_Arte_e_Revisao_Sistematica_Blender.md",
+      "sha1": "59c4ceb0a8a79cac9fd62696303daa66972d1ecd",
+      "sha256": "9538a9229c34565b1463ee39989e5c58bee00b66a12a860207c5e7fdae40217a",
+      "size_bytes": 2317
+    },
+    {
+      "container": null,
+      "duplicate_group": null,
+      "kind": "markdown",
+      "path": "Blender/Estudo_05_Estudos_de_Caso_e_Aplicacoes_Praticas_Blender.md",
+      "sha1": "52f75945b04a42db05b0193b10a33b22966c6b9d",
+      "sha256": "e212143fc809f5f29675ca2038e46a76d271a14b13d4a00f68232d6c758b1a17",
+      "size_bytes": 2317
+    },
+    {
+      "container": null,
+      "duplicate_group": null,
+      "kind": "markdown",
+      "path": "Blender/Estudo_06_Analise_Comparativa_e_Normas_Tecnicas_Blender.md",
+      "sha1": "1183e6517488cd33c14a7898cbf2d439ea12078c",
+      "sha256": "6013b513f40bcd6af5622ca6cd1bc35ca79a6159e6870ff99a96eb42a5bd8baa",
+      "size_bytes": 2344
+    },
+    {
+      "container": null,
+      "duplicate_group": null,
+      "kind": "markdown",
+      "path": "Blender/Estudo_07_Historiografia_e_Evolucao_Conceitual_Blender.md",
+      "sha1": "53926c554f2a6d25ee256a6233f0b1524fbe39c4",
+      "sha256": "f46ad5f4b373e472af4344f05434588d1af7618d3f30777fc0044db6a67009fc",
+      "size_bytes": 2349
+    },
+    {
+      "container": null,
+      "duplicate_group": null,
+      "kind": "markdown",
+      "path": "Blender/Estudo_08_Fronteiras_de_Pesquisa_e_Inovacoes_Blender.md",
+      "sha1": "6527f28e40cb2831b6ebf203b6ac4a89042841f0",
+      "sha256": "974e7b43b2772bbdf40c656e9d02c55b3ce9eb31435abab1e377af9f469aeccd",
+      "size_bytes": 2412
+    },
+    {
+      "container": null,
+      "duplicate_group": null,
+      "kind": "markdown",
+      "path": "Blender/Estudo_09_Protocolos_Operacionais_e_Diretrizes_Blender.md",
+      "sha1": "2299da22cc8ede2a8d1de804b0ac6be37e350e6e",
+      "sha256": "36d50de0a6b8140f63200057e03dc28a1ad368421e299a01058e00da2e10f694",
+      "size_bytes": 2445
+    },
+    {
+      "container": null,
+      "duplicate_group": null,
+      "kind": "markdown",
+      "path": "Blender/Estudo_10_Sintese_Critica_e_Meta_Analise_Blender.md",
+      "sha1": "652f87050c25dfc5402b20f074a945cc3425547e",
+      "sha256": "6ab29ad4e04ec9335f20731ffbcb1f73076eea0a511ba1d542ac6b3ec8bb0898",
+      "size_bytes": 2460
+    },
+    {
+      "container": null,
+      "duplicate_group": "dup-a3a4209bf6",
+      "kind": "pdf",
+      "path": "Blender/Etnoarchaeogaming o desenvolvimento e a aplicação de jogos que conectam arqu.pdf",
+      "sha1": "a3a4209bf6aaf99232f43828519644992aa1745b",
+      "sha256": "71254754ddc3c3c0bd58e9f0c09b02abe440e0b3e5221a0931eb85a52cd42490",
+      "size_bytes": 243145
+    },
+    {
+      "container": null,
+      "duplicate_group": null,
+      "kind": "json",
+      "path": "Blender/Grafo_Conhecimento_Epistemologico_Blender.json",
+      "sha1": "b953d6744bfdbe3b8c8129258cdb05f4b51ca10a",
+      "sha256": "80d4b8222c4ad32900b5b42ec9eb5c079ccb14ec4d029b567657ada0732ed86f",
+      "size_bytes": 31097
+    },
+    {
+      "container": null,
+      "duplicate_group": null,
+      "kind": "markdown",
+      "path": "Blender/Indice_Repositorios_Datasets_e_Codigo_Aberto_Blender.md",
+      "sha1": "d2b252267b59270a4e522bd9e03ee56adfad5ce3",
+      "sha256": "5a4a25558a36e619e7cf431ea3b7425054bd6b8998ffa391406ebc141b2adb41",
+      "size_bytes": 1481
+    },
+    {
+      "container": null,
+      "duplicate_group": null,
+      "kind": "xml",
+      "path": "Blender/Metadados_Acad_DublinCore_JATS_Blender.xml",
+      "sha1": "f781beffb8a0395ab1d5f74d5e6cc8f47565106f",
+      "sha256": "936661bfc47895d5af1ca1564bba5e675ef57c21272d2583d59fd1293face4c0",
+      "size_bytes": 33584
+    },
+    {
+      "container": null,
+      "duplicate_group": null,
+      "kind": "zip",
+      "path": "Blender/Pacote_Completo_Pesquisas_e_Dados_Blender.zip",
+      "sha1": "bab64e648716881b972ee0b41d908fb493de5939",
+      "sha256": "9eb9a55b3f68ef8f37a0c6d34355ae5f4f9ec4f591a54e47e6422fa045b2087d",
+      "size_bytes": 13147
+    },
+    {
+      "container": "Blender/Pacote_Completo_Pesquisas_e_Dados_Blender.zip",
+      "duplicate_group": null,
+      "kind": "pdf",
+      "path": "Blender/Pacote_Completo_Pesquisas_e_Dados_Blender.zip!/Artigo_Referencia_Blender.pdf",
+      "sha1": "790a592136d1dd46056183500458ab3057519cc0",
+      "sha256": "37d2e0d0f9bc432818a54b80fb30d1bb89dd0d6c41da4def3c96a29813393140",
+      "size_bytes": 11543
+    },
+    {
+      "container": "Blender/Pacote_Completo_Pesquisas_e_Dados_Blender.zip",
+      "duplicate_group": null,
+      "kind": "markdown",
+      "path": "Blender/Pacote_Completo_Pesquisas_e_Dados_Blender.zip!/DOSSIE_Blender.md",
+      "sha1": "e5c7e3148c0ddba19c0fe0c94f9b3e180ce61f4d",
+      "sha256": "aa78f0e9a1c661f3f45599d42fe8c0a681306b8cdc200440f3cae63955135351",
+      "size_bytes": 87
+    },
+    {
+      "container": "Blender/Pacote_Completo_Pesquisas_e_Dados_Blender.zip",
+      "duplicate_group": null,
+      "kind": "json",
+      "path": "Blender/Pacote_Completo_Pesquisas_e_Dados_Blender.zip!/REFERENCIAS_Blender.json",
+      "sha1": "4d73bccb400e07641a4fddfa9d7e1a177f2816e0",
+      "sha256": "2a08eee45f93cab71debef56b85f3d5a6e3c9f16d91f4bae9e7df003f06209db",
+      "size_bytes": 17283
+    },
+    {
+      "container": null,
+      "duplicate_group": null,
+      "kind": "csv",
+      "path": "Blender/Planilha_Catalogo_Cientifico_Blender.csv",
+      "sha1": "98ca0ea80bdc9e214d32b639cd3b1497ed57acfc",
+      "sha256": "4d7a9cb810aae1d57d2f13a0835850cefdb67a09f07ada663b6bcfc5c601757d",
+      "size_bytes": 17114
+    },
+    {
+      "container": null,
+      "duplicate_group": null,
+      "kind": "ris",
+      "path": "Blender/Referencias_Cientificas_Zotero_Mendeley_Blender.ris",
+      "sha1": "94bb16a5270d0f2ae98c3efec4b360c86e3d8ae1",
+      "sha256": "7203f4ccb87ab7a62295b36664385878cc3cd737d0027f7d464693b2a36730c6",
+      "size_bytes": 26224
+    },
+    {
+      "container": null,
+      "duplicate_group": "dup-a3a4209bf6",
+      "kind": "pdf",
+      "path": "Blender/Robot ARena uma infra-estrutura para o desenvolvimento de jogos com realidad.pdf",
+      "sha1": "a3a4209bf6aaf99232f43828519644992aa1745b",
+      "sha256": "71254754ddc3c3c0bd58e9f0c09b02abe440e0b3e5221a0931eb85a52cd42490",
+      "size_bytes": 243145
+    },
+    {
+      "container": null,
+      "duplicate_group": "dup-a3a4209bf6",
+      "kind": "pdf",
+      "path": "Blender/Soluções reutilizáveis no domínio de jogos computacionais a aplicação de pad.pdf",
+      "sha1": "a3a4209bf6aaf99232f43828519644992aa1745b",
+      "sha256": "71254754ddc3c3c0bd58e9f0c09b02abe440e0b3e5221a0931eb85a52cd42490",
+      "size_bytes": 243145
+    },
+    {
+      "container": null,
+      "duplicate_group": "dup-a3a4209bf6",
+      "kind": "pdf",
+      "path": "Blender/Soluções reutilizáveis no domínio de jogos computacionais a aplicação de padrõ.pdf",
+      "sha1": "a3a4209bf6aaf99232f43828519644992aa1745b",
+      "sha256": "71254754ddc3c3c0bd58e9f0c09b02abe440e0b3e5221a0931eb85a52cd42490",
+      "size_bytes": 243145
+    },
+    {
+      "container": null,
+      "duplicate_group": null,
+      "kind": "zip",
+      "path": "Blender/Super_Acervo_1000_Artigos_Pesquisas_e_Estudos_Blender.zip",
+      "sha1": "53b62dd90edc6af258de98521870115bfa798651",
+      "sha256": "539e21465911b0d504dea5db9df22ab77c77ff66759a519b0ff36248612e92a5",
+      "size_bytes": 678454
+    },
+    {
+      "container": null,
+      "duplicate_group": "dup-a70c77bcda",
+      "kind": "pdf",
+      "path": "Blender/Tomo_II_Compendio_Avancado_de_Metodologia_e_Pesquisa_Aplicada_Blender.pdf",
+      "sha1": "a70c77bcda6a40d0926b54edcd6726dcb662bc1d",
+      "sha256": "9c0ec88674d888e77aa774fe22e12904b7f3ec77bd0aa55cc3676d3d02a4502e",
+      "size_bytes": 4018868
+    },
+    {
+      "container": null,
+      "duplicate_group": "dup-a70c77bcda",
+      "kind": "pdf",
+      "path": "Blender/Tomo_I_Tratado_Enciclopedico_de_Fundamentos_e_Teoria_Blender.pdf",
+      "sha1": "a70c77bcda6a40d0926b54edcd6726dcb662bc1d",
+      "sha256": "9c0ec88674d888e77aa774fe22e12904b7f3ec77bd0aa55cc3676d3d02a4502e",
+      "size_bytes": 4018868
+    },
+    {
+      "container": null,
+      "duplicate_group": "dup-a3a4209bf6",
+      "kind": "pdf",
+      "path": "Blender/Uso de jogos digitais no desenvolvimento de competências curriculares da mat.pdf",
+      "sha1": "a3a4209bf6aaf99232f43828519644992aa1745b",
+      "sha256": "71254754ddc3c3c0bd58e9f0c09b02abe440e0b3e5221a0931eb85a52cd42490",
+      "size_bytes": 243145
+    }
+  ],
+  "files_omitted_as_template_members": 1001,
+  "issues": [
+    {
+      "code": "PDF_CLAIMS_BLENDER_UNRELATED",
+      "evidence": {
+        "sha1": "a3a4209bf6aaf99232f43828519644992aa1745b"
+      },
+      "message": "O nome menciona Blender, mas o conteúdo verificado trata de: Engenharia de software verde: eficiência energética de software (arXiv cs.SE).",
+      "path": "Blender/Desenvolvimento de jogos didáticos para o ensino de Bioquímica (Blender).pdf",
+      "severity": "error"
+    },
+    {
+      "code": "PDF_CLAIMS_BLENDER_UNRELATED",
+      "evidence": {
+        "sha1": "a3a4209bf6aaf99232f43828519644992aa1745b"
+      },
+      "message": "O nome menciona Blender, mas o conteúdo verificado trata de: Engenharia de software verde: eficiência energética de software (arXiv cs.SE).",
+      "path": "Blender/Desenvolvimento de jogos didáticos para o ensino de Bioquímica - Blender.pdf",
+      "severity": "error"
+    },
+    {
+      "code": "PDF_CLAIMS_BLENDER_UNRELATED",
+      "evidence": {
+        "sha1": "790a592136d1dd46056183500458ab3057519cc0"
+      },
+      "message": "O nome menciona Blender, mas o conteúdo verificado trata de: Ciência política: resenha sobre mídia e opinião pública (Revista de Sociologia e Política, nº 13, 1999).",
+      "path": "Blender/Pacote_Completo_Pesquisas_e_Dados_Blender.zip!/Artigo_Referencia_Blender.pdf",
+      "severity": "error"
+    },
+    {
+      "code": "PDF_CLAIMS_BLENDER_UNRELATED",
+      "evidence": {
+        "sha1": "a70c77bcda6a40d0926b54edcd6726dcb662bc1d"
+      },
+      "message": "O nome menciona Blender, mas o conteúdo verificado trata de: Análise numérica: advecção-difusão em grafos dirigidos com processos gaussianos de Matérn (arXiv math.NA).",
+      "path": "Blender/Tomo_II_Compendio_Avancado_de_Metodologia_e_Pesquisa_Aplicada_Blender.pdf",
+      "severity": "error"
+    },
+    {
+      "code": "PDF_CLAIMS_BLENDER_UNRELATED",
+      "evidence": {
+        "sha1": "a70c77bcda6a40d0926b54edcd6726dcb662bc1d"
+      },
+      "message": "O nome menciona Blender, mas o conteúdo verificado trata de: Análise numérica: advecção-difusão em grafos dirigidos com processos gaussianos de Matérn (arXiv math.NA).",
+      "path": "Blender/Tomo_I_Tratado_Enciclopedico_de_Fundamentos_e_Teoria_Blender.pdf",
+      "severity": "error"
+    },
+    {
+      "code": "PDF_MISLABELED",
+      "evidence": {
+        "actual_title": "Green Software Lab: Towards an Engineering Discipline for Green Software — Project's Final Report",
+        "identifiers": [
+          "arXiv:2108.03028"
+        ],
+        "score": 0.0,
+        "sha1": "a3a4209bf6aaf99232f43828519644992aa1745b"
+      },
+      "message": "Rotulado errado: o nome alega 'Avaliação de experiência de jogador aplicada ao desenvolvimento de jogos', mas o conteúdo é 'Green Software Lab: Towards an Engineering Discipline for Green Software — Project's Final Report'.",
+      "path": "Blender/Avaliação de experiência de jogador aplicada ao desenvolvimento de jogos.pdf",
+      "severity": "error"
+    },
+    {
+      "code": "PDF_MISLABELED",
+      "evidence": {
+        "actual_title": "Green Software Lab: Towards an Engineering Discipline for Green Software — Project's Final Report",
+        "identifiers": [
+          "arXiv:2108.03028"
+        ],
+        "score": 0.0,
+        "sha1": "a3a4209bf6aaf99232f43828519644992aa1745b"
+      },
+      "message": "Rotulado errado: o nome alega 'Desenvolvimento de jogos computadorizados para auxiliar a aquisição da base', mas o conteúdo é 'Green Software Lab: Towards an Engineering Discipline for Green Software — Project's Final Report'.",
+      "path": "Blender/Desenvolvimento de jogos computadorizados para auxiliar a aquisição da base.pdf",
+      "severity": "error"
+    },
+    {
+      "code": "PDF_MISLABELED",
+      "evidence": {
+        "actual_title": "Green Software Lab: Towards an Engineering Discipline for Green Software — Project's Final Report",
+        "identifiers": [
+          "arXiv:2108.03028"
+        ],
+        "score": 0.0,
+        "sha1": "a3a4209bf6aaf99232f43828519644992aa1745b"
+      },
+      "message": "Rotulado errado: o nome alega 'Desenvolvimento de jogos didáticos para o ensino de Bioquímica (Blender)', mas o conteúdo é 'Green Software Lab: Towards an Engineering Discipline for Green Software — Project's Final Report'.",
+      "path": "Blender/Desenvolvimento de jogos didáticos para o ensino de Bioquímica (Blender).pdf",
+      "severity": "error"
+    },
+    {
+      "code": "PDF_MISLABELED",
+      "evidence": {
+        "actual_title": "Green Software Lab: Towards an Engineering Discipline for Green Software — Project's Final Report",
+        "identifiers": [
+          "arXiv:2108.03028"
+        ],
+        "score": 0.0,
+        "sha1": "a3a4209bf6aaf99232f43828519644992aa1745b"
+      },
+      "message": "Rotulado errado: o nome alega 'Desenvolvimento de jogos didáticos para o ensino de Bioquímica - Blender', mas o conteúdo é 'Green Software Lab: Towards an Engineering Discipline for Green Software — Project's Final Report'.",
+      "path": "Blender/Desenvolvimento de jogos didáticos para o ensino de Bioquímica - Blender.pdf",
+      "severity": "error"
+    },
+    {
+      "code": "PDF_MISLABELED",
+      "evidence": {
+        "actual_title": "Green Software Lab: Towards an Engineering Discipline for Green Software — Project's Final Report",
+        "identifiers": [
+          "arXiv:2108.03028"
+        ],
+        "score": 0.0,
+        "sha1": "a3a4209bf6aaf99232f43828519644992aa1745b"
+      },
+      "message": "Rotulado errado: o nome alega 'Desenvolvimento de jogos para apoio no ensino de termologia e termodinâmica', mas o conteúdo é 'Green Software Lab: Towards an Engineering Discipline for Green Software — Project's Final Report'.",
+      "path": "Blender/Desenvolvimento de jogos para apoio no ensino de termologia e termodinâmica.pdf",
+      "severity": "error"
+    },
+    {
+      "code": "PDF_MISLABELED",
+      "evidence": {
+        "actual_title": "Green Software Lab: Towards an Engineering Discipline for Green Software — Project's Final Report",
+        "identifiers": [
+          "arXiv:2108.03028"
+        ],
+        "score": 0.0,
+        "sha1": "a3a4209bf6aaf99232f43828519644992aa1745b"
+      },
+      "message": "Rotulado errado: o nome alega 'Desenvolvimento de uma metodologia para elaboração de jogos educacionais par', mas o conteúdo é 'Green Software Lab: Towards an Engineering Discipline for Green Software — Project's Final Report'.",
+      "path": "Blender/Desenvolvimento de uma metodologia para elaboração de jogos educacionais par.pdf",
+      "severity": "error"
+    },
+    {
+      "code": "PDF_MISLABELED",
+      "evidence": {
+        "actual_title": "Green Software Lab: Towards an Engineering Discipline for Green Software — Project's Final Report",
+        "identifiers": [
+          "arXiv:2108.03028"
+        ],
+        "score": 0.0,
+        "sha1": "a3a4209bf6aaf99232f43828519644992aa1745b"
+      },
+      "message": "Rotulado errado: o nome alega 'Etnoarchaeogaming o desenvolvimento e a aplicação de jogos que conectam arqu', mas o conteúdo é 'Green Software Lab: Towards an Engineering Discipline for Green Software — Project's Final Report'.",
+      "path": "Blender/Etnoarchaeogaming o desenvolvimento e a aplicação de jogos que conectam arqu.pdf",
+      "severity": "error"
+    },
+    {
+      "code": "PDF_MISLABELED",
+      "evidence": {
+        "actual_title": "Mídia, opinião pública e política",
+        "identifiers": [],
+        "score": 0.0,
+        "sha1": "790a592136d1dd46056183500458ab3057519cc0"
+      },
+      "message": "Rotulado errado: o nome alega 'Artigo Referencia Blender', mas o conteúdo é 'Mídia, opinião pública e política'.",
+      "path": "Blender/Pacote_Completo_Pesquisas_e_Dados_Blender.zip!/Artigo_Referencia_Blender.pdf",
+      "severity": "error"
+    },
+    {
+      "code": "PDF_MISLABELED",
+      "evidence": {
+        "actual_title": "Green Software Lab: Towards an Engineering Discipline for Green Software — Project's Final Report",
+        "identifiers": [
+          "arXiv:2108.03028"
+        ],
+        "score": 0.0,
+        "sha1": "a3a4209bf6aaf99232f43828519644992aa1745b"
+      },
+      "message": "Rotulado errado: o nome alega 'Robot ARena uma infra-estrutura para o desenvolvimento de jogos com realidad', mas o conteúdo é 'Green Software Lab: Towards an Engineering Discipline for Green Software — Project's Final Report'.",
+      "path": "Blender/Robot ARena uma infra-estrutura para o desenvolvimento de jogos com realidad.pdf",
+      "severity": "error"
+    },
+    {
+      "code": "PDF_MISLABELED",
+      "evidence": {
+        "actual_title": "Green Software Lab: Towards an Engineering Discipline for Green Software — Project's Final Report",
+        "identifiers": [
+          "arXiv:2108.03028"
+        ],
+        "score": 0.0,
+        "sha1": "a3a4209bf6aaf99232f43828519644992aa1745b"
+      },
+      "message": "Rotulado errado: o nome alega 'Soluções reutilizáveis no domínio de jogos computacionais a aplicação de pad', mas o conteúdo é 'Green Software Lab: Towards an Engineering Discipline for Green Software — Project's Final Report'.",
+      "path": "Blender/Soluções reutilizáveis no domínio de jogos computacionais a aplicação de pad.pdf",
+      "severity": "error"
+    },
+    {
+      "code": "PDF_MISLABELED",
+      "evidence": {
+        "actual_title": "Green Software Lab: Towards an Engineering Discipline for Green Software — Project's Final Report",
+        "identifiers": [
+          "arXiv:2108.03028"
+        ],
+        "score": 0.0,
+        "sha1": "a3a4209bf6aaf99232f43828519644992aa1745b"
+      },
+      "message": "Rotulado errado: o nome alega 'Soluções reutilizáveis no domínio de jogos computacionais a aplicação de padrõ', mas o conteúdo é 'Green Software Lab: Towards an Engineering Discipline for Green Software — Project's Final Report'.",
+      "path": "Blender/Soluções reutilizáveis no domínio de jogos computacionais a aplicação de padrõ.pdf",
+      "severity": "error"
+    },
+    {
+      "code": "PDF_MISLABELED",
+      "evidence": {
+        "actual_title": "Modeling Advection on Directed Graphs using Matérn Gaussian Processes for Traffic Flow",
+        "identifiers": [
+          "arXiv:2201.00001"
+        ],
+        "score": 0.0,
+        "sha1": "a70c77bcda6a40d0926b54edcd6726dcb662bc1d"
+      },
+      "message": "Rotulado errado: o nome alega 'Tomo II Compendio Avancado de Metodologia e Pesquisa Aplicada Blender', mas o conteúdo é 'Modeling Advection on Directed Graphs using Matérn Gaussian Processes for Traffic Flow'.",
+      "path": "Blender/Tomo_II_Compendio_Avancado_de_Metodologia_e_Pesquisa_Aplicada_Blender.pdf",
+      "severity": "error"
+    },
+    {
+      "code": "PDF_MISLABELED",
+      "evidence": {
+        "actual_title": "Modeling Advection on Directed Graphs using Matérn Gaussian Processes for Traffic Flow",
+        "identifiers": [
+          "arXiv:2201.00001"
+        ],
+        "score": 0.0,
+        "sha1": "a70c77bcda6a40d0926b54edcd6726dcb662bc1d"
+      },
+      "message": "Rotulado errado: o nome alega 'Tomo I Tratado Enciclopedico de Fundamentos e Teoria Blender', mas o conteúdo é 'Modeling Advection on Directed Graphs using Matérn Gaussian Processes for Traffic Flow'.",
+      "path": "Blender/Tomo_I_Tratado_Enciclopedico_de_Fundamentos_e_Teoria_Blender.pdf",
+      "severity": "error"
+    },
+    {
+      "code": "PDF_MISLABELED",
+      "evidence": {
+        "actual_title": "Green Software Lab: Towards an Engineering Discipline for Green Software — Project's Final Report",
+        "identifiers": [
+          "arXiv:2108.03028"
+        ],
+        "score": 0.0,
+        "sha1": "a3a4209bf6aaf99232f43828519644992aa1745b"
+      },
+      "message": "Rotulado errado: o nome alega 'Uso de jogos digitais no desenvolvimento de competências curriculares da mat', mas o conteúdo é 'Green Software Lab: Towards an Engineering Discipline for Green Software — Project's Final Report'.",
+      "path": "Blender/Uso de jogos digitais no desenvolvimento de competências curriculares da mat.pdf",
+      "severity": "error"
+    },
+    {
+      "code": "PDF_SAME_CONTENT_DIFFERENT_CLAIMS",
+      "evidence": {
+        "distinct_claims": [
+          "Avaliação de experiência de jogador aplicada ao desenvolvimento de jogos",
+          "Desenvolvimento de jogos computadorizados para auxiliar a aquisição da base",
+          "Desenvolvimento de jogos didáticos para o ensino de Bioquímica (Blender)",
+          "Desenvolvimento de jogos para apoio no ensino de termologia e termodinâmica",
+          "Desenvolvimento de uma metodologia para elaboração de jogos educacionais par",
+          "Etnoarchaeogaming o desenvolvimento e a aplicação de jogos que conectam arqu",
+          "Robot ARena uma infra-estrutura para o desenvolvimento de jogos com realidad",
+          "Soluções reutilizáveis no domínio de jogos computacionais a aplicação de pad",
+          "Uso de jogos digitais no desenvolvimento de competências curriculares da mat"
+        ],
+        "sha1": "a3a4209bf6aaf99232f43828519644992aa1745b"
+      },
+      "message": "O mesmo conteúdo aparece sob 9 títulos alegados distintos; no máximo um poderia estar correto.",
+      "path": "Blender/Avaliação de experiência de jogador aplicada ao desenvolvimento de jogos.pdf",
+      "severity": "error"
+    },
+    {
+      "code": "PDF_SAME_CONTENT_DIFFERENT_CLAIMS",
+      "evidence": {
+        "distinct_claims": [
+          "Tomo I Tratado Enciclopedico de Fundamentos e Teoria Blender",
+          "Tomo II Compendio Avancado de Metodologia e Pesquisa Aplicada Blender"
+        ],
+        "sha1": "a70c77bcda6a40d0926b54edcd6726dcb662bc1d"
+      },
+      "message": "O mesmo conteúdo aparece sob 2 títulos alegados distintos; no máximo um poderia estar correto.",
+      "path": "Blender/Tomo_II_Compendio_Avancado_de_Metodologia_e_Pesquisa_Aplicada_Blender.pdf",
+      "severity": "error"
+    },
+    {
+      "code": "PDF_DUPLICATE_CONTENT",
+      "evidence": {
+        "paths": [
+          "Blender/Avaliação de experiência de jogador aplicada ao desenvolvimento de jogos.pdf",
+          "Blender/Desenvolvimento de jogos computadorizados para auxiliar a aquisição da base.pdf",
+          "Blender/Desenvolvimento de jogos didáticos para o ensino de Bioquímica (Blender).pdf",
+          "Blender/Desenvolvimento de jogos didáticos para o ensino de Bioquímica - Blender.pdf",
+          "Blender/Desenvolvimento de jogos para apoio no ensino de termologia e termodinâmica.pdf",
+          "Blender/Desenvolvimento de uma metodologia para elaboração de jogos educacionais par.pdf",
+          "Blender/Etnoarchaeogaming o desenvolvimento e a aplicação de jogos que conectam arqu.pdf",
+          "Blender/Robot ARena uma infra-estrutura para o desenvolvimento de jogos com realidad.pdf",
+          "Blender/Soluções reutilizáveis no domínio de jogos computacionais a aplicação de pad.pdf",
+          "Blender/Soluções reutilizáveis no domínio de jogos computacionais a aplicação de padrõ.pdf",
+          "Blender/Uso de jogos digitais no desenvolvimento de competências curriculares da mat.pdf"
+        ],
+        "sha1": "a3a4209bf6aaf99232f43828519644992aa1745b"
+      },
+      "message": "11 arquivos PDF têm o mesmo conteúdo (SHA-1 a3a4209bf6aaf99232f43828519644992aa1745b).",
+      "path": "Blender/Avaliação de experiência de jogador aplicada ao desenvolvimento de jogos.pdf",
+      "severity": "warning"
+    },
+    {
+      "code": "PDF_DUPLICATE_CONTENT",
+      "evidence": {
+        "paths": [
+          "Blender/Tomo_II_Compendio_Avancado_de_Metodologia_e_Pesquisa_Aplicada_Blender.pdf",
+          "Blender/Tomo_I_Tratado_Enciclopedico_de_Fundamentos_e_Teoria_Blender.pdf"
+        ],
+        "sha1": "a70c77bcda6a40d0926b54edcd6726dcb662bc1d"
+      },
+      "message": "2 arquivos PDF têm o mesmo conteúdo (SHA-1 a70c77bcda6a40d0926b54edcd6726dcb662bc1d).",
+      "path": "Blender/Tomo_II_Compendio_Avancado_de_Metodologia_e_Pesquisa_Aplicada_Blender.pdf",
+      "severity": "warning"
+    },
+    {
+      "code": "REFERENCE_LOCAL_COPY_IS_DIFFERENT_WORK",
+      "evidence": {
+        "reference_ids": [
+          "ref-177f1677a29f"
+        ]
+      },
+      "message": "Referência(s) ref-177f1677a29f não têm texto integral local: o PDF homônimo contém 'Green Software Lab: Towards an Engineering Discipline for Green Software — Project's Final Report'.",
+      "path": "Blender/Avaliação de experiência de jogador aplicada ao desenvolvimento de jogos.pdf",
+      "severity": "warning"
+    },
+    {
+      "code": "REFERENCE_LOCAL_COPY_IS_DIFFERENT_WORK",
+      "evidence": {
+        "reference_ids": [
+          "ref-56531153bb1a"
+        ]
+      },
+      "message": "Referência(s) ref-56531153bb1a não têm texto integral local: o PDF homônimo contém 'Green Software Lab: Towards an Engineering Discipline for Green Software — Project's Final Report'.",
+      "path": "Blender/Desenvolvimento de jogos computadorizados para auxiliar a aquisição da base.pdf",
+      "severity": "warning"
+    },
+    {
+      "code": "REFERENCE_LOCAL_COPY_IS_DIFFERENT_WORK",
+      "evidence": {
+        "reference_ids": [
+          "ref-04c7f7f57a93"
+        ]
+      },
+      "message": "Referência(s) ref-04c7f7f57a93 não têm texto integral local: o PDF homônimo contém 'Green Software Lab: Towards an Engineering Discipline for Green Software — Project's Final Report'.",
+      "path": "Blender/Desenvolvimento de jogos didáticos para o ensino de Bioquímica (Blender).pdf",
+      "severity": "warning"
+    },
+    {
+      "code": "REFERENCE_LOCAL_COPY_IS_DIFFERENT_WORK",
+      "evidence": {
+        "reference_ids": [
+          "ref-04c7f7f57a93"
+        ]
+      },
+      "message": "Referência(s) ref-04c7f7f57a93 não têm texto integral local: o PDF homônimo contém 'Green Software Lab: Towards an Engineering Discipline for Green Software — Project's Final Report'.",
+      "path": "Blender/Desenvolvimento de jogos didáticos para o ensino de Bioquímica - Blender.pdf",
+      "severity": "warning"
+    },
+    {
+      "code": "REFERENCE_LOCAL_COPY_IS_DIFFERENT_WORK",
+      "evidence": {
+        "reference_ids": [
+          "ref-c027db5cd233"
+        ]
+      },
+      "message": "Referência(s) ref-c027db5cd233 não têm texto integral local: o PDF homônimo contém 'Green Software Lab: Towards an Engineering Discipline for Green Software — Project's Final Report'.",
+      "path": "Blender/Desenvolvimento de jogos para apoio no ensino de termologia e termodinâmica.pdf",
+      "severity": "warning"
+    },
+    {
+      "code": "REFERENCE_LOCAL_COPY_IS_DIFFERENT_WORK",
+      "evidence": {
+        "reference_ids": [
+          "ref-6c71168e7b99"
+        ]
+      },
+      "message": "Referência(s) ref-6c71168e7b99 não têm texto integral local: o PDF homônimo contém 'Green Software Lab: Towards an Engineering Discipline for Green Software — Project's Final Report'.",
+      "path": "Blender/Desenvolvimento de uma metodologia para elaboração de jogos educacionais par.pdf",
+      "severity": "warning"
+    },
+    {
+      "code": "REFERENCE_LOCAL_COPY_IS_DIFFERENT_WORK",
+      "evidence": {
+        "reference_ids": [
+          "ref-4202b835ebfa"
+        ]
+      },
+      "message": "Referência(s) ref-4202b835ebfa não têm texto integral local: o PDF homônimo contém 'Green Software Lab: Towards an Engineering Discipline for Green Software — Project's Final Report'.",
+      "path": "Blender/Etnoarchaeogaming o desenvolvimento e a aplicação de jogos que conectam arqu.pdf",
+      "severity": "warning"
+    },
+    {
+      "code": "REFERENCE_LOCAL_COPY_IS_DIFFERENT_WORK",
+      "evidence": {
+        "reference_ids": [
+          "ref-c7fb1023c2cc"
+        ]
+      },
+      "message": "Referência(s) ref-c7fb1023c2cc não têm texto integral local: o PDF homônimo contém 'Green Software Lab: Towards an Engineering Discipline for Green Software — Project's Final Report'.",
+      "path": "Blender/Robot ARena uma infra-estrutura para o desenvolvimento de jogos com realidad.pdf",
+      "severity": "warning"
+    },
+    {
+      "code": "REFERENCE_LOCAL_COPY_IS_DIFFERENT_WORK",
+      "evidence": {
+        "reference_ids": [
+          "ref-a807f075c141"
+        ]
+      },
+      "message": "Referência(s) ref-a807f075c141 não têm texto integral local: o PDF homônimo contém 'Green Software Lab: Towards an Engineering Discipline for Green Software — Project's Final Report'.",
+      "path": "Blender/Soluções reutilizáveis no domínio de jogos computacionais a aplicação de pad.pdf",
+      "severity": "warning"
+    },
+    {
+      "code": "REFERENCE_LOCAL_COPY_IS_DIFFERENT_WORK",
+      "evidence": {
+        "reference_ids": [
+          "ref-a807f075c141"
+        ]
+      },
+      "message": "Referência(s) ref-a807f075c141 não têm texto integral local: o PDF homônimo contém 'Green Software Lab: Towards an Engineering Discipline for Green Software — Project's Final Report'.",
+      "path": "Blender/Soluções reutilizáveis no domínio de jogos computacionais a aplicação de padrõ.pdf",
+      "severity": "warning"
+    },
+    {
+      "code": "REFERENCE_LOCAL_COPY_IS_DIFFERENT_WORK",
+      "evidence": {
+        "reference_ids": [
+          "ref-251811df6f41"
+        ]
+      },
+      "message": "Referência(s) ref-251811df6f41 não têm texto integral local: o PDF homônimo contém 'Green Software Lab: Towards an Engineering Discipline for Green Software — Project's Final Report'.",
+      "path": "Blender/Uso de jogos digitais no desenvolvimento de competências curriculares da mat.pdf",
+      "severity": "warning"
+    },
+    {
+      "code": "TEXT_TEMPLATE_COLLECTION",
+      "evidence": {
+        "distinct_url_count": 40,
+        "markdown_file_count": 1001,
+        "template_distinct_count": 371
+      },
+      "message": "1001 textos Markdown, mas só 371 distintos após normalizar a numeração e 40 URLs distintas: material gerado por modelo, não 1001 estudos independentes.",
+      "path": "Blender/Super_Acervo_1000_Artigos_Pesquisas_e_Estudos_Blender.zip",
+      "severity": "warning"
+    }
+  ],
+  "limits": {
+    "max_entries": 100000,
+    "max_entry_bytes": 268435456,
+    "max_nested_depth": 3,
+    "max_total_bytes": 2147483648,
+    "pdf_max_decoded_bytes": 134217728,
+    "pdf_max_objects": 500000,
+    "pdf_max_stream_bytes": 33554432,
+    "template_max_distinct_ratio": 0.5,
+    "template_min_files": 20,
+    "title_match_threshold": 0.6
+  },
+  "nested_archives": [
+    {
+      "directory_count": 0,
+      "entry_count": 3,
+      "file_count": 3,
+      "format": "zip",
+      "path": "Blender/Pacote_Completo_Pesquisas_e_Dados_Blender.zip",
+      "sha1": "bab64e648716881b972ee0b41d908fb493de5939",
+      "sha256": "9eb9a55b3f68ef8f37a0c6d34355ae5f4f9ec4f591a54e47e6422fa045b2087d"
+    },
+    {
+      "directory_count": 0,
+      "entry_count": 1001,
+      "file_count": 1001,
+      "format": "zip",
+      "path": "Blender/Super_Acervo_1000_Artigos_Pesquisas_e_Estudos_Blender.zip",
+      "sha1": "53b62dd90edc6af258de98521870115bfa798651",
+      "sha256": "539e21465911b0d504dea5db9df22ab77c77ff66759a519b0ff36248612e92a5"
+    }
+  ],
+  "pdf_contents": [
+    {
+      "distinct_claim_count": 9,
+      "evidence_role": "not_blender_evidence",
+      "identity_checks": {
+        "arxiv": "match",
+        "doi": "not_applicable"
+      },
+      "member_count": 11,
+      "members": [
+        {
+          "catalog_reference_ids": [
+            "ref-177f1677a29f"
+          ],
+          "claimed_title": "Avaliação de experiência de jogador aplicada ao desenvolvimento de jogos",
+          "claims_blender": false,
+          "match_score": 0.0,
+          "path": "Blender/Avaliação de experiência de jogador aplicada ao desenvolvimento de jogos.pdf",
+          "status": "mislabeled",
+          "status_pt": "rotulado errado"
+        },
+        {
+          "catalog_reference_ids": [
+            "ref-56531153bb1a"
+          ],
+          "claimed_title": "Desenvolvimento de jogos computadorizados para auxiliar a aquisição da base",
+          "claims_blender": false,
+          "match_score": 0.0,
+          "path": "Blender/Desenvolvimento de jogos computadorizados para auxiliar a aquisição da base.pdf",
+          "status": "mislabeled",
+          "status_pt": "rotulado errado"
+        },
+        {
+          "catalog_reference_ids": [
+            "ref-04c7f7f57a93"
+          ],
+          "claimed_title": "Desenvolvimento de jogos didáticos para o ensino de Bioquímica (Blender)",
+          "claims_blender": true,
+          "match_score": 0.0,
+          "path": "Blender/Desenvolvimento de jogos didáticos para o ensino de Bioquímica (Blender).pdf",
+          "status": "mislabeled",
+          "status_pt": "rotulado errado"
+        },
+        {
+          "catalog_reference_ids": [
+            "ref-04c7f7f57a93"
+          ],
+          "claimed_title": "Desenvolvimento de jogos didáticos para o ensino de Bioquímica - Blender",
+          "claims_blender": true,
+          "match_score": 0.0,
+          "path": "Blender/Desenvolvimento de jogos didáticos para o ensino de Bioquímica - Blender.pdf",
+          "status": "mislabeled",
+          "status_pt": "rotulado errado"
+        },
+        {
+          "catalog_reference_ids": [
+            "ref-c027db5cd233"
+          ],
+          "claimed_title": "Desenvolvimento de jogos para apoio no ensino de termologia e termodinâmica",
+          "claims_blender": false,
+          "match_score": 0.0,
+          "path": "Blender/Desenvolvimento de jogos para apoio no ensino de termologia e termodinâmica.pdf",
+          "status": "mislabeled",
+          "status_pt": "rotulado errado"
+        },
+        {
+          "catalog_reference_ids": [
+            "ref-6c71168e7b99"
+          ],
+          "claimed_title": "Desenvolvimento de uma metodologia para elaboração de jogos educacionais par",
+          "claims_blender": false,
+          "match_score": 0.0,
+          "path": "Blender/Desenvolvimento de uma metodologia para elaboração de jogos educacionais par.pdf",
+          "status": "mislabeled",
+          "status_pt": "rotulado errado"
+        },
+        {
+          "catalog_reference_ids": [
+            "ref-4202b835ebfa"
+          ],
+          "claimed_title": "Etnoarchaeogaming o desenvolvimento e a aplicação de jogos que conectam arqu",
+          "claims_blender": false,
+          "match_score": 0.0,
+          "path": "Blender/Etnoarchaeogaming o desenvolvimento e a aplicação de jogos que conectam arqu.pdf",
+          "status": "mislabeled",
+          "status_pt": "rotulado errado"
+        },
+        {
+          "catalog_reference_ids": [
+            "ref-c7fb1023c2cc"
+          ],
+          "claimed_title": "Robot ARena uma infra-estrutura para o desenvolvimento de jogos com realidad",
+          "claims_blender": false,
+          "match_score": 0.0,
+          "path": "Blender/Robot ARena uma infra-estrutura para o desenvolvimento de jogos com realidad.pdf",
+          "status": "mislabeled",
+          "status_pt": "rotulado errado"
+        },
+        {
+          "catalog_reference_ids": [
+            "ref-a807f075c141"
+          ],
+          "claimed_title": "Soluções reutilizáveis no domínio de jogos computacionais a aplicação de pad",
+          "claims_blender": false,
+          "match_score": 0.0,
+          "path": "Blender/Soluções reutilizáveis no domínio de jogos computacionais a aplicação de pad.pdf",
+          "status": "mislabeled",
+          "status_pt": "rotulado errado"
+        },
+        {
+          "catalog_reference_ids": [
+            "ref-a807f075c141"
+          ],
+          "claimed_title": "Soluções reutilizáveis no domínio de jogos computacionais a aplicação de padrõ",
+          "claims_blender": false,
+          "match_score": 0.0,
+          "path": "Blender/Soluções reutilizáveis no domínio de jogos computacionais a aplicação de padrõ.pdf",
+          "status": "mislabeled",
+          "status_pt": "rotulado errado"
+        },
+        {
+          "catalog_reference_ids": [
+            "ref-251811df6f41"
+          ],
+          "claimed_title": "Uso de jogos digitais no desenvolvimento de competências curriculares da mat",
+          "claims_blender": false,
+          "match_score": 0.0,
+          "path": "Blender/Uso de jogos digitais no desenvolvimento de competências curriculares da mat.pdf",
+          "status": "mislabeled",
+          "status_pt": "rotulado errado"
+        }
+      ],
+      "pdf": {
+        "arxiv_stamps": [
+          {
+            "category": "cs.SE",
+            "date": "6 Aug 2021",
+            "identifier": "2108.03028",
+            "version": "v1"
+          }
+        ],
+        "best_title": "Green Software Lab: Towards an Engineering Discipline for Green Software Project's Final Report",
+        "best_title_source": "outline",
+        "dois": [],
+        "encrypted": false,
+        "incomplete_reasons": [],
+        "info_title": null,
+        "object_count": 408,
+        "outline_first_title": "Green Software Lab: Towards an Engineering Discipline for Green Software Project's Final Report",
+        "page_count": 19,
+        "version": "1.4",
+        "xmp_title": null
+      },
+      "sha1": "a3a4209bf6aaf99232f43828519644992aa1745b",
+      "sha256": "71254754ddc3c3c0bd58e9f0c09b02abe440e0b3e5221a0931eb85a52cd42490",
+      "size_bytes": 243145,
+      "verified_identity": {
+        "blender_related": false,
+        "identifiers": [
+          "arXiv:2108.03028"
+        ],
+        "subject": "Engenharia de software verde: eficiência energética de software (arXiv cs.SE)",
+        "title": "Green Software Lab: Towards an Engineering Discipline for Green Software — Project's Final Report",
+        "verification": "Carimbo arXiv:2108.03028v1 [cs.SE] e página de rosto (título, autores, Universidade do Minho) lidos no próprio PDF; o primeiro marcador do documento repete o título.",
+        "year": 2021
+      }
+    },
+    {
+      "distinct_claim_count": 2,
+      "evidence_role": "not_blender_evidence",
+      "identity_checks": {
+        "arxiv": "match",
+        "doi": "not_applicable"
+      },
+      "member_count": 2,
+      "members": [
+        {
+          "catalog_reference_ids": [],
+          "claimed_title": "Tomo II Compendio Avancado de Metodologia e Pesquisa Aplicada Blender",
+          "claims_blender": true,
+          "match_score": 0.0,
+          "path": "Blender/Tomo_II_Compendio_Avancado_de_Metodologia_e_Pesquisa_Aplicada_Blender.pdf",
+          "status": "mislabeled",
+          "status_pt": "rotulado errado"
+        },
+        {
+          "catalog_reference_ids": [],
+          "claimed_title": "Tomo I Tratado Enciclopedico de Fundamentos e Teoria Blender",
+          "claims_blender": true,
+          "match_score": 0.0,
+          "path": "Blender/Tomo_I_Tratado_Enciclopedico_de_Fundamentos_e_Teoria_Blender.pdf",
+          "status": "mislabeled",
+          "status_pt": "rotulado errado"
+        }
+      ],
+      "pdf": {
+        "arxiv_stamps": [
+          {
+            "category": "math.NA",
+            "date": "17 Feb 2022",
+            "identifier": "2201.00001",
+            "version": "v3"
+          }
+        ],
+        "best_title": "1 Introduction",
+        "best_title_source": "outline",
+        "dois": [],
+        "encrypted": false,
+        "incomplete_reasons": [],
+        "info_title": null,
+        "object_count": 330,
+        "outline_first_title": "1 Introduction",
+        "page_count": 8,
+        "version": "1.5",
+        "xmp_title": null
+      },
+      "sha1": "a70c77bcda6a40d0926b54edcd6726dcb662bc1d",
+      "sha256": "9c0ec88674d888e77aa774fe22e12904b7f3ec77bd0aa55cc3676d3d02a4502e",
+      "size_bytes": 4018868,
+      "verified_identity": {
+        "blender_related": false,
+        "identifiers": [
+          "arXiv:2201.00001"
+        ],
+        "subject": "Análise numérica: advecção-difusão em grafos dirigidos com processos gaussianos de Matérn (arXiv math.NA)",
+        "title": "Modeling Advection on Directed Graphs using Matérn Gaussian Processes for Traffic Flow",
+        "verification": "Carimbo arXiv:2201.00001v3 [math.NA] lido no PDF; o texto descreve o modelo DGAMGP e aponta o repositório 'Modeling-Advection-on-Directed-Graphs-using-Matérn-Gaussian-Processes'.",
+        "year": 2022
+      }
+    },
+    {
+      "distinct_claim_count": 1,
+      "evidence_role": "not_blender_evidence",
+      "identity_checks": {
+        "arxiv": "not_applicable",
+        "doi": "not_applicable"
+      },
+      "member_count": 1,
+      "members": [
+        {
+          "catalog_reference_ids": [],
+          "claimed_title": "Artigo Referencia Blender",
+          "claims_blender": true,
+          "match_score": 0.0,
+          "path": "Blender/Pacote_Completo_Pesquisas_e_Dados_Blender.zip!/Artigo_Referencia_Blender.pdf",
+          "status": "mislabeled",
+          "status_pt": "rotulado errado"
+        }
+      ],
+      "pdf": {
+        "arxiv_stamps": [],
+        "best_title": "Paulo Kramer",
+        "best_title_source": "info",
+        "dois": [],
+        "encrypted": false,
+        "incomplete_reasons": [],
+        "info_title": "Paulo Kramer",
+        "object_count": 20,
+        "outline_first_title": null,
+        "page_count": 3,
+        "version": "1.2",
+        "xmp_title": null
+      },
+      "sha1": "790a592136d1dd46056183500458ab3057519cc0",
+      "sha256": "37d2e0d0f9bc432818a54b80fb30d1bb89dd0d6c41da4def3c96a29813393140",
+      "size_bytes": 11543,
+      "verified_identity": {
+        "blender_related": false,
+        "identifiers": [],
+        "subject": "Ciência política: resenha sobre mídia e opinião pública (Revista de Sociologia e Política, nº 13, 1999)",
+        "title": "Mídia, opinião pública e política",
+        "verification": "Cabeçalho da revista e título da resenha lidos no texto da primeira página; o campo Info/Title contém apenas o nome do autor.",
+        "year": 1999
+      }
+    },
+    {
+      "distinct_claim_count": 1,
+      "evidence_role": "blender_evidence",
+      "identity_checks": {
+        "arxiv": "not_applicable",
+        "doi": "not_in_metadata"
+      },
+      "member_count": 1,
+      "members": [
+        {
+          "catalog_reference_ids": [],
+          "claimed_title": "Acceleration of Blender Cycles Path-Tracing Engine Using Intel Many Integrated Core Archit",
+          "claims_blender": true,
+          "match_score": 1.0,
+          "path": "Blender/Acceleration of Blender Cycles Path-Tracing Engine Using Intel Many Integrated Core Archit.pdf",
+          "status": "consistent",
+          "status_pt": "nome coerente com a identidade verificada"
+        }
+      ],
+      "pdf": {
+        "arxiv_stamps": [],
+        "best_title": "Acceleration of Blender Cycles Path-Tracing Engine Using Intel Many Integrated Core Architecture",
+        "best_title_source": "info",
+        "dois": [],
+        "encrypted": false,
+        "incomplete_reasons": [],
+        "info_title": "Acceleration of Blender Cycles Path-Tracing Engine Using Intel Many Integrated Core Architecture",
+        "object_count": 191,
+        "outline_first_title": null,
+        "page_count": 13,
+        "version": "1.4",
+        "xmp_title": null
+      },
+      "sha1": "f68e9f483127bd07e19fcebaf43481f87b0d18f1",
+      "sha256": "cf051a2995275fab2e644b1413dff4f9b12b4cc958dae7dec881f397e26a5fdb",
+      "size_bytes": 778232,
+      "verified_identity": {
+        "blender_related": true,
+        "identifiers": [
+          "doi:10.1007/978-3-319-24369-6_7",
+          "hal:hal-01444507"
+        ],
+        "subject": "Renderização: paralelização do Cycles (Blender) em CPU multi-core, Intel Xeon Phi (MIC) e GPU",
+        "title": "Acceleration of Blender Cycles Path-Tracing Engine Using Intel Many Integrated Core Architecture",
+        "verification": "Título no dicionário Info, página de rosto e tabelas de benchmark lidos no PDF; DOI e registro HAL conferidos em research/evidence_sources.json.",
+        "year": 2015
+      }
+    }
+  ],
+  "policy": "Identidade = SHA-256 do conteúdo + metadados extraídos do próprio PDF + registro curado. O nome do arquivo é apenas uma alegação; 'mislabeled' significa rotulado errado. Somente conteúdos com evidence_role 'blender_evidence' podem ser citados como evidência sobre Blender.",
+  "research_crosscheck": {
+    "evidence_file": "research/evidence_sources.json",
+    "evidence_local_files": [
+      {
+        "identity_title": "Acceleration of Blender Cycles Path-Tracing Engine Using Intel Many Integrated Core Architecture",
+        "local_file": "research/papers/acceleration-of-blender-cycles-path-tracing-2015.pdf",
+        "match_score": 1.0,
+        "sha256": "cf051a2995275fab2e644b1413dff4f9b12b4cc958dae7dec881f397e26a5fdb",
+        "source_id": "cycles-mic-2015",
+        "status": "consistent"
+      }
+    ],
+    "references_file": "research/references.json"
+  },
+  "schema": "catalog-anchor.pdf-identity-audit/v1",
+  "source": {
+    "file": "research/source_archive/Blender.rar",
+    "format": "rar5",
+    "sha1": "ca93692fad9788e68f55c9e77dd64c411dd685ed",
+    "sha256": "0c8a78e98cba1090df74b7ab4fd38189644c9db0021d6393dc8443fd98163201",
+    "size_bytes": 11487963,
+    "solid": false
+  },
+  "summary": {
+    "blender_evidence": [
+      {
+        "identifiers": [
+          "doi:10.1007/978-3-319-24369-6_7",
+          "hal:hal-01444507"
+        ],
+        "paths": [
+          "Blender/Acceleration of Blender Cycles Path-Tracing Engine Using Intel Many Integrated Core Archit.pdf"
+        ],
+        "sha1": "f68e9f483127bd07e19fcebaf43481f87b0d18f1",
+        "title": "Acceleration of Blender Cycles Path-Tracing Engine Using Intel Many Integrated Core Architecture"
+      }
+    ],
+    "consistent_pdf_files": 1,
+    "directory_count": 1,
+    "distinct_pdf_contents": 4,
+    "duplicate_pdf_copies": 11,
+    "file_count": 1040,
+    "issue_codes": {
+      "PDF_CLAIMS_BLENDER_UNRELATED": 5,
+      "PDF_DUPLICATE_CONTENT": 2,
+      "PDF_MISLABELED": 14,
+      "PDF_SAME_CONTENT_DIFFERENT_CLAIMS": 2,
+      "REFERENCE_LOCAL_COPY_IS_DIFFERENT_WORK": 11,
+      "TEXT_TEMPLATE_COLLECTION": 1
+    },
+    "issue_counts": {
+      "error": 21,
+      "info": 0,
+      "warning": 14
+    },
+    "mislabeled_pdf_files": 14,
+    "nested_archive_count": 2,
+    "pdf_file_count": 15,
+    "reference_verification": {
+      "by_status": {
+        "unverified": 38,
+        "verified_primary_record": 2
+      },
+      "total": 40,
+      "verified": 2,
+      "verified_percent": 5.0
+    },
+    "template_collections": [
+      {
+        "container": "Blender/Super_Acervo_1000_Artigos_Pesquisas_e_Estudos_Blender.zip",
+        "markdown_file_count": 1001,
+        "template_distinct_count": 371
+      }
+    ],
+    "top_level_directory_count": 1,
+    "top_level_entry_count": 37,
+    "top_level_file_count": 36,
+    "unread_file_count": 0,
+    "unverified_pdf_files": 0
+  },
+  "text_collections": [
+    {
+      "container": "Blender/Pacote_Completo_Pesquisas_e_Dados_Blender.zip",
+      "distinct_url_count": 0,
+      "exact_distinct_count": 1,
+      "markdown_file_count": 1,
+      "template_distinct_count": 1,
+      "template_distinct_ratio": 1.0,
+      "template_generated": false
+    },
+    {
+      "container": "Blender/Super_Acervo_1000_Artigos_Pesquisas_e_Estudos_Blender.zip",
+      "distinct_url_count": 40,
+      "exact_distinct_count": 1001,
+      "markdown_file_count": 1001,
+      "template_distinct_count": 371,
+      "template_distinct_ratio": 0.3706,
+      "template_generated": true
+    },
+    {
+      "container": "research/source_archive/Blender.rar",
+      "distinct_url_count": 49,
+      "exact_distinct_count": 13,
+      "markdown_file_count": 13,
+      "template_distinct_count": 13,
+      "template_distinct_ratio": 1.0,
+      "template_generated": false
+    }
+  ],
+  "tool": {
+    "name": "tools/audit_research_archive.py",
+    "version": "1.0.0"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "$schema": "../schemas/catalog-anchor-config-v1.schema.json",
+  "schema_version": 1,
+  "id": "web_product",
+  "label": "Web (produto 3D)",
+  "description": "GLB leve para visualizador de produto; compressão Draco/meshopt/KTX2 opcional e externa.",
+  "notes": [
+    "Referência de visualizadores de produto na Web (ex.: <model-viewer>, plataformas de e-commerce): até 100 mil triângulos, 15 MB e texturas de 2048 px.",
+    "Até 8 materiais para variações de acabamento; prefira KHR_materials_variants a duplicar malhas.",
+    "UVs praticamente sem sobreposição (até 2%), pois produtos usam bake único de AO e normais.",
+    "GLB único; Draco/meshopt/KTX2 são opcionais e aplicados por ferramenta externa (gltfpack). Colisão e LOD desativados."
+  ],
+  "budget": {
+    "max_triangles": 100000,
+    "max_materials": 8,
+    "max_texture_size_px": 2048,
+    "max_file_size_mb": 15.0,
+    "max_uv_overlap_ratio": 0.02
+  },
+  "rules": {
+    "disabled_groups": [
+      "collision",
+      "lod"
+    ],
+    "export_format": "GLB"
+  }
+}

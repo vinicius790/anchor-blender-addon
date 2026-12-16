@@ -1,0 +1,25 @@
+{
+  "$schema": "../schemas/catalog-anchor-config-v1.schema.json",
+  "schema_version": 1,
+  "id": "low_poly",
+  "label": "Low poly",
+  "description": "Estilo low poly com paletas de cor em atlas.",
+  "notes": [
+    "5 mil triângulos por asset: o estilo low poly depende de silhuetas simples e facetadas.",
+    "Até 2 materiais (paleta opaca e, opcionalmente, emissiva/transparente) e atlas de paleta de até 1024 px.",
+    "UVs sobrepostas são intencionais (1,0): várias faces amostram a mesma célula de cor; densidade de texel não se aplica (removida com unset_budget).",
+    "Cada LOD com até 60% dos triângulos do anterior: malhas já enxutas têm pouca geometria removível sem quebrar a silhueta."
+  ],
+  "budget": {
+    "max_triangles": 5000,
+    "max_materials": 2,
+    "max_texture_size_px": 1024,
+    "max_file_size_mb": 10.0,
+    "max_uv_overlap_ratio": 1.0,
+    "max_lod_ratio": 0.6
+  },
+  "unset_budget": [
+    "min_texel_density_px_per_m",
+    "max_texel_density_px_per_m"
+  ]
+}

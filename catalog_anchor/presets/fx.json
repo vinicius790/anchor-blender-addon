@@ -1,0 +1,30 @@
+{
+  "$schema": "../schemas/catalog-anchor-config-v1.schema.json",
+  "schema_version": 1,
+  "id": "fx",
+  "label": "Efeitos (FX)",
+  "description": "Malhas de efeitos visuais; sem colisão nem LOD, UVs podem se sobrepor.",
+  "notes": [
+    "Malhas de efeito (ondas de choque, rastros, cartões) são desenhadas muitas vezes por frame com overdraw: 2 mil triângulos é um teto generoso.",
+    "Até 2 materiais e texturas de 1024 px: flipbooks e atlas são divididos em quadros menores.",
+    "UVs sobrepostas e animadas são esperadas (1,0) e densidade de texel não se aplica a efeitos (removida com unset_budget).",
+    "Colisão e LOD desativados: efeitos não participam da física e o custo é controlado pelo sistema de partículas."
+  ],
+  "budget": {
+    "max_triangles": 2000,
+    "max_materials": 2,
+    "max_texture_size_px": 1024,
+    "max_file_size_mb": 5.0,
+    "max_uv_overlap_ratio": 1.0
+  },
+  "unset_budget": [
+    "min_texel_density_px_per_m",
+    "max_texel_density_px_per_m"
+  ],
+  "rules": {
+    "disabled_groups": [
+      "collision",
+      "lod"
+    ]
+  }
+}

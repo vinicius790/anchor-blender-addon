@@ -1,0 +1,414 @@
+{
+  "schema": "catalog-anchor.educational-games-mapping/v1",
+  "method": "classificação por título e metadados do catálogo; o texto integral não foi lido, então nenhum resultado experimental é atribuído às referências",
+  "total": 40,
+  "counts": {
+    "educacional_conteúdo": 15,
+    "educacional_sério_inclusão": 9,
+    "fora_do_escopo": 3,
+    "processo_desenvolvimento": 10,
+    "tecnologia_infraestrutura": 3
+  },
+  "rows": [
+    {
+      "id": "ref-a807f075c141",
+      "title": "Soluções reutilizáveis no domínio de jogos computacionais: a aplicação de padrões de projeto no desenvolvimento de motores de jogos",
+      "year": 2006,
+      "category": "processo_desenvolvimento",
+      "use_case_in_catalog_anchor": "Checklist de pipeline de assets e fixtures determinísticas (P1-13) e gate de release (P5-6).",
+      "relevance": "Média: sustenta a rastreabilidade, não define regras de asset.",
+      "relevance_from_catalog": "indirect_architecture_patterns",
+      "text_read": false
+    },
+    {
+      "id": "ref-04c7f7f57a93",
+      "title": "Desenvolvimento de jogos didáticos para o ensino de Bioquímica",
+      "year": null,
+      "category": "educacional_conteúdo",
+      "use_case_in_catalog_anchor": "Perfil de exportação para engines de ensino (P3-4, P3-10) e checklist de assets didáticos com dry-run (P2-5, P2-6).",
+      "relevance": "Média: o perfil de jogo educacional é adjacente, sem regra própria.",
+      "relevance_from_catalog": "peripheral_game_development",
+      "text_read": false
+    },
+    {
+      "id": "ref-177f1677a29f",
+      "title": "Avaliação de experiência de jogador aplicada ao desenvolvimento de jogos",
+      "year": null,
+      "category": "processo_desenvolvimento",
+      "use_case_in_catalog_anchor": "Checklist de pipeline de assets e fixtures determinísticas (P1-13) e gate de release (P5-6).",
+      "relevance": "Média: sustenta a rastreabilidade, não define regras de asset.",
+      "relevance_from_catalog": "peripheral_game_development",
+      "text_read": false
+    },
+    {
+      "id": "ref-251811df6f41",
+      "title": "Uso de jogos digitais no desenvolvimento de competências curriculares da matemática",
+      "year": null,
+      "category": "educacional_conteúdo",
+      "use_case_in_catalog_anchor": "Perfil de exportação para engines de ensino (P3-4, P3-10) e checklist de assets didáticos com dry-run (P2-5, P2-6).",
+      "relevance": "Média: o perfil de jogo educacional é adjacente, sem regra própria.",
+      "relevance_from_catalog": "peripheral_game_development",
+      "text_read": false
+    },
+    {
+      "id": "ref-c7fb1023c2cc",
+      "title": "Robot ARena: uma infra-estrutura para o desenvolvimento de jogos com realidade aumentada espacial",
+      "year": null,
+      "category": "tecnologia_infraestrutura",
+      "use_case_in_catalog_anchor": "Nenhum: controle em tempo real e infraestrutura de jogo estão fora do escopo do add-on.",
+      "relevance": "Nula para o escopo atual.",
+      "relevance_from_catalog": "peripheral_game_development",
+      "text_read": false
+    },
+    {
+      "id": "ref-56531153bb1a",
+      "title": "Desenvolvimento de jogos computadorizados para auxiliar a aquisição da base alfabética de crianças",
+      "year": null,
+      "category": "educacional_conteúdo",
+      "use_case_in_catalog_anchor": "Perfil de exportação para engines de ensino (P3-4, P3-10) e checklist de assets didáticos com dry-run (P2-5, P2-6).",
+      "relevance": "Média: o perfil de jogo educacional é adjacente, sem regra própria.",
+      "relevance_from_catalog": "peripheral_game_development",
+      "text_read": false
+    },
+    {
+      "id": "ref-6c71168e7b99",
+      "title": "Desenvolvimento de uma metodologia para elaboração de jogos educacionais para ensino de Computação",
+      "year": null,
+      "category": "educacional_conteúdo",
+      "use_case_in_catalog_anchor": "Perfil de exportação para engines de ensino (P3-4, P3-10) e checklist de assets didáticos com dry-run (P2-5, P2-6).",
+      "relevance": "Média: o perfil de jogo educacional é adjacente, sem regra própria.",
+      "relevance_from_catalog": "peripheral_game_development",
+      "text_read": false
+    },
+    {
+      "id": "ref-4202b835ebfa",
+      "title": "Etnoarchaeogaming: o desenvolvimento e a aplicação de jogos que conectam arqueologia, patrimônio e almas",
+      "year": null,
+      "category": "educacional_sério_inclusão",
+      "use_case_in_catalog_anchor": "Relatórios e validação com linguagem clara e contraste (P4-8, P4-6); sem qualquer diagnóstico ou dado de saúde no manifesto.",
+      "relevance": "Baixa: sem ligação direta com exportação de assets; útil apenas para a apresentação dos relatórios.",
+      "relevance_from_catalog": "peripheral_game_development",
+      "text_read": false
+    },
+    {
+      "id": "ref-c027db5cd233",
+      "title": "Desenvolvimento de jogos para apoio no ensino de termologia e termodinâmica no ensino fundamental",
+      "year": null,
+      "category": "educacional_conteúdo",
+      "use_case_in_catalog_anchor": "Perfil de exportação para engines de ensino (P3-4, P3-10) e checklist de assets didáticos com dry-run (P2-5, P2-6).",
+      "relevance": "Média: o perfil de jogo educacional é adjacente, sem regra própria.",
+      "relevance_from_catalog": "peripheral_game_development",
+      "text_read": false
+    },
+    {
+      "id": "ref-0beac9cb439b",
+      "title": "Jogos de Empresa em Gestão de Projetos de Software: Desenvolvimento de uma Ferramenta Baseada na Dinâmica de Sistemas",
+      "year": null,
+      "category": "educacional_conteúdo",
+      "use_case_in_catalog_anchor": "Perfil de exportação para engines de ensino (P3-4, P3-10) e checklist de assets didáticos com dry-run (P2-5, P2-6).",
+      "relevance": "Média: o perfil de jogo educacional é adjacente, sem regra própria.",
+      "relevance_from_catalog": "peripheral_game_development",
+      "text_read": false
+    },
+    {
+      "id": "ref-3e0b8aecfa53",
+      "title": "Criação de jogos digitais como estratégia didática visando o desenvolvimento de habilidades cognitivas e socioemocionais",
+      "year": null,
+      "category": "educacional_conteúdo",
+      "use_case_in_catalog_anchor": "Perfil de exportação para engines de ensino (P3-4, P3-10) e checklist de assets didáticos com dry-run (P2-5, P2-6).",
+      "relevance": "Média: o perfil de jogo educacional é adjacente, sem regra própria.",
+      "relevance_from_catalog": "peripheral_game_development",
+      "text_read": false
+    },
+    {
+      "id": "ref-68a21fd1bd5a",
+      "title": "Arquitetura e desenvolvimento de um sistema de geração procedural de múltiplos conteúdos para jogos eletrônicos em tempo real",
+      "year": 2022,
+      "category": "tecnologia_infraestrutura",
+      "use_case_in_catalog_anchor": "Nenhum: controle em tempo real e infraestrutura de jogo estão fora do escopo do add-on.",
+      "relevance": "Nula para o escopo atual.",
+      "relevance_from_catalog": "indirect_scope_adjacent",
+      "text_read": false
+    },
+    {
+      "id": "ref-1ddc4f7bf26a",
+      "title": "O uso de jogos digitais para o desenvolvimento de gestores públicos: um estudo empírico com um serious game",
+      "year": null,
+      "category": "educacional_conteúdo",
+      "use_case_in_catalog_anchor": "Perfil de exportação para engines de ensino (P3-4, P3-10) e checklist de assets didáticos com dry-run (P2-5, P2-6).",
+      "relevance": "Média: o perfil de jogo educacional é adjacente, sem regra própria.",
+      "relevance_from_catalog": "peripheral_game_development",
+      "text_read": false
+    },
+    {
+      "id": "ref-ce933e7c9e56",
+      "title": "A regra em jogo: um estudo sobre a prática de jogos de regras e o desenvolvimento moral infantil",
+      "year": null,
+      "category": "educacional_conteúdo",
+      "use_case_in_catalog_anchor": "Perfil de exportação para engines de ensino (P3-4, P3-10) e checklist de assets didáticos com dry-run (P2-5, P2-6).",
+      "relevance": "Média: o perfil de jogo educacional é adjacente, sem regra própria.",
+      "relevance_from_catalog": "peripheral_game_development",
+      "text_read": false
+    },
+    {
+      "id": "ref-8bca64adcc9b",
+      "title": "Desenvolvimento de um Sistema De Métricas Backend para Acompanhamento do Desenvolvimento de Habilidades Matemáticas em Crianças com Deficiência Intelectual através de Jogos Sérios",
+      "year": null,
+      "category": "educacional_sério_inclusão",
+      "use_case_in_catalog_anchor": "Relatórios e validação com linguagem clara e contraste (P4-8, P4-6); sem qualquer diagnóstico ou dado de saúde no manifesto.",
+      "relevance": "Baixa: sem ligação direta com exportação de assets; útil apenas para a apresentação dos relatórios.",
+      "relevance_from_catalog": "indirect_game_software_engineering",
+      "text_read": false
+    },
+    {
+      "id": "ref-d509ad849fb6",
+      "title": "Desenvolvimento de um Modelo de Reação a Jogos Educacionais Digitais",
+      "year": null,
+      "category": "educacional_conteúdo",
+      "use_case_in_catalog_anchor": "Perfil de exportação para engines de ensino (P3-4, P3-10) e checklist de assets didáticos com dry-run (P2-5, P2-6).",
+      "relevance": "Média: o perfil de jogo educacional é adjacente, sem regra própria.",
+      "relevance_from_catalog": "peripheral_game_development",
+      "text_read": false
+    },
+    {
+      "id": "ref-e60c63f2d2ba",
+      "title": "CAITA: Modelo para o desenvolvimento colaborativo de jogos de RPG na educação",
+      "year": null,
+      "category": "educacional_conteúdo",
+      "use_case_in_catalog_anchor": "Perfil de exportação para engines de ensino (P3-4, P3-10) e checklist de assets didáticos com dry-run (P2-5, P2-6).",
+      "relevance": "Média: o perfil de jogo educacional é adjacente, sem regra própria.",
+      "relevance_from_catalog": "peripheral_game_development",
+      "text_read": false
+    },
+    {
+      "id": "ref-e1a251682de2",
+      "title": "Desenvolvimento de Jogos e Autismo: Um Estudo de Técnicas Aplicáveis ao Desenvolvimento de Jogos Educativos",
+      "year": null,
+      "category": "educacional_sério_inclusão",
+      "use_case_in_catalog_anchor": "Relatórios e validação com linguagem clara e contraste (P4-8, P4-6); sem qualquer diagnóstico ou dado de saúde no manifesto.",
+      "relevance": "Baixa: sem ligação direta com exportação de assets; útil apenas para a apresentação dos relatórios.",
+      "relevance_from_catalog": "peripheral_game_development",
+      "text_read": false
+    },
+    {
+      "id": "ref-3b143dbcba30",
+      "title": "Aprendizado Baseado em Projetos em Desenvolvimento de Jogos Digitais: Um Estudo de Caso",
+      "year": null,
+      "category": "educacional_conteúdo",
+      "use_case_in_catalog_anchor": "Perfil de exportação para engines de ensino (P3-4, P3-10) e checklist de assets didáticos com dry-run (P2-5, P2-6).",
+      "relevance": "Média: o perfil de jogo educacional é adjacente, sem regra própria.",
+      "relevance_from_catalog": "peripheral_game_development",
+      "text_read": false
+    },
+    {
+      "id": "ref-4bd6083d976f",
+      "title": "Jogos sérios e temáticas sociais: desenvolvimento e avaliação preliminar de um jogo que aborda o tema machismo e suas reflexões provocadas",
+      "year": null,
+      "category": "educacional_sério_inclusão",
+      "use_case_in_catalog_anchor": "Relatórios e validação com linguagem clara e contraste (P4-8, P4-6); sem qualquer diagnóstico ou dado de saúde no manifesto.",
+      "relevance": "Baixa: sem ligação direta com exportação de assets; útil apenas para a apresentação dos relatórios.",
+      "relevance_from_catalog": "peripheral_game_development",
+      "text_read": false
+    },
+    {
+      "id": "ref-2f29b285f09b",
+      "title": "Minorias de gênero no desenvolvimento de jogos: O papel da Women Game Jam",
+      "year": null,
+      "category": "educacional_sério_inclusão",
+      "use_case_in_catalog_anchor": "Relatórios e validação com linguagem clara e contraste (P4-8, P4-6); sem qualquer diagnóstico ou dado de saúde no manifesto.",
+      "relevance": "Baixa: sem ligação direta com exportação de assets; útil apenas para a apresentação dos relatórios.",
+      "relevance_from_catalog": "peripheral_game_development",
+      "text_read": false
+    },
+    {
+      "id": "ref-6288203238c3",
+      "title": "Desenvolvimento de jogos como processo na aprendizagem de POO: Revisão Sistemática da Literatura",
+      "year": null,
+      "category": "educacional_conteúdo",
+      "use_case_in_catalog_anchor": "Perfil de exportação para engines de ensino (P3-4, P3-10) e checklist de assets didáticos com dry-run (P2-5, P2-6).",
+      "relevance": "Média: o perfil de jogo educacional é adjacente, sem regra própria.",
+      "relevance_from_catalog": "peripheral_game_development",
+      "text_read": false
+    },
+    {
+      "id": "ref-e0d7bb40f34b",
+      "title": "Uso de Entrevistas na Avaliação de Jogos Baseados em Localização: Lições e Desafios",
+      "year": null,
+      "category": "processo_desenvolvimento",
+      "use_case_in_catalog_anchor": "Checklist de pipeline de assets e fixtures determinísticas (P1-13) e gate de release (P5-6).",
+      "relevance": "Média: sustenta a rastreabilidade, não define regras de asset.",
+      "relevance_from_catalog": "peripheral_game_development",
+      "text_read": false
+    },
+    {
+      "id": "ref-87dccf13f59f",
+      "title": "Processo de Desenvolvimento de um Controlador Adaptativo de Jogos Digitais para Crianças com Deficiências Múltiplas",
+      "year": null,
+      "category": "processo_desenvolvimento",
+      "use_case_in_catalog_anchor": "Checklist de pipeline de assets e fixtures determinísticas (P1-13) e gate de release (P5-6).",
+      "relevance": "Média: sustenta a rastreabilidade, não define regras de asset.",
+      "relevance_from_catalog": "indirect_game_software_engineering",
+      "text_read": false
+    },
+    {
+      "id": "ref-17581d6d5c4e",
+      "title": "“GDD-Sério”: uma Proposta de Game Design Document (GDD) para desenvolvimento de jogos sérios",
+      "year": null,
+      "category": "educacional_sério_inclusão",
+      "use_case_in_catalog_anchor": "Relatórios e validação com linguagem clara e contraste (P4-8, P4-6); sem qualquer diagnóstico ou dado de saúde no manifesto.",
+      "relevance": "Baixa: sem ligação direta com exportação de assets; útil apenas para a apresentação dos relatórios.",
+      "relevance_from_catalog": "peripheral_game_development",
+      "text_read": false
+    },
+    {
+      "id": "ref-b8f4d9f368ff",
+      "title": "Aprendizados Sobre as Boas Práticas de um Coletivo de Desenvolvimento de Jogos no Cenário Brasiliense",
+      "year": null,
+      "category": "educacional_conteúdo",
+      "use_case_in_catalog_anchor": "Perfil de exportação para engines de ensino (P3-4, P3-10) e checklist de assets didáticos com dry-run (P2-5, P2-6).",
+      "relevance": "Média: o perfil de jogo educacional é adjacente, sem regra própria.",
+      "relevance_from_catalog": "indirect_game_software_engineering",
+      "text_read": false
+    },
+    {
+      "id": "ref-a18e6b1dc624",
+      "title": "Noções dos jogos patrimoniais e seu desenvolvimento no Brasil entre os anos 1992 e 2021: principais representantes, autores, editoras e breves apontamentos econômicos",
+      "year": null,
+      "category": "educacional_sério_inclusão",
+      "use_case_in_catalog_anchor": "Relatórios e validação com linguagem clara e contraste (P4-8, P4-6); sem qualquer diagnóstico ou dado de saúde no manifesto.",
+      "relevance": "Baixa: sem ligação direta com exportação de assets; útil apenas para a apresentação dos relatórios.",
+      "relevance_from_catalog": "peripheral_game_development",
+      "text_read": false
+    },
+    {
+      "id": "ref-1ccc1917051e",
+      "title": "Mapeamento do Ecossistema Maranhense de Desenvolvimento de Jogos 2023",
+      "year": null,
+      "category": "processo_desenvolvimento",
+      "use_case_in_catalog_anchor": "Checklist de pipeline de assets e fixtures determinísticas (P1-13) e gate de release (P5-6).",
+      "relevance": "Média: sustenta a rastreabilidade, não define regras de asset.",
+      "relevance_from_catalog": "peripheral_game_development",
+      "text_read": false
+    },
+    {
+      "id": "ref-78b0d8a18331",
+      "title": "Desenvolvimento de um Controle Virtual Baseado em WebSocket para jogos de computador",
+      "year": null,
+      "category": "tecnologia_infraestrutura",
+      "use_case_in_catalog_anchor": "Nenhum: controle em tempo real e infraestrutura de jogo estão fora do escopo do add-on.",
+      "relevance": "Nula para o escopo atual.",
+      "relevance_from_catalog": "peripheral_game_development",
+      "text_read": false
+    },
+    {
+      "id": "ref-7b5c0c40f0b0",
+      "title": "Diretrizes baseadas em Requisitos para o Design de Jogos Sérios para Pessoas com TEA",
+      "year": null,
+      "category": "educacional_sério_inclusão",
+      "use_case_in_catalog_anchor": "Relatórios e validação com linguagem clara e contraste (P4-8, P4-6); sem qualquer diagnóstico ou dado de saúde no manifesto.",
+      "relevance": "Baixa: sem ligação direta com exportação de assets; útil apenas para a apresentação dos relatórios.",
+      "relevance_from_catalog": "peripheral_game_development",
+      "text_read": false
+    },
+    {
+      "id": "ref-7394210dff5f",
+      "title": "DESENVOLVIMENTO DE JOGOS EDUCATIVOS PARA PESSOAS COM NECESSIDADES ESPECIAIS",
+      "year": null,
+      "category": "processo_desenvolvimento",
+      "use_case_in_catalog_anchor": "Checklist de pipeline de assets e fixtures determinísticas (P1-13) e gate de release (P5-6).",
+      "relevance": "Média: sustenta a rastreabilidade, não define regras de asset.",
+      "relevance_from_catalog": "peripheral_game_development",
+      "text_read": false
+    },
+    {
+      "id": "ref-81d77d65036e",
+      "title": "SALA EM CENA: JOGOS TEATRAIS NA FORMAÇÃO DO/A GESTOR/A SOCIAL",
+      "year": null,
+      "category": "educacional_sério_inclusão",
+      "use_case_in_catalog_anchor": "Relatórios e validação com linguagem clara e contraste (P4-8, P4-6); sem qualquer diagnóstico ou dado de saúde no manifesto.",
+      "relevance": "Baixa: sem ligação direta com exportação de assets; útil apenas para a apresentação dos relatórios.",
+      "relevance_from_catalog": "peripheral_game_development",
+      "text_read": false
+    },
+    {
+      "id": "ref-112bb0d0acda",
+      "title": "A Identificação e Mitigação de Riscos em Projetos de Desenvolvimento Rápidos de Jogos Digitais",
+      "year": null,
+      "category": "processo_desenvolvimento",
+      "use_case_in_catalog_anchor": "Checklist de pipeline de assets e fixtures determinísticas (P1-13) e gate de release (P5-6).",
+      "relevance": "Média: sustenta a rastreabilidade, não define regras de asset.",
+      "relevance_from_catalog": "indirect_game_software_engineering",
+      "text_read": false
+    },
+    {
+      "id": "ref-40ab43afe59e",
+      "title": "Contribuições dos jogos matemáticos não digitais para o desenvolvimento cognitivo",
+      "year": null,
+      "category": "educacional_conteúdo",
+      "use_case_in_catalog_anchor": "Perfil de exportação para engines de ensino (P3-4, P3-10) e checklist de assets didáticos com dry-run (P2-5, P2-6).",
+      "relevance": "Média: o perfil de jogo educacional é adjacente, sem regra própria.",
+      "relevance_from_catalog": "peripheral_game_development",
+      "text_read": false
+    },
+    {
+      "id": "ref-e102d9c16881",
+      "title": "Desenvolvimento de Jogos Eletrônicos",
+      "year": null,
+      "category": "processo_desenvolvimento",
+      "use_case_in_catalog_anchor": "Checklist de pipeline de assets e fixtures determinísticas (P1-13) e gate de release (P5-6).",
+      "relevance": "Média: sustenta a rastreabilidade, não define regras de asset.",
+      "relevance_from_catalog": "peripheral_game_development",
+      "text_read": false
+    },
+    {
+      "id": "ref-21f307518d2e",
+      "title": "O surgimento, construção e desenvolvimento de jogos eletrônicos como mídias e representações históricas em jogos First Person Shooter",
+      "year": null,
+      "category": "fora_do_escopo",
+      "use_case_in_catalog_anchor": "Nenhum.",
+      "relevance": "Nula.",
+      "relevance_from_catalog": "peripheral_game_development",
+      "text_read": false
+    },
+    {
+      "id": "ref-35dbbbcf4689",
+      "title": "Clube de Desenvolvimento de Jogos - Um Curso Aberto de Desenvolvimento de Jogos",
+      "year": null,
+      "category": "processo_desenvolvimento",
+      "use_case_in_catalog_anchor": "Checklist de pipeline de assets e fixtures determinísticas (P1-13) e gate de release (P5-6).",
+      "relevance": "Média: sustenta a rastreabilidade, não define regras de asset.",
+      "relevance_from_catalog": "peripheral_game_development",
+      "text_read": false
+    },
+    {
+      "id": "ref-926ba1b3f76c",
+      "title": "Jogos Eletrônicos, Comportamentos Virtuais e o Direito",
+      "year": null,
+      "category": "fora_do_escopo",
+      "use_case_in_catalog_anchor": "Nenhum.",
+      "relevance": "Nula.",
+      "relevance_from_catalog": "peripheral_game_development",
+      "text_read": false
+    },
+    {
+      "id": "ref-a770e4695111",
+      "title": "JOGOS DIGITAIS",
+      "year": null,
+      "category": "fora_do_escopo",
+      "use_case_in_catalog_anchor": "Nenhum.",
+      "relevance": "Nula.",
+      "relevance_from_catalog": "peripheral_game_development",
+      "text_read": false
+    },
+    {
+      "id": "ref-a9f97f383bb6",
+      "title": "UMA INTRODUÇÃO À TEORIA DOS JOGOS ALGORÍTMICA",
+      "year": null,
+      "category": "processo_desenvolvimento",
+      "use_case_in_catalog_anchor": "Checklist de pipeline de assets e fixtures determinísticas (P1-13) e gate de release (P5-6).",
+      "relevance": "Média: sustenta a rastreabilidade, não define regras de asset.",
+      "relevance_from_catalog": "peripheral_game_development",
+      "text_read": false
+    }
+  ]
+}

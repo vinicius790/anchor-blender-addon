@@ -1,0 +1,31 @@
+{
+  "format": "catalog-anchor-stress-scenes",
+  "version": 1,
+  "seed": 20261215,
+  "scenes": {
+    "scifi": {
+      "description": "Nave de sci-fi: casco com anéis, aletas e antena",
+      "file": "stress_scifi.blend",
+      "objects": 11,
+      "triangles": 2352
+    },
+    "station": {
+      "description": "Estação orbital: anel central com raios e módulos",
+      "file": "stress_station.blend",
+      "objects": 21,
+      "triangles": 2192
+    },
+    "ruin": {
+      "description": "Ruína: paredes quebradas com blocos caídos (sementes fixas)",
+      "file": "stress_ruin.blend",
+      "objects": 34,
+      "triangles": 408
+    },
+    "arches": {
+      "description": "Arcos paramétricos: sequência de arcos de seção quadrada",
+      "file": "stress_arches.blend",
+      "objects": 9,
+      "triangles": 1152
+    }
+  }
+}

@@ -1,0 +1,379 @@
+{
+  "area": "TI",
+  "subArea": "Desenvolvimento de jogos",
+  "topic": "Blender",
+  "totalMappedWorks": 74,
+  "localDocumentsCount": 12,
+  "openAccessReferences": [
+    {
+      "title": "Soluções reutilizáveis no domínio de jogos computacionais: a aplicação de padrões de projeto no desenvolvimento de motores de jogos.",
+      "url": "http://www.teses.usp.br/teses/disponiveis/3/3141/tde-07122006-142908/publico/Dissertacao_REV_2.pdf",
+      "score": 93
+    },
+    {
+      "title": "Desenvolvimento de jogos didáticos para o ensino de Bioquímica",
+      "url": "https://www.teses.usp.br/teses/disponiveis/46/46131/tde-26082022-131402/publico/DissertacaoPauloEnriqueCuevasMestanza.pdf",
+      "score": 93
+    },
+    {
+      "title": "Desenvolvimento de jogos didáticos para o ensino de Bioquímica",
+      "url": "https://www.teses.usp.br/teses/disponiveis/46/46131/tde-26082022-131402/publico/DissertacaoPauloEnriqueCuevasMestanza.pdf",
+      "score": 93
+    },
+    {
+      "title": "Avaliação de experiência de jogador aplicada ao desenvolvimento de jogos.",
+      "url": "http://www.teses.usp.br/teses/disponiveis/3/3141/tde-29082016-134726/publico/AndreFebelianodaCostaCorr16.pdf",
+      "score": 93
+    },
+    {
+      "title": "Avaliação de experiência de jogador aplicada ao desenvolvimento de jogos.",
+      "url": "http://www.teses.usp.br/teses/disponiveis/3/3141/tde-29082016-134726/publico/AndreFebelianodaCostaCorr16.pdf",
+      "score": 93
+    },
+    {
+      "title": "Uso de jogos digitais no desenvolvimento de competências curriculares da matemática",
+      "url": "http://www.teses.usp.br/teses/disponiveis/45/45134/tde-15092017-114725/publico/teseNovaFinal.pdf",
+      "score": 93
+    },
+    {
+      "title": "Uso de jogos digitais no desenvolvimento de competências curriculares da matemática",
+      "url": "http://www.teses.usp.br/teses/disponiveis/45/45134/tde-15092017-114725/publico/teseNovaFinal.pdf",
+      "score": 93
+    },
+    {
+      "title": "Robot ARena: uma infra-estrutura para o desenvolvimento de jogos com realidade aumentada espacial.",
+      "url": "http://www.teses.usp.br/teses/disponiveis/3/3141/tde-28032008-162730/publico/RobotARena_Calife_11022008.pdf",
+      "score": 93
+    },
+    {
+      "title": "Desenvolvimento de jogos computadorizados para auxiliar a aquisição da base alfabética de crianças",
+      "url": "http://www.teses.usp.br/teses/disponiveis/18/18133/tde-09082007-110030/publico/tese_amate.pdf",
+      "score": 93
+    },
+    {
+      "title": "Desenvolvimento de uma metodologia para elaboração de jogos educacionais para ensino de Computação",
+      "url": "https://www.teses.usp.br/teses/disponiveis/55/55134/tde-16042024-091707/publico/MatheusdosSantosLuccas_ME_revisada.pdf",
+      "score": 93
+    },
+    {
+      "title": "Desenvolvimento de uma metodologia para elaboração de jogos educacionais para ensino de Computação",
+      "url": "https://www.teses.usp.br/teses/disponiveis/55/55134/tde-16042024-091707/publico/MatheusdosSantosLuccas_ME_revisada.pdf",
+      "score": 93
+    },
+    {
+      "title": "Etnoarchaeogaming: o desenvolvimento e a aplicação de jogos que conectam arqueologia, patrimônio e almas",
+      "url": "https://www.teses.usp.br/teses/disponiveis/71/71131/tde-22042025-163315/publico/AmandaPina_CorrigidaeGuia.pdf",
+      "score": 93
+    },
+    {
+      "title": "Etnoarchaeogaming: o desenvolvimento e a aplicação de jogos que conectam arqueologia, patrimônio e almas",
+      "url": "https://www.teses.usp.br/teses/disponiveis/71/71131/tde-22042025-163315/publico/AmandaPina_CorrigidaeGuia.pdf",
+      "score": 93
+    },
+    {
+      "title": "Desenvolvimento de jogos para apoio no ensino de termologia e termodinâmica no ensino fundamental",
+      "url": "https://www.teses.usp.br/teses/disponiveis/97/97138/tde-11122024-181211/publico/PED23014_C.pdf",
+      "score": 93
+    },
+    {
+      "title": "Desenvolvimento de jogos para apoio no ensino de termologia e termodinâmica no ensino fundamental",
+      "url": "https://www.teses.usp.br/teses/disponiveis/97/97138/tde-11122024-181211/publico/PED23014_C.pdf",
+      "score": 93
+    },
+    {
+      "title": "Jogos de Empresa em Gestão de Projetos de Software: Desenvolvimento de uma Ferramenta Baseada na Dinâmica de Sistemas",
+      "url": "http://www.teses.usp.br/teses/disponiveis/55/55134/tde-28022018-104343/publico/JanainaCoffani.pdf",
+      "score": 93
+    },
+    {
+      "title": "Jogos de Empresa em Gestão de Projetos de Software: Desenvolvimento de uma Ferramenta Baseada na Dinâmica de Sistemas",
+      "url": "http://www.teses.usp.br/teses/disponiveis/55/55134/tde-28022018-104343/publico/JanainaCoffani.pdf",
+      "score": 93
+    },
+    {
+      "title": "Criação de jogos digitais como estratégia didática visando o desenvolvimento de habilidades cognitivas e socioemocionais",
+      "url": "http://www.teses.usp.br/teses/disponiveis/97/97138/tde-29012020-163201/publico/PED19007_C.pdf",
+      "score": 93
+    },
+    {
+      "title": "Criação de jogos digitais como estratégia didática visando o desenvolvimento de habilidades cognitivas e socioemocionais",
+      "url": "http://www.teses.usp.br/teses/disponiveis/97/97138/tde-29012020-163201/publico/PED19007_C.pdf",
+      "score": 93
+    },
+    {
+      "title": "Arquitetura e desenvolvimento de um sistema de geração procedural de múltiplos conteúdos para jogos eletrônicos em tempo real",
+      "url": "https://www.teses.usp.br/teses/disponiveis/55/55134/tde-28032023-091310/publico/LeonardoTortoroPereira_do.pdf",
+      "score": 93
+    },
+    {
+      "title": "Arquitetura e desenvolvimento de um sistema de geração procedural de múltiplos conteúdos para jogos eletrônicos em tempo real",
+      "url": "https://www.teses.usp.br/teses/disponiveis/55/55134/tde-28032023-091310/publico/LeonardoTortoroPereira_do.pdf",
+      "score": 93
+    },
+    {
+      "title": "O uso de jogos digitais para o desenvolvimento de gestores públicos: um estudo empírico com um serious game",
+      "url": "http://www.teses.usp.br/teses/disponiveis/12/12139/tde-18012018-153119/publico/CorrigidoFernando.pdf",
+      "score": 93
+    },
+    {
+      "title": "O uso de jogos digitais para o desenvolvimento de gestores públicos: um estudo empírico com um serious game",
+      "url": "http://www.teses.usp.br/teses/disponiveis/12/12139/tde-18012018-153119/publico/CorrigidoFernando.pdf",
+      "score": 93
+    },
+    {
+      "title": "A regra em jogo: um estudo sobre a prática de jogos de regras e o desenvolvimento moral infantil",
+      "url": "http://www.teses.usp.br/teses/originais/47/47131/tde-08022013-110544/caiado_do_original.pdf",
+      "score": 93
+    },
+    {
+      "title": "Desenvolvimento de um Sistema De Métricas Backend para Acompanhamento do Desenvolvimento de Habilidades Matemáticas em Crianças com Deficiência Intelectual através de Jogos Sérios",
+      "url": "https://sol.sbc.org.br/index.php/sbgames_estendido/article/download/27855/27665",
+      "score": 82
+    },
+    {
+      "title": "Desenvolvimento de um Sistema De Métricas Backend para Acompanhamento do Desenvolvimento de Habilidades Matemáticas em Crianças com Deficiência Intelectual através de Jogos Sérios",
+      "url": "https://sol.sbc.org.br/index.php/sbgames_estendido/article/download/27855/27665",
+      "score": 82
+    },
+    {
+      "title": "Desenvolvimento de um Modelo de Reação a Jogos Educacionais Digitais",
+      "url": "https://sol.sbc.org.br/index.php/sbgames_estendido/article/download/23700/23529",
+      "score": 82
+    },
+    {
+      "title": "Desenvolvimento de um Modelo de Reação a Jogos Educacionais Digitais",
+      "url": "https://sol.sbc.org.br/index.php/sbgames_estendido/article/download/23700/23529",
+      "score": 82
+    },
+    {
+      "title": "CAITA: Modelo para o desenvolvimento colaborativo de jogos de RPG na educação",
+      "url": "https://sol.sbc.org.br/index.php/sbgames/article/download/32366/32163",
+      "score": 82
+    },
+    {
+      "title": "CAITA: Modelo para o desenvolvimento colaborativo de jogos de RPG na educação",
+      "url": "https://sol.sbc.org.br/index.php/sbgames/article/download/32366/32163",
+      "score": 82
+    },
+    {
+      "title": "Desenvolvimento de Jogos e Autismo: Um Estudo de Técnicas Aplicáveis ao Desenvolvimento de Jogos Educativos",
+      "url": "https://sol.sbc.org.br/index.php/latinoware/article/download/22977/22804",
+      "score": 82
+    },
+    {
+      "title": "Desenvolvimento de Jogos e Autismo: Um Estudo de Técnicas Aplicáveis ao Desenvolvimento de Jogos Educativos",
+      "url": "https://sol.sbc.org.br/index.php/latinoware/article/download/22977/22804",
+      "score": 82
+    },
+    {
+      "title": "Aprendizado Baseado em Projetos em Desenvolvimento de Jogos Digitais: Um Estudo de Caso",
+      "url": "https://sol.sbc.org.br/index.php/sbgames_estendido/article/download/27814/27624",
+      "score": 82
+    },
+    {
+      "title": "Aprendizado Baseado em Projetos em Desenvolvimento de Jogos Digitais: Um Estudo de Caso",
+      "url": "https://sol.sbc.org.br/index.php/sbgames_estendido/article/download/27814/27624",
+      "score": 82
+    },
+    {
+      "title": "Jogos sérios e temáticas sociais: desenvolvimento e avaliação preliminar de um jogo que aborda o tema machismo e suas reflexões provocadas",
+      "url": "https://sol.sbc.org.br/index.php/wiplay/article/download/7838/7713",
+      "score": 82
+    },
+    {
+      "title": "Jogos sérios e temáticas sociais: desenvolvimento e avaliação preliminar de um jogo que aborda o tema machismo e suas reflexões provocadas",
+      "url": "https://sol.sbc.org.br/index.php/wiplay/article/download/7838/7713",
+      "score": 82
+    },
+    {
+      "title": "Minorias de gênero no desenvolvimento de jogos: O papel da Women Game Jam",
+      "url": "https://sol.sbc.org.br/index.php/sbgames/article/download/32354/32151",
+      "score": 82
+    },
+    {
+      "title": "Minorias de gênero no desenvolvimento de jogos: O papel da Women Game Jam",
+      "url": "https://sol.sbc.org.br/index.php/sbgames/article/download/32354/32151",
+      "score": 82
+    },
+    {
+      "title": "Desenvolvimento de jogos como processo na aprendizagem de POO: Revisão Sistemática da Literatura",
+      "url": "https://sol.sbc.org.br/index.php/sbgames/article/download/37462/37244",
+      "score": 82
+    },
+    {
+      "title": "Desenvolvimento de jogos como processo na aprendizagem de POO: Revisão Sistemática da Literatura",
+      "url": "https://sol.sbc.org.br/index.php/sbgames/article/download/37462/37244",
+      "score": 82
+    },
+    {
+      "title": "Uso de Entrevistas na Avaliação de Jogos Baseados em Localização: Lições e Desafios",
+      "url": "https://sol.sbc.org.br/index.php/wiplay/article/download/7840/7715",
+      "score": 82
+    },
+    {
+      "title": "Uso de Entrevistas na Avaliação de Jogos Baseados em Localização: Lições e Desafios",
+      "url": "https://sol.sbc.org.br/index.php/wiplay/article/download/7840/7715",
+      "score": 82
+    },
+    {
+      "title": "Processo de Desenvolvimento de um Controlador Adaptativo de Jogos Digitais para Crianças com Deficiências Múltiplas",
+      "url": "https://sol.sbc.org.br/index.php/sbgames_estendido/article/download/23795/23624",
+      "score": 82
+    },
+    {
+      "title": "Processo de Desenvolvimento de um Controlador Adaptativo de Jogos Digitais para Crianças com Deficiências Múltiplas",
+      "url": "https://sol.sbc.org.br/index.php/sbgames_estendido/article/download/23795/23624",
+      "score": 82
+    },
+    {
+      "title": "“GDD-Sério”: uma Proposta de Game Design Document (GDD) para desenvolvimento de jogos sérios",
+      "url": "https://sol.sbc.org.br/index.php/sbgames_estendido/article/download/27808/27618",
+      "score": 82
+    },
+    {
+      "title": "“GDD-Sério”: uma Proposta de Game Design Document (GDD) para desenvolvimento de jogos sérios",
+      "url": "https://sol.sbc.org.br/index.php/sbgames_estendido/article/download/27808/27618",
+      "score": 82
+    },
+    {
+      "title": "Aprendizados Sobre as Boas Práticas de um Coletivo de Desenvolvimento de Jogos no Cenário Brasiliense",
+      "url": "https://sol.sbc.org.br/index.php/sbgames_estendido/article/download/21513/21337",
+      "score": 82
+    },
+    {
+      "title": "Aprendizados Sobre as Boas Práticas de um Coletivo de Desenvolvimento de Jogos no Cenário Brasiliense",
+      "url": "https://sol.sbc.org.br/index.php/sbgames_estendido/article/download/21513/21337",
+      "score": 82
+    },
+    {
+      "title": "Noções dos jogos patrimoniais e seu desenvolvimento no Brasil entre os anos 1992 e 2021: principais representantes, autores, editoras e breves apontamentos econômicos",
+      "url": "https://sol.sbc.org.br/index.php/sbgames/article/download/32339/32136",
+      "score": 82
+    },
+    {
+      "title": "Noções dos jogos patrimoniais e seu desenvolvimento no Brasil entre os anos 1992 e 2021: principais representantes, autores, editoras e breves apontamentos econômicos",
+      "url": "https://sol.sbc.org.br/index.php/sbgames/article/download/32339/32136",
+      "score": 82
+    },
+    {
+      "title": "Mapeamento do Ecossistema Maranhense de Desenvolvimento de Jogos 2023",
+      "url": "https://sol.sbc.org.br/index.php/sbgames/article/download/32421/32218",
+      "score": 82
+    },
+    {
+      "title": "Mapeamento do Ecossistema Maranhense de Desenvolvimento de Jogos 2023",
+      "url": "https://sol.sbc.org.br/index.php/sbgames/article/download/32421/32218",
+      "score": 82
+    },
+    {
+      "title": "Desenvolvimento de um Controle Virtual Baseado em WebSocket para jogos de computador",
+      "url": "https://sol.sbc.org.br/index.php/sbgames_estendido/article/download/37190/36975",
+      "score": 82
+    },
+    {
+      "title": "Desenvolvimento de um Controle Virtual Baseado em WebSocket para jogos de computador",
+      "url": "https://sol.sbc.org.br/index.php/sbgames_estendido/article/download/37190/36975",
+      "score": 82
+    },
+    {
+      "title": "Diretrizes baseadas em Requisitos para o Design de Jogos Sérios para Pessoas com TEA",
+      "url": "https://sol.sbc.org.br/index.php/se4games/article/download/36935/36720",
+      "score": 82
+    },
+    {
+      "title": "Diretrizes baseadas em Requisitos para o Design de Jogos Sérios para Pessoas com TEA",
+      "url": "https://sol.sbc.org.br/index.php/se4games/article/download/36935/36720",
+      "score": 82
+    },
+    {
+      "title": "DESENVOLVIMENTO DE JOGOS EDUCATIVOS PARA PESSOAS COM NECESSIDADES ESPECIAIS",
+      "url": "https://seer.ufrgs.br/renote/article/download/14255/8170",
+      "score": 74
+    },
+    {
+      "title": "DESENVOLVIMENTO DE JOGOS EDUCATIVOS PARA PESSOAS COM NECESSIDADES ESPECIAIS",
+      "url": "https://seer.ufrgs.br/renote/article/download/14255/8170",
+      "score": 74
+    },
+    {
+      "title": "SALA EM CENA: JOGOS TEATRAIS NA FORMAÇÃO DO/A GESTOR/A SOCIAL",
+      "url": "https://www.revistas.ufg.br/teri/article/download/14389/15315",
+      "score": 70
+    },
+    {
+      "title": "A Identificação e Mitigação de Riscos em Projetos de Desenvolvimento Rápidos de Jogos Digitais",
+      "url": "https://periodicos.uninove.br/gep/article/view/9613/pdf",
+      "score": 64
+    },
+    {
+      "title": "Contribuições dos jogos matemáticos não digitais para o desenvolvimento cognitivo",
+      "url": "https://periodicos.uerr.edu.br/index.php/ambiente/article/download/1637/924",
+      "score": 64
+    },
+    {
+      "title": "Contribuições dos jogos matemáticos não digitais para o desenvolvimento cognitivo",
+      "url": "https://periodicos.uerr.edu.br/index.php/ambiente/article/download/1637/924",
+      "score": 64
+    },
+    {
+      "title": "Desenvolvimento de Jogos Eletrônicos",
+      "url": "http://revistas.unibh.br/index.php/dcet/article/download/242/134",
+      "score": 63
+    },
+    {
+      "title": "Desenvolvimento de Jogos Eletrônicos",
+      "url": "http://revistas.unibh.br/index.php/dcet/article/download/242/134",
+      "score": 63
+    },
+    {
+      "title": "O surgimento, construção e desenvolvimento de jogos eletrônicos como mídias e representações históricas em jogos First Person Shooter",
+      "url": "https://seer.upf.br/index.php/ph/article/download/15677/114118243",
+      "score": 63
+    },
+    {
+      "title": "O surgimento, construção e desenvolvimento de jogos eletrônicos como mídias e representações históricas em jogos First Person Shooter",
+      "url": "https://seer.upf.br/index.php/ph/article/download/15677/114118243",
+      "score": 63
+    },
+    {
+      "title": "Clube de Desenvolvimento de Jogos - Um Curso Aberto de Desenvolvimento de Jogos",
+      "url": "https://siaiap32.univali.br/seer/index.php/acotb/article/download/17481/9962",
+      "score": 33
+    },
+    {
+      "title": "Clube de Desenvolvimento de Jogos - Um Curso Aberto de Desenvolvimento de Jogos",
+      "url": "https://siaiap32.univali.br/seer/index.php/acotb/article/download/17481/9962",
+      "score": 33
+    },
+    {
+      "title": "Jogos Eletrônicos, Comportamentos Virtuais e o Direito",
+      "url": "https://www.direitoeti.com.br/direitoeti/article/download/40/38",
+      "score": 33
+    },
+    {
+      "title": "Jogos Eletrônicos, Comportamentos Virtuais e o Direito",
+      "url": "https://www.direitoeti.com.br/direitoeti/article/download/40/38",
+      "score": 33
+    },
+    {
+      "title": "JOGOS DIGITAIS",
+      "url": "https://revista.fatectq.edu.br/interfacetecnologica/article/download/1296/686",
+      "score": 33
+    },
+    {
+      "title": "JOGOS DIGITAIS",
+      "url": "https://revista.fatectq.edu.br/interfacetecnologica/article/download/1296/686",
+      "score": 33
+    },
+    {
+      "title": "UMA INTRODUÇÃO À TEORIA DOS JOGOS ALGORÍTMICA",
+      "url": "https://revistapodes.emnuvens.com.br/podesenvolvimento/article/download/599/401",
+      "score": 33
+    },
+    {
+      "title": "UMA INTRODUÇÃO À TEORIA DOS JOGOS ALGORÍTMICA",
+      "url": "https://revistapodes.emnuvens.com.br/podesenvolvimento/article/download/599/401",
+      "score": 33
+    }
+  ]
+}

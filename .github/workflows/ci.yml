@@ -1,0 +1,83 @@
+name: Catalog Anchor CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  host-tests:
+    name: Host tests (Python ${{ matrix.python-version }})
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ['3.11', '3.12', '3.13', '3.14']
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: ${{ matrix.python-version }}
+          cache: pip
+
+      - name: Install development dependencies
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -e ".[dev]"
+
+      - name: Run quality gate and host tests
+        run: python tools/quality_gate.py --output quality-report-ci.json
+
+      - name: Build Python distributions
+        run: python -m build
+
+      - name: Build Blender extension ZIP
+        run: python tools/pack_extension.py --output dist/catalog-anchor-extension.zip
+
+      - name: Verify extension archive layout
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          from zipfile import ZipFile
+
+          archive = Path("dist/catalog-anchor-extension.zip")
+          with ZipFile(archive) as package:
+              names = set(package.namelist())
+              required = {"blender_manifest.toml", "__init__.py"}
+              missing = required - names
+              if missing:
+                  raise SystemExit(f"Missing extension files: {sorted(missing)}")
+              if package.testzip() is not None:
+                  raise SystemExit("The extension ZIP failed its CRC check")
+          print(f"Validated {archive} ({archive.stat().st_size} bytes)")
+          PY
+
+      - name: Record SHA-256 of the distributions
+        run: |
+          set -euo pipefail
+          cd dist
+          sha256sum ./* | tee SHA256SUMS.txt
+
+      - name: Upload quality report and distributions
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: host-python-${{ matrix.python-version }}
+          path: |
+            quality-report-ci.json
+            dist/
+          if-no-files-found: warn
+          retention-days: 30

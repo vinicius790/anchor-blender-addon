@@ -1,0 +1,34 @@
+{
+  "unit_scale": 1.0,
+  "system": "METRIC",
+  "forward_axis": "-Y",
+  "up_axis": "Z",
+  "objects": [
+    {
+      "name": "SM_Crate",
+      "object_type": "MESH",
+      "location": [0, 0, 0],
+      "rotation_euler_deg": [0, 0, 0],
+      "scale": [1, 1, 1],
+      "has_uv_map": true,
+      "uv_count": 1,
+      "material_names": ["M_Wood"],
+      "parent_name": null,
+      "collection_names": ["Props"],
+      "is_selected": true
+    },
+    {
+      "name": "SOCKET_Grip",
+      "object_type": "EMPTY",
+      "location": [0.1, 0, 0.5],
+      "rotation_euler_deg": [0, 0, 0],
+      "scale": [1, 1, 1],
+      "has_uv_map": false,
+      "uv_count": 0,
+      "material_names": [],
+      "parent_name": "SM_Crate",
+      "collection_names": ["Props"],
+      "is_selected": true
+    }
+  ]
+}

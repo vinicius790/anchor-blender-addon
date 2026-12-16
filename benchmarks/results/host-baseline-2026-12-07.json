@@ -1,0 +1,111 @@
+{
+  "schema": "catalog-anchor.host-benchmark/v1",
+  "project": "Catalog Anchor",
+  "project_version": "1.2.0",
+  "generated_at_utc": "2026-12-07T17:28:33.093984+00:00",
+  "benchmark_scope": "pure_python_host_validation_and_manifest_construction",
+  "not_measured": [
+    "Blender bpy collection and scene extraction",
+    "BMesh deep topology inspection",
+    "FBX or glTF serialization",
+    "engine import or runtime performance",
+    "GPU rendering",
+    "electricity or energy consumption"
+  ],
+  "methodology": {
+    "warmup_runs": 1,
+    "measured_runs": 3,
+    "timing_clock": "time.perf_counter_ns",
+    "summary_statistics": [
+      "min",
+      "median",
+      "p95_nearest_rank",
+      "max"
+    ],
+    "comparison_rule": "Compare only on the same machine, Python version, power mode and workload. Do not compare these host metrics with Cycles rendering benchmarks.",
+    "synthetic_fixture": "object names and facts are generated deterministically from the object index; no pseudo-random values are used"
+  },
+  "environment": {
+    "python": "3.13.5",
+    "implementation": "CPython",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "machine": "x86_64",
+    "processor": null,
+    "cpu_count_logical": 3
+  },
+  "target_profile": "godot",
+  "scenarios": [
+    {
+      "object_count": 100,
+      "validation": {
+        "runs": 3,
+        "min_ms": 2.1006,
+        "median_ms": 2.1277,
+        "p95_ms": 2.1741,
+        "max_ms": 2.1741
+      },
+      "manifest_construction": {
+        "runs": 3,
+        "min_ms": 2.4899,
+        "median_ms": 2.5761,
+        "p95_ms": 2.65,
+        "max_ms": 2.65
+      },
+      "validation_objects_per_second_median": 46999.11,
+      "validation_report": {
+        "checked": 100,
+        "errors": 0,
+        "warnings": 0,
+        "infos": 1
+      }
+    },
+    {
+      "object_count": 1000,
+      "validation": {
+        "runs": 3,
+        "min_ms": 20.9472,
+        "median_ms": 22.1077,
+        "p95_ms": 24.8054,
+        "max_ms": 24.8054
+      },
+      "manifest_construction": {
+        "runs": 3,
+        "min_ms": 30.5268,
+        "median_ms": 31.1658,
+        "p95_ms": 34.5143,
+        "max_ms": 34.5143
+      },
+      "validation_objects_per_second_median": 45233.11,
+      "validation_report": {
+        "checked": 1000,
+        "errors": 0,
+        "warnings": 0,
+        "infos": 1
+      }
+    },
+    {
+      "object_count": 5000,
+      "validation": {
+        "runs": 3,
+        "min_ms": 111.3807,
+        "median_ms": 112.9565,
+        "p95_ms": 119.1477,
+        "max_ms": 119.1477
+      },
+      "manifest_construction": {
+        "runs": 3,
+        "min_ms": 331.0857,
+        "median_ms": 335.811,
+        "p95_ms": 358.0463,
+        "max_ms": 358.0463
+      },
+      "validation_objects_per_second_median": 44264.83,
+      "validation_report": {
+        "checked": 5000,
+        "errors": 0,
+        "warnings": 0,
+        "infos": 1
+      }
+    }
+  ]
+}

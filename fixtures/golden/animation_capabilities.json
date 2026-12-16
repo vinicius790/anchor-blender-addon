@@ -1,0 +1,11 @@
+{
+  "schema": "catalog_anchor.animation_capabilities/v1",
+  "description": "Tipos de animação que devem sobreviver ao export e ao reimport de cada formato em tests/blender/run_suite_interchange.py. 'object': ação ou NLA de transformação de objeto; 'armature': canais de pose de osso; 'shape_key': canal 'value' de shape key. Lista vazia = o formato não carrega animação.",
+  "evidence": "Valores verificados por execução no Blender 5.3.1. Outras versões devem ser confirmadas pelo CI (job blender de .github/workflows/blender.yml) antes de alterar esta lista. USD: o arquivo exportado contém xformOp:translate/rotateXYZ/scale com timeSamples do objeto, mas o importador do Blender 5.3.1 (wm.usd_import, sem opção de animação de transformação) não cria ação para eles; por isso 'object' fica fora da lista de USD.",
+  "formats": {
+    "fbx": ["armature", "object", "shape_key"],
+    "gltf": ["armature", "object", "shape_key"],
+    "obj": [],
+    "usd": ["armature", "shape_key"]
+  }
+}

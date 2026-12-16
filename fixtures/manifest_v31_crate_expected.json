@@ -1,0 +1,362 @@
+{
+  "schema": "catalog_anchor.export_manifest/v3.1",
+  "schema_version": 3,
+  "asset": {
+    "id": "7703859a0ba809d51c6eeb6c",
+    "name": "Crate_Demo",
+    "source_blend": "",
+    "source_scene": "Catalog Anchor Demo",
+    "source_blend_sha256": null,
+    "source_blend_version": null
+  },
+  "export": {
+    "status": "prepared",
+    "target": "godot",
+    "profile": "godot",
+    "format": "GLB",
+    "options": {},
+    "addon_version": "1.2.0",
+    "blender_version": "5.2.x (example fixture)",
+    "output_files": [
+      {
+        "path": "Crate_Demo.glb",
+        "format": "GLB",
+        "size_bytes": 2048,
+        "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+      }
+    ],
+    "verification": {
+      "level": "local_structural",
+      "external_validator": "not_run",
+      "khronos_validated": null,
+      "engine_import_verified": null,
+      "external": []
+    }
+  },
+  "coordinate_system": {
+    "unit_system": "METRIC",
+    "unit_scale": 1.0,
+    "unit_name": "meter",
+    "scene_forward_axis": "-Y",
+    "scene_up_axis": "Z",
+    "target_forward_axis": "+Z",
+    "target_up_axis": "+Y",
+    "file_forward_axis": "+Z",
+    "file_up_axis": "+Y",
+    "file_handedness": "right",
+    "file_units": "meter"
+  },
+  "meshes": [
+    {
+      "name": "SM_Crate",
+      "kind": "static_mesh",
+      "lod_index": null,
+      "materials": [
+        "M_Wood"
+      ],
+      "collections": [
+        "Props_Demo"
+      ],
+      "parent": null,
+      "location_local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_local_euler_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale_local": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "dimensions": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "location_world": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_world_euler_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale_world": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "data_name": "SM_Crate_Mesh",
+      "vertex_count": 42,
+      "edge_count": 120,
+      "polygon_count": 80,
+      "triangle_count": 80,
+      "non_manifold_edge_count": null,
+      "degenerate_face_count": null,
+      "material_slot_count": 1,
+      "empty_material_slots": 0,
+      "modifier_names": [],
+      "shape_key_count": 0,
+      "asset_id": "493777fb5688f93088cad6b8"
+    },
+    {
+      "name": "SM_Crate_LOD1",
+      "kind": "lod_part",
+      "lod_index": 1,
+      "materials": [
+        "M_Wood"
+      ],
+      "collections": [
+        "Props_Demo"
+      ],
+      "parent": null,
+      "location_local": [
+        1.5,
+        0.0,
+        0.0
+      ],
+      "rotation_local_euler_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale_local": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "dimensions": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "location_world": null,
+      "rotation_world_euler_deg": null,
+      "scale_world": null,
+      "data_name": null,
+      "vertex_count": 12,
+      "edge_count": 30,
+      "polygon_count": 20,
+      "triangle_count": 20,
+      "non_manifold_edge_count": null,
+      "degenerate_face_count": null,
+      "material_slot_count": 1,
+      "empty_material_slots": 0,
+      "modifier_names": [],
+      "shape_key_count": 0,
+      "asset_id": "50e9b02fe5730e7add56b3f5"
+    },
+    {
+      "name": "UCX_SM_Crate_00",
+      "kind": "collision_convex",
+      "lod_index": null,
+      "materials": [],
+      "collections": [
+        "Props_Demo"
+      ],
+      "parent": null,
+      "location_local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_local_euler_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale_local": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "dimensions": [
+        0.9,
+        0.9,
+        0.9
+      ],
+      "location_world": null,
+      "rotation_world_euler_deg": null,
+      "scale_world": null,
+      "data_name": null,
+      "vertex_count": 8,
+      "edge_count": 12,
+      "polygon_count": 6,
+      "triangle_count": 12,
+      "non_manifold_edge_count": null,
+      "degenerate_face_count": null,
+      "material_slot_count": null,
+      "empty_material_slots": 0,
+      "modifier_names": [],
+      "shape_key_count": 0,
+      "asset_id": "fc079eb9a1b458edeacf18b7"
+    }
+  ],
+  "collisions": [
+    {
+      "name": "UCX_SM_Crate_00",
+      "target_mesh": "SM_Crate",
+      "kind": "collision_convex",
+      "dimensions": [
+        0.9,
+        0.9,
+        0.9
+      ],
+      "location_local": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation_local_euler_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "vertex_count": 8,
+      "triangle_count": 12
+    }
+  ],
+  "sockets": [
+    {
+      "name": "SOCKET_Grip",
+      "parent": "SM_Crate",
+      "location_local": [
+        0.0,
+        0.0,
+        0.25
+      ],
+      "rotation_local_euler_deg": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "location_world": null,
+      "rotation_world_euler_deg": null
+    }
+  ],
+  "helpers": [],
+  "materials": [
+    {
+      "name": "M_Wood",
+      "used_by": [
+        "SM_Crate_Demo"
+      ],
+      "diffuse_color": [
+        0.8,
+        0.8,
+        0.8,
+        1.0
+      ],
+      "use_nodes": true,
+      "principled_pbr": {
+        "Base Color": [
+          0.5,
+          0.25,
+          0.1,
+          1.0
+        ],
+        "Metallic": 0.0,
+        "Roughness": 0.68,
+        "Alpha": 1.0
+      },
+      "image_names": [],
+      "node_types": [
+        "BSDF_PRINCIPLED",
+        "OUTPUT_MATERIAL"
+      ],
+      "values": {
+        "base_color": [
+          0.5,
+          0.25,
+          0.1,
+          1.0
+        ],
+        "metallic": 0.0,
+        "roughness": 0.68,
+        "alpha": 1.0,
+        "emission_color": null,
+        "emission_strength": null,
+        "normal_strength": null
+      },
+      "evaluation": "constant",
+      "warnings": []
+    },
+    {
+      "name": "M_Metal",
+      "used_by": [
+        "SM_Crate_Demo"
+      ],
+      "diffuse_color": null,
+      "use_nodes": false,
+      "principled_pbr": {},
+      "image_names": [],
+      "node_types": [],
+      "values": {
+        "base_color": null,
+        "metallic": null,
+        "roughness": null,
+        "alpha": null,
+        "emission_color": null,
+        "emission_strength": null,
+        "normal_strength": null
+      },
+      "evaluation": "not_evaluated",
+      "warnings": [
+        "MATERIAL_PRINCIPLED_MISSING: Nenhum valor de Principled BSDF foi coletado; conecte um Principled BSDF à saída ativa do material ou configure o material manualmente na engine."
+      ]
+    }
+  ],
+  "textures": [],
+  "collections": [
+    {
+      "name": "Scene Collection",
+      "parent": null,
+      "objects": [],
+      "children": [
+        "Props_Demo"
+      ]
+    },
+    {
+      "name": "Props_Demo",
+      "parent": "Scene Collection",
+      "objects": [
+        "SM_Crate",
+        "SM_Crate_LOD1",
+        "SOCKET_Grip",
+        "UCX_SM_Crate_00"
+      ],
+      "children": []
+    }
+  ],
+  "capabilities": {
+    "supports_sockets": true,
+    "supports_collisions": true,
+    "supports_lods": true,
+    "supports_animations": true
+  },
+  "profile_info": {
+    "label": "Godot",
+    "engine_dependencies": [],
+    "notes": [
+      "O arquivo glTF segue glTF 2.0: sistema destro, +Y up, +Z forward e unidades em metros.",
+      "A convenção de frente do asset e a orientação da câmera do Godot são conceitos distintos; não aplique rotações corretivas sem conferir o modelo."
+    ]
+  },
+  "scene": {
+    "frame_start": 1,
+    "frame_end": 120,
+    "fps": 30.0
+  },
+  "notes": [
+    "O arquivo glTF segue glTF 2.0: sistema destro, +Y up, +Z forward e unidades em metros.",
+    "A convenção de frente do asset e a orientação da câmera do Godot são conceitos distintos; não aplique rotações corretivas sem conferir o modelo."
+  ],
+  "custom_props": {}
+}

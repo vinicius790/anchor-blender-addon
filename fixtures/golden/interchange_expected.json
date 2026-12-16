@@ -1,0 +1,32 @@
+{
+  "schema": "catalog_anchor.interchange_golden/v1",
+  "description": "Valores esperados da cena dourada de tests/blender/run_suite_interchange.py depois de exportar e reimportar FBX, glTF/GLB, OBJ e USD no Blender real. Unidades: metros (escala do Blender) e cor linear RGB.",
+  "scene": {
+    "GOLD_Block": "caixa 1 x 2 x 3 m em (1, -2, 0.5); faces superiores com MAT_Blue e demais com MAT_Red",
+    "GOLD_Scaled": "cubo de aresta 1 m com escala de objeto 0.5 em (-2, 0, 0.5); MAT_Green"
+  },
+  "tolerance": {
+    "triangles": "exata",
+    "length_m": 0.0001,
+    "color_linear": 0.001,
+    "note": "Triângulos e slots são contagens inteiras. Comprimentos e centro são medidos no mundo após aplicar as transformações de objeto. Cor é a cor base linear do material."
+  },
+  "objects": {
+    "GOLD_Block": {
+      "names": ["GOLD_Block", "GOLD_BlockMesh"],
+      "triangles": 12,
+      "dimensions_m": [1.0, 2.0, 3.0],
+      "center_world_m": [1.0, -2.0, 0.5],
+      "colors_linear": [[0.8, 0.1, 0.1], [0.1, 0.1, 0.8]],
+      "uv_layers": 1
+    },
+    "GOLD_Scaled": {
+      "names": ["GOLD_Scaled", "GOLD_ScaledMesh"],
+      "triangles": 12,
+      "dimensions_m": [0.5, 0.5, 0.5],
+      "center_world_m": [-2.0, 0.0, 0.5],
+      "colors_linear": [[0.1, 0.8, 0.1]],
+      "uv_layers": 1
+    }
+  }
+}

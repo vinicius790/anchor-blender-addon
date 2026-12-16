@@ -1,0 +1,65 @@
+name: Catalog Anchor CI (Gitea)
+
+# Espelho dos workflows do GitHub para Gitea Actions (P1-10). Requer um runner com a label bpy-latest
+# (imagem com Python e o módulo bpy) e um executável do Blender informado pela variável BLENDER_EXE
+# para a etapa com Blender. Não é executado a partir deste repositório: confirme no runner antes de depender dele.
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  host-tests:
+    name: Host tests and quality gate
+    runs-on: bpy-latest
+    timeout-minutes: 30
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install development dependencies
+        run: |
+          set -euo pipefail
+          python3 -m pip install --upgrade pip
+          python3 -m pip install -e ".[dev]"
+
+      - name: Run quality gate and host tests
+        run: python3 tools/quality_gate.py --output quality-report-ci.json
+
+      - name: Upload quality report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: quality-report
+          path: quality-report-ci.json
+          if-no-files-found: warn
+
+  blender:
+    name: Blender suites
+    runs-on: bpy-latest
+    timeout-minutes: 90
+    needs: host-tests
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Run quality gate with Blender
+        env:
+          BLENDER_EXE: ${{ vars.BLENDER_EXE }}
+        run: |
+          set -euo pipefail
+          test -n "$BLENDER_EXE" || { echo "Defina a variável BLENDER_EXE do runner." >&2; exit 1; }
+          mkdir -p logs
+          python3 tools/quality_gate.py --with-blender --skip-tests --blender "$BLENDER_EXE" \
+            --output logs/quality-report-blender.json | tee logs/quality_gate.log
+
+      - name: Upload Blender logs
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: blender-logs
+          path: logs/
+          if-no-files-found: warn

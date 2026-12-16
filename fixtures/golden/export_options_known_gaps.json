@@ -1,0 +1,16 @@
+{
+  "schema": "catalog_anchor.export_options_known_gaps/v1",
+  "description": "Divergências conhecidas entre o registro de exportadores (catalog_anchor/exporters/registry.py) e o RNA do operador no Blender 5.3.1, usadas por tests/blender/run_suite_export_options.py. A suíte continua reprovando qualquer divergência que não esteja aqui, e reprova uma entrada que deixou de ser observada (lacuna corrigida: remova a entrada).",
+  "gaps": [
+    {
+      "id": "fbx.global_scale:minimum",
+      "observed": "Blender 5.3.1: bpy.ops.export_scene.fbx.global_scale tem hard_min 0.001; o registro declara minimum 0.0 (exclusivo), aceitando valores entre 0 e 0.001 que o RNA não cobre. Efeito não medido neste ambiente para FBX.",
+      "owner_action": "Em catalog_anchor/exporters/registry.py, declarar minimum=0.001 em fbx.global_scale (ou documentar o clamp) e remover esta entrada."
+    },
+    {
+      "id": "obj.global_scale:minimum",
+      "observed": "Blender 5.3.1: bpy.ops.wm.obj_export.global_scale tem hard_min 0.0001; o registro declara minimum 0.0 (exclusivo). Verificado: global_scale=0.00005 termina FINISHED e os vértices saem como se a escala fosse 0.0001 (ajuste silencioso ao hard_min).",
+      "owner_action": "Em catalog_anchor/exporters/registry.py, declarar minimum=0.0001 em obj.global_scale (ou documentar o clamp) e remover esta entrada."
+    }
+  ]
+}

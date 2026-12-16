@@ -1,0 +1,223 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:catalog-anchor:schema:config:v1",
+  "title": "Catalog Anchor Config v1",
+  "description": "Documenta catalog_anchor.toml e os presets JSON. Precedência: padrão do perfil < preset < arquivo do projeto < overrides (UI/CLI). Em cada camada, unset_budget remove limites herdados antes de aplicar budget; rules.enabled_groups substitui o conjunto ativo e rules.disabled_groups remove grupos em seguida. Presets exigem id igual ao nome do arquivo e não podem declarar profile/preset. Restrições cruzadas (densidade mínima ≤ máxima, formato suportado pelo perfil) e nomes sem distinção de maiúsculas são verificados em runtime por catalog_anchor.core.config, sem jsonschema.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "$schema": {
+      "type": "string",
+      "description": "Caminho/URL deste schema, apenas para editores."
+    },
+    "schema_version": {
+      "const": 1,
+      "description": "Versão do formato de configuração."
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9_]*$",
+      "description": "Identificador do preset."
+    },
+    "label": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 120
+    },
+    "description": {
+      "type": "string",
+      "maxLength": 1000
+    },
+    "notes": {
+      "type": "array",
+      "description": "Justificativas técnicas dos valores escolhidos.",
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 500
+      },
+      "maxItems": 32
+    },
+    "profile": {
+      "enum": [
+        "godot",
+        "mobile",
+        "unity",
+        "unreal",
+        "web",
+        "web_product"
+      ],
+      "description": "Perfil de destino (somente no arquivo do projeto)."
+    },
+    "preset": {
+      "enum": [
+        "character",
+        "environment",
+        "fx",
+        "low_poly",
+        "ui_3d",
+        "web_product",
+        "mobile"
+      ],
+      "description": "Preset de classe de asset (somente no arquivo do projeto)."
+    },
+    "unset_budget": {
+      "type": "array",
+      "description": "Limites herdados removidos antes de aplicar budget; não podem repetir campos de budget.",
+      "items": {
+        "enum": [
+          "max_triangles",
+          "max_materials",
+          "max_texture_size_px",
+          "max_file_size_mb",
+          "max_uv_overlap_ratio",
+          "min_texel_density_px_per_m",
+          "max_texel_density_px_per_m",
+          "max_lod_ratio"
+        ]
+      },
+      "uniqueItems": true
+    },
+    "budget": {
+      "type": "object",
+      "description": "Orçamento técnico; campos ausentes herdam das camadas anteriores.",
+      "additionalProperties": false,
+      "properties": {
+        "max_triangles": {
+          "type": "integer",
+          "description": "Máximo de triângulos por objeto exportado (LOD0). Unidade: triângulos. Faixa: [1, 2147483647].",
+          "minimum": 1,
+          "maximum": 2147483647
+        },
+        "max_materials": {
+          "type": "integer",
+          "description": "Máximo de materiais distintos por objeto; cada um gera ao menos uma draw call. Unidade: materiais. Faixa: [1, 32767].",
+          "minimum": 1,
+          "maximum": 32767
+        },
+        "max_texture_size_px": {
+          "type": "integer",
+          "description": "Maior lado aceito para imagens usadas pelos materiais. Unidade: px. Faixa: [1, 65536].",
+          "minimum": 1,
+          "maximum": 65536
+        },
+        "max_file_size_mb": {
+          "type": "number",
+          "description": "Tamanho máximo do arquivo exportado. Unidade: MB. Faixa: (0, 1048576].",
+          "exclusiveMinimum": 0,
+          "maximum": 1048576
+        },
+        "max_uv_overlap_ratio": {
+          "type": "number",
+          "description": "Fração máxima da área UV sobreposta; 1 desativa o limite na prática. Unidade: (razão). Faixa: [0, 1].",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "min_texel_density_px_per_m": {
+          "type": "number",
+          "description": "Densidade de texel mínima aceita. Unidade: px/m. Faixa: (0, 1000000].",
+          "exclusiveMinimum": 0,
+          "maximum": 1000000
+        },
+        "max_texel_density_px_per_m": {
+          "type": "number",
+          "description": "Densidade de texel máxima aceita. Unidade: px/m. Faixa: (0, 1000000].",
+          "exclusiveMinimum": 0,
+          "maximum": 1000000
+        },
+        "max_lod_ratio": {
+          "type": "number",
+          "description": "Razão máxima de triângulos LODn/LODn-1 (0,5 = cada nível com no máximo metade). Unidade: (razão). Faixa: (0, 1].",
+          "exclusiveMinimum": 0,
+          "maximum": 1
+        }
+      }
+    },
+    "rules": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "enabled_groups": {
+          "type": "array",
+          "description": "Substitui o conjunto de grupos de regras ativos.",
+          "items": {
+            "enum": [
+              "animation",
+              "budget",
+              "cad",
+              "collections",
+              "collision",
+              "custom_props",
+              "lod",
+              "materials",
+              "modifiers",
+              "naming",
+              "shape_keys",
+              "textures",
+              "topology",
+              "uv"
+            ]
+          },
+          "uniqueItems": true
+        },
+        "disabled_groups": {
+          "type": "array",
+          "description": "Grupos desativados após aplicar enabled_groups.",
+          "items": {
+            "enum": [
+              "animation",
+              "budget",
+              "cad",
+              "collections",
+              "collision",
+              "custom_props",
+              "lod",
+              "materials",
+              "modifiers",
+              "naming",
+              "shape_keys",
+              "textures",
+              "topology",
+              "uv"
+            ]
+          },
+          "uniqueItems": true
+        },
+        "uv_distortion_check": {
+          "type": "boolean",
+          "description": "Aviso de UV distorcida/trapezoidal (P2-2)."
+        },
+        "cad_source": {
+          "type": "boolean",
+          "description": "Assets vindos de CAD (ativa CAD_SCALE)."
+        },
+        "deep_topology_limit": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 2147483647,
+          "description": "Máximo de faces por objeto nas análises topológicas profundas; 0 desativa."
+        },
+        "export_format": {
+          "enum": [
+            "FBX",
+            "GLB",
+            "GLTF",
+            "GLTF_SEPARATE",
+            "OBJ",
+            "USD",
+            "USDZ"
+          ],
+          "description": "Formato pretendido; precisa ser suportado pelo perfil."
+        },
+        "naming_preset": {
+          "enum": [
+            "godot",
+            "unity",
+            "unreal"
+          ],
+          "description": "Convenção de nomes externa (P3-10)."
+        }
+      }
+    }
+  }
+}

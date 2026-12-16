@@ -1,0 +1,51 @@
+TY  - CONF
+ID  - cycles-mic-2015
+TI  - Acceleration of Blender Cycles Path-Tracing Engine Using Intel Many Integrated Core Architecture
+AU  - Milan Jaroš
+AU  - Lubomír Říha
+AU  - Petr Strakoš
+AU  - Tomáš Karásek
+AU  - Alena Vašatová
+AU  - Marta Jarošová
+AU  - Tomáš Kozubek
+PY  - 2015
+DO  - 10.1007/978-3-319-24369-6_7
+UR  - https://inria.hal.science/hal-01444507v1
+N1  - inspected_pdf; verify scope and limitations before citation.
+ER  - 
+
+TY  - RPRT
+ID  - green-software-lab-2021
+TI  - Green Software Lab: Towards an Engineering Discipline for Green Software — Project's Final Report
+AU  - Rui Abreu
+AU  - Marco Couto
+AU  - Luís Cruz
+AU  - Jácome Cunha
+AU  - João Paulo Fernandes
+AU  - Rui Pereira
+AU  - Alexandre Perez
+AU  - João Saraiva
+PY  - 2021
+UR  - https://arxiv.org/abs/2108.03028
+N1  - inspected_pdf_content; verify scope and limitations before citation.
+ER  - 
+
+TY  - THES
+ID  - usp-design-patterns-2006
+TI  - Soluções reutilizáveis no domínio de jogos computacionais: a aplicação de padrões de projeto no desenvolvimento de motores de jogos
+AU  - Thiago Matias Busso
+PY  - 2006
+DO  - 10.11606/D.3.2006.tde-07122006-142908
+UR  - https://www.teses.usp.br/teses/disponiveis/3/3141/tde-07122006-142908/
+N1  - metadata_verified_primary_record; verify scope and limitations before citation.
+ER  - 
+
+TY  - THES
+ID  - usp-procedural-content-2022
+TI  - Arquitetura e desenvolvimento de um sistema de geração procedural de múltiplos conteúdos para jogos eletrônicos em tempo real
+AU  - Leonardo Tortoro Pereira
+PY  - 2022
+UR  - https://www.teses.usp.br/teses/disponiveis/55/55134/tde-28032023-091310/
+N1  - metadata_verified_primary_record; verify scope and limitations before citation.
+ER  - 
+

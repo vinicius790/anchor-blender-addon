@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+*.egg-info/
+.venv/
+venv/
+.env
+.coverage
+htmlcov/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Build and distribution staging
+/build/
+/dist/
+*.tmp
+*.part
+
+# Blender temporary/backup files
+*.blend1
+*.blend2
+*.blend@*
+*.blend~
+
+# Local editor/OS metadata
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Artefatos de release regeneráveis (tools/pack_extension.py e tools/build_wheel.py recriam ambos).
+# SHA256SUMS.txt continua versionado; os binários saem do repositório de código (ver docs/GIT_E_GITHUB.md).
+/release/*.zip
+/release/*.whl

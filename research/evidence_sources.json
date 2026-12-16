@@ -1,0 +1,62 @@
+{
+  "schema": "catalog-anchor.research-evidence/v1",
+  "policy": "Only metadata inspected in the supplied files or verified against a primary record is represented as a confirmed research source. Relevance is assessed separately from metadata verification.",
+  "sources": [
+    {
+      "id": "cycles-mic-2015",
+      "title": "Acceleration of Blender Cycles Path-Tracing Engine Using Intel Many Integrated Core Architecture",
+      "authors": ["Milan Jaroš", "Lubomír Říha", "Petr Strakoš", "Tomáš Karásek", "Alena Vašatová", "Marta Jarošová", "Tomáš Kozubek"],
+      "year": 2015,
+      "publication": "14th Computer Information Systems and Industrial Management (CISIM), pp. 86–97",
+      "doi": "10.1007/978-3-319-24369-6_7",
+      "repository": "HAL / INria",
+      "repository_url": "https://inria.hal.science/hal-01444507v1",
+      "license": "CC BY 4.0 (as stated on the supplied PDF cover)",
+      "local_file": "research/papers/acceleration-of-blender-cycles-path-tracing-2015.pdf",
+      "content_status": "inspected_pdf",
+      "relevance": "direct_blender_background_indirect_to_addon_performance",
+      "application": "Use only as historical motivation for controlled performance measurement, profiling and comparison across computing backends. The paper modifies Cycles internals and measures Blender 2.73-era hardware, not this add-on.",
+      "limits": ["Historical Blender release and hardware (Intel Xeon Phi 5110P, NVIDIA Tesla K20m and contemporary multi-socket CPU)", "No current performance targets can be inferred", "Does not demonstrate acceleration of Catalog Anchor validation or exports"]
+    },
+    {
+      "id": "green-software-lab-2021",
+      "title": "Green Software Lab: Towards an Engineering Discipline for Green Software — Project's Final Report",
+      "authors": ["Rui Abreu", "Marco Couto", "Luís Cruz", "Jácome Cunha", "João Paulo Fernandes", "Rui Pereira", "Alexandre Perez", "João Saraiva"],
+      "year": 2021,
+      "project_period": "January 2016 – July 2020",
+      "repository_url": "https://arxiv.org/abs/2108.03028",
+      "arxiv": "2108.03028",
+      "local_provenance": "One of eleven PDFs with identical SHA-256 in Blender.rar; its actual first page identifies this Green Software Lab report despite misleading archive filenames.",
+      "content_status": "inspected_pdf_content",
+      "relevance": "indirect_software_efficiency_and_measurement",
+      "application": "Inspired the reproducible host-side benchmark, staged metrics, hotspot-oriented optimization and rule that performance changes must be measured before/after under controlled conditions.",
+      "limits": ["No energy consumption is measured by Catalog Anchor benchmark", "The report's software and measurement context are not the Blender add-on", "No numeric target is imported from the report"]
+    },
+    {
+      "id": "usp-design-patterns-2006",
+      "title": "Soluções reutilizáveis no domínio de jogos computacionais: a aplicação de padrões de projeto no desenvolvimento de motores de jogos",
+      "authors": ["Thiago Matias Busso"],
+      "year": 2006,
+      "institution": "Universidade de São Paulo",
+      "document_type": "Dissertação de mestrado",
+      "doi": "10.11606/D.3.2006.tde-07122006-142908",
+      "repository_url": "https://www.teses.usp.br/teses/disponiveis/3/3141/tde-07122006-142908/",
+      "content_status": "metadata_verified_primary_record",
+      "relevance": "indirect_architecture_patterns",
+      "application": "Supports the architectural rationale for keeping domain rules independent from Blender, adapting external APIs at boundaries and using replaceable strategies. The current code already follows this architecture; no copied implementation is imported.",
+      "limits": ["Research concerns game engines, not a Blender add-on", "Only bibliographic metadata and abstract-level relevance are relied upon here"]
+    },
+    {
+      "id": "usp-procedural-content-2022",
+      "title": "Arquitetura e desenvolvimento de um sistema de geração procedural de múltiplos conteúdos para jogos eletrônicos em tempo real",
+      "authors": ["Leonardo Tortoro Pereira"],
+      "year": 2022,
+      "institution": "Universidade de São Paulo",
+      "repository_url": "https://www.teses.usp.br/teses/disponiveis/55/55134/tde-28032023-091310/",
+      "content_status": "metadata_verified_primary_record",
+      "relevance": "indirect_scope_adjacent",
+      "application": "Kept as an adjacent research lead only; it does not justify expanding Catalog Anchor into a procedural content generator.",
+      "limits": ["No procedural generation feature was added", "Full technical claims require a separate full-text review"]
+    }
+  ]
+}
